@@ -1,0 +1,137 @@
+{
+  "rows": [
+    {
+      "case": "hard-01",
+      "empty_hand_bin_no_effect": true,
+      "tick": 8,
+      "skill": "fetch(chicken)",
+      "old": "chicken:take",
+      "new": "bin:take",
+      "events": [
+        "no_effect"
+      ],
+      "same_state": true,
+      "same_skill": true,
+      "same_public_plan": true
+    },
+    {
+      "case": "hard-02",
+      "empty_hand_bin_no_effect": true,
+      "tick": 0,
+      "skill": "fetch(beef)",
+      "old": "beef:take",
+      "new": "bin:take",
+      "events": [
+        "no_effect"
+      ],
+      "same_state": true,
+      "same_skill": true,
+      "same_public_plan": true
+    },
+    {
+      "case": "hard-04",
+      "empty_hand_bin_no_effect": true,
+      "tick": 0,
+      "skill": "fetch(fish)",
+      "old": "fish:take",
+      "new": "bin:take",
+      "events": [
+        "no_effect"
+      ],
+      "same_state": true,
+      "same_skill": true,
+      "same_public_plan": true
+    },
+    {
+      "case": "hard-09",
+      "empty_hand_bin_no_effect": true,
+      "tick": 0,
+      "skill": "fetch(fish)",
+      "old": "fish:take",
+      "new": "bin:take",
+      "events": [
+        "no_effect"
+      ],
+      "same_state": true,
+      "same_skill": true,
+      "same_public_plan": true
+    },
+    {
+      "case": "hard-10",
+      "empty_hand_bin_no_effect": true,
+      "tick": 0,
+      "skill": "fetch(fish)",
+      "old": "fish:take",
+      "new": "bin:take",
+      "events": [
+        "no_effect"
+      ],
+      "same_state": true,
+      "same_skill": true,
+      "same_public_plan": true
+    },
+    {
+      "case": "hard-15",
+      "empty_hand_bin_no_effect": true,
+      "tick": 0,
+      "skill": "fetch(chicken)",
+      "old": "chicken:take",
+      "new": "bin:take",
+      "events": [
+        "no_effect"
+      ],
+      "same_state": true,
+      "same_skill": true,
+      "same_public_plan": true
+    },
+    {
+      "case": "hard-16",
+      "empty_hand_bin_no_effect": true,
+      "tick": 0,
+      "skill": "fetch(chicken)",
+      "old": "chicken:take",
+      "new": "bin:take",
+      "events": [
+        "no_effect"
+      ],
+      "same_state": true,
+      "same_skill": true,
+      "same_public_plan": true
+    }
+  ],
+  "lost": 7,
+  "empty_hand_bin_first_difference": 7,
+  "train_label_mix": {
+    "original_anchor": {
+      "n": 160,
+      "targets": {
+        "wait": 88,
+        "prep:take": 12,
+        "board:use": 20,
+        "board:take": 9,
+        "plates:take": 5,
+        "carrot:take": 3,
+        "pan:use": 3,
+        "lettuce:take": 1,
+        "pot:take": 4,
+        "onion:take": 2,
+        "serve:take": 4,
+        "pan:take": 4,
+        "beef:take": 1,
+        "bin:take": 1,
+        "pot:use": 1,
+        "tool:take": 1,
+        "bread:take": 1
+      }
+    },
+    "ood_correction": {
+      "n": 192,
+      "targets": {
+        "bin:take": 156,
+        "pan:use": 1,
+        "tool:take": 34,
+        "pan:take": 1
+      }
+    }
+  }
+}

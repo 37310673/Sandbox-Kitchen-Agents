@@ -1,0 +1,577 @@
+{
+  "steps": [
+    {
+      "tick": 0,
+      "choice": "fish:take",
+      "moves": [
+        "down",
+        "left",
+        "down",
+        "left",
+        "take"
+      ],
+      "events": [
+        "dispensed"
+      ]
+    },
+    {
+      "tick": 5,
+      "choice": "pan:take",
+      "moves": [
+        "up",
+        "right",
+        "right",
+        "down",
+        "right",
+        "right",
+        "take"
+      ],
+      "events": [
+        "placed"
+      ]
+    },
+    {
+      "tick": 12,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 13,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 14,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 15,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 16,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 17,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 18,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 19,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 20,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 21,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 22,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 23,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 24,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 25,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 26,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 27,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 28,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 29,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 30,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 31,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 32,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 33,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 34,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 35,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 36,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 37,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 38,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 39,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 40,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited",
+        "pan_ready"
+      ]
+    },
+    {
+      "tick": 41,
+      "choice": "pan:take",
+      "moves": [
+        "take"
+      ],
+      "events": [
+        "picked_up"
+      ]
+    },
+    {
+      "tick": 42,
+      "choice": "pot:take",
+      "moves": [
+        "up",
+        "up",
+        "left",
+        "left",
+        "left",
+        "left",
+        "take"
+      ],
+      "events": [
+        "pot_loaded"
+      ]
+    },
+    {
+      "tick": 49,
+      "choice": "pot:use",
+      "moves": [
+        "use"
+      ],
+      "events": [
+        "soup_started"
+      ]
+    },
+    {
+      "tick": 50,
+      "choice": "plates:take",
+      "moves": [
+        "down",
+        "left",
+        "take"
+      ],
+      "events": [
+        "took_plate"
+      ]
+    },
+    {
+      "tick": 53,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 54,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 55,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 56,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 57,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 58,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 59,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 60,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 61,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 62,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 63,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 64,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 65,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 66,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 67,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited"
+      ]
+    },
+    {
+      "tick": 68,
+      "choice": "wait",
+      "moves": [
+        "wait"
+      ],
+      "events": [
+        "waited",
+        "soup_ready"
+      ]
+    },
+    {
+      "tick": 69,
+      "choice": "pot:take",
+      "moves": [
+        "up",
+        "left",
+        "take"
+      ],
+      "events": [
+        "soup_plated"
+      ]
+    },
+    {
+      "tick": 72,
+      "choice": "serve:take",
+      "moves": [
+        "right",
+        "right",
+        "right",
+        "right",
+        "up",
+        "take"
+      ],
+      "events": [
+        "served"
+      ]
+    }
+  ],
+  "deliveries": [
+    {
+      "tick": 78,
+      "receipt": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "fish",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      }
+    }
+  ]
+}

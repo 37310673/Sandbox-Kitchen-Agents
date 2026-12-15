@@ -1,0 +1,31 @@
+{
+  "bits": 4,
+  "checkpoint": "xbl916/Qwen4-35B-A3B-AWQ-4bit",
+  "files_sha256": "239285cdab9e624158b8292b88db0d0337da9b1616866a6879462487c0566a2a",
+  "head_engine": "vllm",
+  "local_path": "cache/model/qwen4-35b-a3b-awq-ms-a62dfbf450b3-vllm034",
+  "modality": "image+text",
+  "parameter_class_b": 35,
+  "quantization": "4-bit awq",
+  "quantization_config_sha256": "b1c7741d18479f700a762a5b2c50f93ab57164b2bc734b51518c98af465ee433",
+  "revision": "a62dfbf450b3c215ff05fb811c674c6a6627db61",
+  "source": "ModelScope xbl916/Qwen4-35B-A3B-AWQ-4bit",
+  "trust_local_code": false,
+  "vllm_kwargs": {
+    "enable_extensible_kv_cache": false,
+    "enforce_eager": true,
+    "engram_config": {
+      "disk_offload": true
+    },
+    "gpu_memory_utilization": 0.85,
+    "kv_cache_memory_bytes": 3221225472,
+    "limit_mm_per_prompt": {
+      "image": 1,
+      "video": 0
+    },
+    "max_model_len": 8192,
+    "max_num_batched_tokens": 2048,
+    "max_num_seqs": 8,
+    "safetensors_load_strategy": "lazy"
+  }
+}

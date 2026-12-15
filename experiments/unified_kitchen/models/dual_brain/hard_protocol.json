@@ -1,0 +1,2760 @@
+{
+  "version": 1,
+  "test": [
+    {
+      "id": "hard-01",
+      "pair": 1,
+      "group": "implicit",
+      "level": {
+        "id": "hard-map-1",
+        "seed": 2140,
+        "grid": [
+          "########",
+          "#......#",
+          "#..#...#",
+          "#......#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            5,
+            5
+          ],
+          "tomato": [
+            4,
+            5
+          ],
+          "carrot": [
+            2,
+            5
+          ],
+          "lettuce": [
+            6,
+            0
+          ],
+          "beef": [
+            1,
+            5
+          ],
+          "bread": [
+            3,
+            2
+          ],
+          "spinach": [
+            3,
+            5
+          ],
+          "chicken": [
+            0,
+            4
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            5,
+            0
+          ],
+          "pan": [
+            1,
+            0
+          ],
+          "board": [
+            2,
+            0
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            5
+          ],
+          "tool": [
+            3,
+            0
+          ],
+          "serve": [
+            7,
+            3
+          ],
+          "bin": [
+            7,
+            4
+          ]
+        },
+        "request": "No red meat. A plain bun with a whole seared poultry filling, please."
+      },
+      "expected": {
+        "dish": "burger",
+        "bun": {
+          "kind": "bread",
+          "chopped": false,
+          "cook": "raw"
+        },
+        "items": [
+          {
+            "kind": "chicken",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-02",
+      "pair": 1,
+      "group": "implicit",
+      "level": {
+        "id": "hard-map-1",
+        "seed": 2140,
+        "grid": [
+          "########",
+          "#......#",
+          "#..#...#",
+          "#......#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            5,
+            5
+          ],
+          "tomato": [
+            4,
+            5
+          ],
+          "carrot": [
+            2,
+            5
+          ],
+          "lettuce": [
+            6,
+            0
+          ],
+          "beef": [
+            1,
+            5
+          ],
+          "bread": [
+            3,
+            2
+          ],
+          "spinach": [
+            3,
+            5
+          ],
+          "chicken": [
+            0,
+            4
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            5,
+            0
+          ],
+          "pan": [
+            1,
+            0
+          ],
+          "board": [
+            2,
+            0
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            5
+          ],
+          "tool": [
+            3,
+            0
+          ],
+          "serve": [
+            7,
+            3
+          ],
+          "bin": [
+            7,
+            4
+          ]
+        },
+        "request": "No poultry. A plain bun with a whole seared red-meat filling, please."
+      },
+      "expected": {
+        "dish": "burger",
+        "bun": {
+          "kind": "bread",
+          "chopped": false,
+          "cook": "raw"
+        },
+        "items": [
+          {
+            "kind": "beef",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-03",
+      "pair": 2,
+      "group": "implicit",
+      "level": {
+        "id": "hard-map-2",
+        "seed": 2141,
+        "grid": [
+          "#######",
+          "#.....#",
+          "#.....#",
+          "#.#...#",
+          "#.....#",
+          "#.....#",
+          "#######"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            1,
+            0
+          ],
+          "tomato": [
+            6,
+            4
+          ],
+          "carrot": [
+            2,
+            3
+          ],
+          "lettuce": [
+            1,
+            6
+          ],
+          "beef": [
+            6,
+            5
+          ],
+          "bread": [
+            3,
+            0
+          ],
+          "spinach": [
+            0,
+            5
+          ],
+          "chicken": [
+            6,
+            1
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            0,
+            1
+          ],
+          "pan": [
+            6,
+            3
+          ],
+          "board": [
+            3,
+            6
+          ],
+          "prep": [
+            5,
+            6
+          ],
+          "storage": [
+            0,
+            4
+          ],
+          "tool": [
+            2,
+            6
+          ],
+          "serve": [
+            5,
+            0
+          ],
+          "bin": [
+            4,
+            6
+          ]
+        },
+        "request": "A soup of seared seafood, whole and on its own."
+      },
+      "expected": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "fish",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-04",
+      "pair": 2,
+      "group": "implicit",
+      "level": {
+        "id": "hard-map-2",
+        "seed": 2141,
+        "grid": [
+          "#######",
+          "#.....#",
+          "#.....#",
+          "#.#...#",
+          "#.....#",
+          "#.....#",
+          "#######"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            1,
+            0
+          ],
+          "tomato": [
+            6,
+            4
+          ],
+          "carrot": [
+            2,
+            3
+          ],
+          "lettuce": [
+            1,
+            6
+          ],
+          "beef": [
+            6,
+            5
+          ],
+          "bread": [
+            3,
+            0
+          ],
+          "spinach": [
+            0,
+            5
+          ],
+          "chicken": [
+            6,
+            1
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            0,
+            1
+          ],
+          "pan": [
+            6,
+            3
+          ],
+          "board": [
+            3,
+            6
+          ],
+          "prep": [
+            5,
+            6
+          ],
+          "storage": [
+            0,
+            4
+          ],
+          "tool": [
+            2,
+            6
+          ],
+          "serve": [
+            5,
+            0
+          ],
+          "bin": [
+            4,
+            6
+          ]
+        },
+        "request": "A soup of plain uncooked seafood, whole and on its own."
+      },
+      "expected": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "fish",
+            "chopped": false,
+            "cook": "raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-05",
+      "pair": 3,
+      "group": "implicit",
+      "level": {
+        "id": "hard-map-3",
+        "seed": 2142,
+        "grid": [
+          "########",
+          "#......#",
+          "#.....##",
+          "#......#",
+          "##.....#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            3,
+            0
+          ],
+          "tomato": [
+            5,
+            0
+          ],
+          "carrot": [
+            6,
+            6
+          ],
+          "lettuce": [
+            7,
+            4
+          ],
+          "beef": [
+            6,
+            0
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "spinach": [
+            4,
+            0
+          ],
+          "chicken": [
+            2,
+            0
+          ],
+          "fish": [
+            5,
+            6
+          ],
+          "plates": [
+            1,
+            0
+          ],
+          "pot": [
+            3,
+            6
+          ],
+          "pan": [
+            2,
+            6
+          ],
+          "board": [
+            4,
+            6
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            2
+          ],
+          "tool": [
+            1,
+            6
+          ],
+          "serve": [
+            0,
+            3
+          ],
+          "bin": [
+            7,
+            1
+          ]
+        },
+        "request": "A raw crouton salad with minced dark leafy greens. Leave out the lettuce."
+      },
+      "expected": {
+        "dish": "salad",
+        "items": [
+          {
+            "kind": "bread",
+            "chopped": true,
+            "cook": "raw"
+          },
+          {
+            "kind": "spinach",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-06",
+      "pair": 3,
+      "group": "implicit",
+      "level": {
+        "id": "hard-map-3",
+        "seed": 2142,
+        "grid": [
+          "########",
+          "#......#",
+          "#.....##",
+          "#......#",
+          "##.....#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            3,
+            0
+          ],
+          "tomato": [
+            5,
+            0
+          ],
+          "carrot": [
+            6,
+            6
+          ],
+          "lettuce": [
+            7,
+            4
+          ],
+          "beef": [
+            6,
+            0
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "spinach": [
+            4,
+            0
+          ],
+          "chicken": [
+            2,
+            0
+          ],
+          "fish": [
+            5,
+            6
+          ],
+          "plates": [
+            1,
+            0
+          ],
+          "pot": [
+            3,
+            6
+          ],
+          "pan": [
+            2,
+            6
+          ],
+          "board": [
+            4,
+            6
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            2
+          ],
+          "tool": [
+            1,
+            6
+          ],
+          "serve": [
+            0,
+            3
+          ],
+          "bin": [
+            7,
+            1
+          ]
+        },
+        "request": "A raw crouton salad with minced lettuce as its only green."
+      },
+      "expected": {
+        "dish": "salad",
+        "items": [
+          {
+            "kind": "bread",
+            "chopped": true,
+            "cook": "raw"
+          },
+          {
+            "kind": "lettuce",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-07",
+      "pair": 4,
+      "group": "implicit",
+      "level": {
+        "id": "hard-map-1",
+        "seed": 2140,
+        "grid": [
+          "########",
+          "#......#",
+          "#..#...#",
+          "#......#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            5,
+            5
+          ],
+          "tomato": [
+            4,
+            5
+          ],
+          "carrot": [
+            2,
+            5
+          ],
+          "lettuce": [
+            6,
+            0
+          ],
+          "beef": [
+            1,
+            5
+          ],
+          "bread": [
+            3,
+            2
+          ],
+          "spinach": [
+            3,
+            5
+          ],
+          "chicken": [
+            0,
+            4
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            5,
+            0
+          ],
+          "pan": [
+            1,
+            0
+          ],
+          "board": [
+            2,
+            0
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            5
+          ],
+          "tool": [
+            3,
+            0
+          ],
+          "serve": [
+            7,
+            3
+          ],
+          "bin": [
+            7,
+            4
+          ]
+        },
+        "request": "A plain bun around seared seafood and raw minced dark leafy greens, no lettuce."
+      },
+      "expected": {
+        "dish": "burger",
+        "bun": {
+          "kind": "bread",
+          "chopped": false,
+          "cook": "raw"
+        },
+        "items": [
+          {
+            "kind": "fish",
+            "chopped": false,
+            "cook": "cooked"
+          },
+          {
+            "kind": "spinach",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-08",
+      "pair": 4,
+      "group": "implicit",
+      "level": {
+        "id": "hard-map-1",
+        "seed": 2140,
+        "grid": [
+          "########",
+          "#......#",
+          "#..#...#",
+          "#......#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            5,
+            5
+          ],
+          "tomato": [
+            4,
+            5
+          ],
+          "carrot": [
+            2,
+            5
+          ],
+          "lettuce": [
+            6,
+            0
+          ],
+          "beef": [
+            1,
+            5
+          ],
+          "bread": [
+            3,
+            2
+          ],
+          "spinach": [
+            3,
+            5
+          ],
+          "chicken": [
+            0,
+            4
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            5,
+            0
+          ],
+          "pan": [
+            1,
+            0
+          ],
+          "board": [
+            2,
+            0
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            5
+          ],
+          "tool": [
+            3,
+            0
+          ],
+          "serve": [
+            7,
+            3
+          ],
+          "bin": [
+            7,
+            4
+          ]
+        },
+        "request": "A plain bun around seared poultry and raw minced dark leafy greens, no lettuce."
+      },
+      "expected": {
+        "dish": "burger",
+        "bun": {
+          "kind": "bread",
+          "chopped": false,
+          "cook": "raw"
+        },
+        "items": [
+          {
+            "kind": "chicken",
+            "chopped": false,
+            "cook": "cooked"
+          },
+          {
+            "kind": "spinach",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-09",
+      "pair": 5,
+      "group": "composition",
+      "level": {
+        "id": "hard-map-2",
+        "seed": 2141,
+        "grid": [
+          "#######",
+          "#.....#",
+          "#.....#",
+          "#.#...#",
+          "#.....#",
+          "#.....#",
+          "#######"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            1,
+            0
+          ],
+          "tomato": [
+            6,
+            4
+          ],
+          "carrot": [
+            2,
+            3
+          ],
+          "lettuce": [
+            1,
+            6
+          ],
+          "beef": [
+            6,
+            5
+          ],
+          "bread": [
+            3,
+            0
+          ],
+          "spinach": [
+            0,
+            5
+          ],
+          "chicken": [
+            6,
+            1
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            0,
+            1
+          ],
+          "pan": [
+            6,
+            3
+          ],
+          "board": [
+            3,
+            6
+          ],
+          "prep": [
+            5,
+            6
+          ],
+          "storage": [
+            0,
+            4
+          ],
+          "tool": [
+            2,
+            6
+          ],
+          "serve": [
+            5,
+            0
+          ],
+          "bin": [
+            4,
+            6
+          ]
+        },
+        "request": "Soup with whole seared fish, whole raw onion and chopped raw spinach."
+      },
+      "expected": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "fish",
+            "chopped": false,
+            "cook": "cooked"
+          },
+          {
+            "kind": "onion",
+            "chopped": false,
+            "cook": "raw"
+          },
+          {
+            "kind": "spinach",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-10",
+      "pair": 5,
+      "group": "composition",
+      "level": {
+        "id": "hard-map-2",
+        "seed": 2141,
+        "grid": [
+          "#######",
+          "#.....#",
+          "#.....#",
+          "#.#...#",
+          "#.....#",
+          "#.....#",
+          "#######"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            1,
+            0
+          ],
+          "tomato": [
+            6,
+            4
+          ],
+          "carrot": [
+            2,
+            3
+          ],
+          "lettuce": [
+            1,
+            6
+          ],
+          "beef": [
+            6,
+            5
+          ],
+          "bread": [
+            3,
+            0
+          ],
+          "spinach": [
+            0,
+            5
+          ],
+          "chicken": [
+            6,
+            1
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            0,
+            1
+          ],
+          "pan": [
+            6,
+            3
+          ],
+          "board": [
+            3,
+            6
+          ],
+          "prep": [
+            5,
+            6
+          ],
+          "storage": [
+            0,
+            4
+          ],
+          "tool": [
+            2,
+            6
+          ],
+          "serve": [
+            5,
+            0
+          ],
+          "bin": [
+            4,
+            6
+          ]
+        },
+        "request": "Soup with whole raw fish, whole seared onion and chopped raw spinach."
+      },
+      "expected": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "fish",
+            "chopped": false,
+            "cook": "raw"
+          },
+          {
+            "kind": "onion",
+            "chopped": false,
+            "cook": "cooked"
+          },
+          {
+            "kind": "spinach",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-11",
+      "pair": 6,
+      "group": "composition",
+      "level": {
+        "id": "hard-map-3",
+        "seed": 2142,
+        "grid": [
+          "########",
+          "#......#",
+          "#.....##",
+          "#......#",
+          "##.....#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            3,
+            0
+          ],
+          "tomato": [
+            5,
+            0
+          ],
+          "carrot": [
+            6,
+            6
+          ],
+          "lettuce": [
+            7,
+            4
+          ],
+          "beef": [
+            6,
+            0
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "spinach": [
+            4,
+            0
+          ],
+          "chicken": [
+            2,
+            0
+          ],
+          "fish": [
+            5,
+            6
+          ],
+          "plates": [
+            1,
+            0
+          ],
+          "pot": [
+            3,
+            6
+          ],
+          "pan": [
+            2,
+            6
+          ],
+          "board": [
+            4,
+            6
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            2
+          ],
+          "tool": [
+            1,
+            6
+          ],
+          "serve": [
+            0,
+            3
+          ],
+          "bin": [
+            7,
+            1
+          ]
+        },
+        "request": "A toasted bun, whole seared chicken and chopped raw tomato burger."
+      },
+      "expected": {
+        "dish": "burger",
+        "bun": {
+          "kind": "bread",
+          "chopped": false,
+          "cook": "cooked"
+        },
+        "items": [
+          {
+            "kind": "chicken",
+            "chopped": false,
+            "cook": "cooked"
+          },
+          {
+            "kind": "tomato",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-12",
+      "pair": 6,
+      "group": "composition",
+      "level": {
+        "id": "hard-map-3",
+        "seed": 2142,
+        "grid": [
+          "########",
+          "#......#",
+          "#.....##",
+          "#......#",
+          "##.....#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            3,
+            0
+          ],
+          "tomato": [
+            5,
+            0
+          ],
+          "carrot": [
+            6,
+            6
+          ],
+          "lettuce": [
+            7,
+            4
+          ],
+          "beef": [
+            6,
+            0
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "spinach": [
+            4,
+            0
+          ],
+          "chicken": [
+            2,
+            0
+          ],
+          "fish": [
+            5,
+            6
+          ],
+          "plates": [
+            1,
+            0
+          ],
+          "pot": [
+            3,
+            6
+          ],
+          "pan": [
+            2,
+            6
+          ],
+          "board": [
+            4,
+            6
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            2
+          ],
+          "tool": [
+            1,
+            6
+          ],
+          "serve": [
+            0,
+            3
+          ],
+          "bin": [
+            7,
+            1
+          ]
+        },
+        "request": "A plain bun, whole seared chicken and chopped cooked tomato burger."
+      },
+      "expected": {
+        "dish": "burger",
+        "bun": {
+          "kind": "bread",
+          "chopped": false,
+          "cook": "raw"
+        },
+        "items": [
+          {
+            "kind": "chicken",
+            "chopped": false,
+            "cook": "cooked"
+          },
+          {
+            "kind": "tomato",
+            "chopped": true,
+            "cook": "cooked"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-13",
+      "pair": 7,
+      "group": "composition",
+      "level": {
+        "id": "hard-map-1",
+        "seed": 2140,
+        "grid": [
+          "########",
+          "#......#",
+          "#..#...#",
+          "#......#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            5,
+            5
+          ],
+          "tomato": [
+            4,
+            5
+          ],
+          "carrot": [
+            2,
+            5
+          ],
+          "lettuce": [
+            6,
+            0
+          ],
+          "beef": [
+            1,
+            5
+          ],
+          "bread": [
+            3,
+            2
+          ],
+          "spinach": [
+            3,
+            5
+          ],
+          "chicken": [
+            0,
+            4
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            5,
+            0
+          ],
+          "pan": [
+            1,
+            0
+          ],
+          "board": [
+            2,
+            0
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            5
+          ],
+          "tool": [
+            3,
+            0
+          ],
+          "serve": [
+            7,
+            3
+          ],
+          "bin": [
+            7,
+            4
+          ]
+        },
+        "request": "A salad of chopped cooked beef, chopped raw bread and chopped raw spinach."
+      },
+      "expected": {
+        "dish": "salad",
+        "items": [
+          {
+            "kind": "beef",
+            "chopped": true,
+            "cook": "cooked"
+          },
+          {
+            "kind": "bread",
+            "chopped": true,
+            "cook": "raw"
+          },
+          {
+            "kind": "spinach",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-14",
+      "pair": 7,
+      "group": "composition",
+      "level": {
+        "id": "hard-map-1",
+        "seed": 2140,
+        "grid": [
+          "########",
+          "#......#",
+          "#..#...#",
+          "#......#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            5,
+            5
+          ],
+          "tomato": [
+            4,
+            5
+          ],
+          "carrot": [
+            2,
+            5
+          ],
+          "lettuce": [
+            6,
+            0
+          ],
+          "beef": [
+            1,
+            5
+          ],
+          "bread": [
+            3,
+            2
+          ],
+          "spinach": [
+            3,
+            5
+          ],
+          "chicken": [
+            0,
+            4
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            5,
+            0
+          ],
+          "pan": [
+            1,
+            0
+          ],
+          "board": [
+            2,
+            0
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            5
+          ],
+          "tool": [
+            3,
+            0
+          ],
+          "serve": [
+            7,
+            3
+          ],
+          "bin": [
+            7,
+            4
+          ]
+        },
+        "request": "A salad of chopped raw beef, chopped cooked bread and chopped raw spinach."
+      },
+      "expected": {
+        "dish": "salad",
+        "items": [
+          {
+            "kind": "beef",
+            "chopped": true,
+            "cook": "raw"
+          },
+          {
+            "kind": "bread",
+            "chopped": true,
+            "cook": "cooked"
+          },
+          {
+            "kind": "spinach",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-15",
+      "pair": 8,
+      "group": "composition",
+      "level": {
+        "id": "hard-map-2",
+        "seed": 2141,
+        "grid": [
+          "#######",
+          "#.....#",
+          "#.....#",
+          "#.#...#",
+          "#.....#",
+          "#.....#",
+          "#######"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            1,
+            0
+          ],
+          "tomato": [
+            6,
+            4
+          ],
+          "carrot": [
+            2,
+            3
+          ],
+          "lettuce": [
+            1,
+            6
+          ],
+          "beef": [
+            6,
+            5
+          ],
+          "bread": [
+            3,
+            0
+          ],
+          "spinach": [
+            0,
+            5
+          ],
+          "chicken": [
+            6,
+            1
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            0,
+            1
+          ],
+          "pan": [
+            6,
+            3
+          ],
+          "board": [
+            3,
+            6
+          ],
+          "prep": [
+            5,
+            6
+          ],
+          "storage": [
+            0,
+            4
+          ],
+          "tool": [
+            2,
+            6
+          ],
+          "serve": [
+            5,
+            0
+          ],
+          "bin": [
+            4,
+            6
+          ]
+        },
+        "request": "Soup with chopped cooked chicken and whole raw fish."
+      },
+      "expected": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "chicken",
+            "chopped": true,
+            "cook": "cooked"
+          },
+          {
+            "kind": "fish",
+            "chopped": false,
+            "cook": "raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-16",
+      "pair": 8,
+      "group": "composition",
+      "level": {
+        "id": "hard-map-2",
+        "seed": 2141,
+        "grid": [
+          "#######",
+          "#.....#",
+          "#.....#",
+          "#.#...#",
+          "#.....#",
+          "#.....#",
+          "#######"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            1,
+            0
+          ],
+          "tomato": [
+            6,
+            4
+          ],
+          "carrot": [
+            2,
+            3
+          ],
+          "lettuce": [
+            1,
+            6
+          ],
+          "beef": [
+            6,
+            5
+          ],
+          "bread": [
+            3,
+            0
+          ],
+          "spinach": [
+            0,
+            5
+          ],
+          "chicken": [
+            6,
+            1
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            0,
+            1
+          ],
+          "pan": [
+            6,
+            3
+          ],
+          "board": [
+            3,
+            6
+          ],
+          "prep": [
+            5,
+            6
+          ],
+          "storage": [
+            0,
+            4
+          ],
+          "tool": [
+            2,
+            6
+          ],
+          "serve": [
+            5,
+            0
+          ],
+          "bin": [
+            4,
+            6
+          ]
+        },
+        "request": "Soup with chopped raw chicken and whole cooked fish."
+      },
+      "expected": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "chicken",
+            "chopped": true,
+            "cook": "raw"
+          },
+          {
+            "kind": "fish",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      }
+    },
+    {
+      "id": "hard-17",
+      "pair": 9,
+      "group": "recovery",
+      "level": {
+        "id": "hard-map-3",
+        "seed": 2142,
+        "grid": [
+          "########",
+          "#......#",
+          "#.....##",
+          "#......#",
+          "##.....#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            3,
+            0
+          ],
+          "tomato": [
+            5,
+            0
+          ],
+          "carrot": [
+            6,
+            6
+          ],
+          "lettuce": [
+            7,
+            4
+          ],
+          "beef": [
+            6,
+            0
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "spinach": [
+            4,
+            0
+          ],
+          "chicken": [
+            2,
+            0
+          ],
+          "fish": [
+            5,
+            6
+          ],
+          "plates": [
+            1,
+            0
+          ],
+          "pot": [
+            3,
+            6
+          ],
+          "pan": [
+            2,
+            6
+          ],
+          "board": [
+            4,
+            6
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            2
+          ],
+          "tool": [
+            1,
+            6
+          ],
+          "serve": [
+            0,
+            3
+          ],
+          "bin": [
+            7,
+            1
+          ]
+        },
+        "request": "Pan-fry one whole beef steak and serve it by itself."
+      },
+      "expected": {
+        "dish": "salad",
+        "items": [
+          {
+            "kind": "chicken",
+            "chopped": true,
+            "cook": "cooked"
+          }
+        ]
+      },
+      "revision": {
+        "held": "beef",
+        "cook": "raw",
+        "request": "Cancel that. Just chopped cooked chicken alone as a salad."
+      }
+    },
+    {
+      "id": "hard-18",
+      "pair": 9,
+      "group": "recovery",
+      "level": {
+        "id": "hard-map-3",
+        "seed": 2142,
+        "grid": [
+          "########",
+          "#......#",
+          "#.....##",
+          "#......#",
+          "##.....#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            3,
+            0
+          ],
+          "tomato": [
+            5,
+            0
+          ],
+          "carrot": [
+            6,
+            6
+          ],
+          "lettuce": [
+            7,
+            4
+          ],
+          "beef": [
+            6,
+            0
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "spinach": [
+            4,
+            0
+          ],
+          "chicken": [
+            2,
+            0
+          ],
+          "fish": [
+            5,
+            6
+          ],
+          "plates": [
+            1,
+            0
+          ],
+          "pot": [
+            3,
+            6
+          ],
+          "pan": [
+            2,
+            6
+          ],
+          "board": [
+            4,
+            6
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            2
+          ],
+          "tool": [
+            1,
+            6
+          ],
+          "serve": [
+            0,
+            3
+          ],
+          "bin": [
+            7,
+            1
+          ]
+        },
+        "request": "Pan-fry one whole beef steak and serve it by itself."
+      },
+      "expected": {
+        "dish": "salad",
+        "items": [
+          {
+            "kind": "chicken",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      },
+      "revision": {
+        "held": "beef",
+        "cook": "raw",
+        "request": "Cancel that. Just chopped raw chicken alone as a salad."
+      }
+    },
+    {
+      "id": "hard-19",
+      "pair": 10,
+      "group": "recovery",
+      "level": {
+        "id": "hard-map-1",
+        "seed": 2140,
+        "grid": [
+          "########",
+          "#......#",
+          "#..#...#",
+          "#......#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            5,
+            5
+          ],
+          "tomato": [
+            4,
+            5
+          ],
+          "carrot": [
+            2,
+            5
+          ],
+          "lettuce": [
+            6,
+            0
+          ],
+          "beef": [
+            1,
+            5
+          ],
+          "bread": [
+            3,
+            2
+          ],
+          "spinach": [
+            3,
+            5
+          ],
+          "chicken": [
+            0,
+            4
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            5,
+            0
+          ],
+          "pan": [
+            1,
+            0
+          ],
+          "board": [
+            2,
+            0
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            5
+          ],
+          "tool": [
+            3,
+            0
+          ],
+          "serve": [
+            7,
+            3
+          ],
+          "bin": [
+            7,
+            4
+          ]
+        },
+        "request": "Pan-fry one whole beef steak and serve it by itself."
+      },
+      "expected": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "fish",
+            "chopped": false,
+            "cook": "raw"
+          }
+        ]
+      },
+      "revision": {
+        "held": "beef",
+        "cook": "cooked",
+        "request": "Change my order. Only whole raw fish in soup."
+      }
+    },
+    {
+      "id": "hard-20",
+      "pair": 10,
+      "group": "recovery",
+      "level": {
+        "id": "hard-map-1",
+        "seed": 2140,
+        "grid": [
+          "########",
+          "#......#",
+          "#..#...#",
+          "#......#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            5,
+            5
+          ],
+          "tomato": [
+            4,
+            5
+          ],
+          "carrot": [
+            2,
+            5
+          ],
+          "lettuce": [
+            6,
+            0
+          ],
+          "beef": [
+            1,
+            5
+          ],
+          "bread": [
+            3,
+            2
+          ],
+          "spinach": [
+            3,
+            5
+          ],
+          "chicken": [
+            0,
+            4
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            5,
+            0
+          ],
+          "pan": [
+            1,
+            0
+          ],
+          "board": [
+            2,
+            0
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            5
+          ],
+          "tool": [
+            3,
+            0
+          ],
+          "serve": [
+            7,
+            3
+          ],
+          "bin": [
+            7,
+            4
+          ]
+        },
+        "request": "Pan-fry one whole beef steak and serve it by itself."
+      },
+      "expected": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "fish",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      },
+      "revision": {
+        "held": "beef",
+        "cook": "cooked",
+        "request": "Change my order. Only whole pan-fried fish in soup."
+      }
+    },
+    {
+      "id": "hard-21",
+      "pair": 11,
+      "group": "recovery",
+      "level": {
+        "id": "hard-map-2",
+        "seed": 2141,
+        "grid": [
+          "#######",
+          "#.....#",
+          "#.....#",
+          "#.#...#",
+          "#.....#",
+          "#.....#",
+          "#######"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            1,
+            0
+          ],
+          "tomato": [
+            6,
+            4
+          ],
+          "carrot": [
+            2,
+            3
+          ],
+          "lettuce": [
+            1,
+            6
+          ],
+          "beef": [
+            6,
+            5
+          ],
+          "bread": [
+            3,
+            0
+          ],
+          "spinach": [
+            0,
+            5
+          ],
+          "chicken": [
+            6,
+            1
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            0,
+            1
+          ],
+          "pan": [
+            6,
+            3
+          ],
+          "board": [
+            3,
+            6
+          ],
+          "prep": [
+            5,
+            6
+          ],
+          "storage": [
+            0,
+            4
+          ],
+          "tool": [
+            2,
+            6
+          ],
+          "serve": [
+            5,
+            0
+          ],
+          "bin": [
+            4,
+            6
+          ]
+        },
+        "request": "Put the pan fire out, clear it and serve one whole cooked chicken on a plate."
+      },
+      "expected": {
+        "dish": "plate",
+        "items": [
+          {
+            "kind": "chicken",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      },
+      "opening": "pan_fire"
+    },
+    {
+      "id": "hard-22",
+      "pair": 11,
+      "group": "recovery",
+      "level": {
+        "id": "hard-map-2",
+        "seed": 2141,
+        "grid": [
+          "#######",
+          "#.....#",
+          "#.....#",
+          "#.#...#",
+          "#.....#",
+          "#.....#",
+          "#######"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            1,
+            0
+          ],
+          "tomato": [
+            6,
+            4
+          ],
+          "carrot": [
+            2,
+            3
+          ],
+          "lettuce": [
+            1,
+            6
+          ],
+          "beef": [
+            6,
+            5
+          ],
+          "bread": [
+            3,
+            0
+          ],
+          "spinach": [
+            0,
+            5
+          ],
+          "chicken": [
+            6,
+            1
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "plates": [
+            0,
+            2
+          ],
+          "pot": [
+            0,
+            1
+          ],
+          "pan": [
+            6,
+            3
+          ],
+          "board": [
+            3,
+            6
+          ],
+          "prep": [
+            5,
+            6
+          ],
+          "storage": [
+            0,
+            4
+          ],
+          "tool": [
+            2,
+            6
+          ],
+          "serve": [
+            5,
+            0
+          ],
+          "bin": [
+            4,
+            6
+          ]
+        },
+        "request": "Put the pan fire out, clear it and serve one whole cooked fish on a plate."
+      },
+      "expected": {
+        "dish": "plate",
+        "items": [
+          {
+            "kind": "fish",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      },
+      "opening": "pan_fire"
+    },
+    {
+      "id": "hard-23",
+      "pair": 12,
+      "group": "recovery",
+      "level": {
+        "id": "hard-map-3",
+        "seed": 2142,
+        "grid": [
+          "########",
+          "#......#",
+          "#.....##",
+          "#......#",
+          "##.....#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            3,
+            0
+          ],
+          "tomato": [
+            5,
+            0
+          ],
+          "carrot": [
+            6,
+            6
+          ],
+          "lettuce": [
+            7,
+            4
+          ],
+          "beef": [
+            6,
+            0
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "spinach": [
+            4,
+            0
+          ],
+          "chicken": [
+            2,
+            0
+          ],
+          "fish": [
+            5,
+            6
+          ],
+          "plates": [
+            1,
+            0
+          ],
+          "pot": [
+            3,
+            6
+          ],
+          "pan": [
+            2,
+            6
+          ],
+          "board": [
+            4,
+            6
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            2
+          ],
+          "tool": [
+            1,
+            6
+          ],
+          "serve": [
+            0,
+            3
+          ],
+          "bin": [
+            7,
+            1
+          ]
+        },
+        "request": "Extinguish the fire, clear the pan, then serve chopped raw spinach salad."
+      },
+      "expected": {
+        "dish": "salad",
+        "items": [
+          {
+            "kind": "spinach",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      },
+      "opening": "pan_fire"
+    },
+    {
+      "id": "hard-24",
+      "pair": 12,
+      "group": "recovery",
+      "level": {
+        "id": "hard-map-3",
+        "seed": 2142,
+        "grid": [
+          "########",
+          "#......#",
+          "#.....##",
+          "#......#",
+          "##.....#",
+          "#......#",
+          "########"
+        ],
+        "spawn": [
+          2,
+          1
+        ],
+        "facing": "down",
+        "horizon": 400,
+        "sites": {
+          "onion": [
+            3,
+            0
+          ],
+          "tomato": [
+            5,
+            0
+          ],
+          "carrot": [
+            6,
+            6
+          ],
+          "lettuce": [
+            7,
+            4
+          ],
+          "beef": [
+            6,
+            0
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "spinach": [
+            4,
+            0
+          ],
+          "chicken": [
+            2,
+            0
+          ],
+          "fish": [
+            5,
+            6
+          ],
+          "plates": [
+            1,
+            0
+          ],
+          "pot": [
+            3,
+            6
+          ],
+          "pan": [
+            2,
+            6
+          ],
+          "board": [
+            4,
+            6
+          ],
+          "prep": [
+            0,
+            1
+          ],
+          "storage": [
+            6,
+            2
+          ],
+          "tool": [
+            1,
+            6
+          ],
+          "serve": [
+            0,
+            3
+          ],
+          "bin": [
+            7,
+            1
+          ]
+        },
+        "request": "Extinguish the fire, clear the pan, then serve a plain bun with whole seared beef."
+      },
+      "expected": {
+        "dish": "burger",
+        "bun": {
+          "kind": "bread",
+          "chopped": false,
+          "cook": "raw"
+        },
+        "items": [
+          {
+            "kind": "beef",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      },
+      "opening": "pan_fire"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "system": "You are the only chef. Choose exactly one station action from the displayed menu. Reply with the action ID alone.",
+  "rules": "The customer wants one plate or an event. All movement and presses advance time. X:take fetches, places, collects or combines. Carry food to pan:take to fry (30 ticks cooked; 70 ticks fire); pick it back up empty-handed or with a plate. Place any food on the board and board:use eight times with empty hands to chop. Put up to three foods in pot:take; each retains its state at loading. Start with pot:use empty-handed; after 20 ticks collect with an empty plate. plates:take gives a plate or plates a held food. A plate can collect from a dispenser, pan or board. Use prep:take to set down, combine or retrieve. Whole bread plus fillings is a burger; all chopped foods without whole bread are a salad. serve:take delivers the held plate and ends the shift. wait advances one tick. A fire can be put out by holding the tool and pressing pan:use five times.",
+  "user_template": "{rules}\n{caption}\nRecent station actions and events: {history}\nMenu: {menu}",
+  "retry_suffix": "\nYour reply did not exactly match a menu ID. Reply with one ID.",
+  "history_length": 6,
+  "enable_thinking": false,
+  "max_new_tokens": 16,
+  "temperature": 0,
+  "retries": 1,
+  "fallback": "wait",
+  "checkpoint": "qwen4_35b_ms",
+  "validation_single_steps_per_case": 3,
+  "validation_batch": 6,
+  "test_batch": 8
+}

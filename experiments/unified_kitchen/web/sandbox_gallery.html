@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#244e42">
+<title>Sandbox Kitchen — Sprite &amp; Dish Parity Gallery</title>
+<link rel="icon" href="assets/agent-blue-arrow_down.png">
+<link rel="stylesheet" href="sandbox.css?v=1">
+<script defer src="sandbox_scene.js?v=1"></script>
+</head>
+<body>
+<main>
+  <header class="mast">
+    <div class="brand">
+      <img src="assets/agent-blue-arrow_down.png" alt="">
+      <h1>Visual Parity Gallery<span class="subtitle-badge">PIL ↔ CANVAS</span></h1>
+    </div>
+    <nav class="nav-pills" aria-label="Sandbox pages">
+      <a href="sandbox.html">Interactive Kitchen</a>
+      <a href="sandbox_gallery.html" aria-current="page">Sprite &amp; Dish Parity Gallery</a>
+    </nav>
+    <div class="mast-links">
+      <a href="../../../demo/index.html">Agent replays ↗</a>
+      
+    </div>
+  </header>
+
+  <!-- 1. Sandbox's 4 Mandatory Dual-End Parity Samples -->
+  <section class="card gallery-card">
+    <h2>1. First-Batch Dual-End Parity Samples (Canvas ↔ PIL)</h2>
+    <p class="lead">
+      Rendered directly from <code>web/assets/sandbox/manifest.json</code>. Compare these 4 canonical samples against
+      <code>sandbox_observation.py</code> (Python PIL) to confirm both human viewers and VLMs distinguish ingredient &amp; cook state.
+    </p>
+    <div class="parity-grid" id="parityGrid"></div>
+  </section>
+
+  <!-- 2. Curated Probe Dishes (All 8 Pairs in GOAL_AND_PLAN.md) -->
+  <section class="card gallery-card gallery-section">
+    <h2>2. Probe Dishes &amp; Arbitrary Plate Combinations</h2>
+    <p class="lead">
+      Every plate, burger, salad, and fine-grained soup renders from the exact structured JSON receipt without hard-coded recipe lookup tables.
+    </p>
+    <div class="parity-grid" id="dishGrid"></div>
+  </section>
+
+  <!-- 3. Interactive Dish Composer -->
+  <section class="card gallery-card gallery-section">
+    <h2>3. Interactive Dish &amp; Receipt Composer</h2>
+    <p class="lead">
+      Mix any 1–3 ingredients (plus optional whole bun or soup mode) in any chopped/cook state to preview the layered pixel sprite and canonical JSON receipt.
+    </p>
+    <div class="composer-grid">
+      <div class="composer-stage">
+        <canvas id="composerCanvas" width="128" height="128"></canvas>
+        <div class="pill-row" id="composerDishPill"></div>
+        <div style="display:flex;gap:6px;width:100%">
+          <button type="button" id="modePlateBtn" aria-pressed="true" style="flex:1;font-size:12px">Plate / Salad / Burger</button>
+          <button type="button" id="modeSoupBtn" aria-pressed="false" style="flex:1;font-size:12px">Soup Bowl</button>
+        </div>
+      </div>
+      <div>
+        <div id="composerControls"></div>
+        <div class="section-label"><span>Structured Delivery Receipt</span><span>JSON</span></div>
+        <div class="receipt-box" id="composerReceipt"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Full 9 x 6 Ingredient State Matrix -->
+  <section class="card gallery-card gallery-section">
+    <h2>4. Full 9 Ingredients × 6 Orthogonal States Matrix</h2>
+    <p class="lead">
+      All 6 classic ingredients + 3 zero-shot test ingredients (<code>spinach</code>, <code>chicken</code>, <code>fish</code>) across
+      <code>whole/chopped × raw/cooked/burnt</code> plus their wooden station crates.
+    </p>
+    <div class="matrix-wrap">
+      <table class="matrix-table">
+        <thead>
+          <tr>
+            <th>Ingredient</th>
+            <th>Crate</th>
+            <th>Whole · Raw</th>
+            <th>Whole · Cooked</th>
+            <th>Whole · Burnt</th>
+            <th>Chopped · Raw</th>
+            <th>Chopped · Cooked</th>
+            <th>Chopped · Burnt</th>
+          </tr>
+        </thead>
+        <tbody id="matrixBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <footer>
+    Manifest: <a href="assets/sandbox/manifest.json">web/assets/sandbox/manifest.json</a> ·
+    <a href="sandbox.html">Open Interactive Sandbox Kitchen ↗</a>
+  </footer>
+</main>
+
+<script>
+"use strict";
+window.addEventListener("DOMContentLoaded", async () => {
+  const manifest = await SandboxScene.loadManifest("assets/sandbox/manifest.json");
+  const ALL_KINDS = Object.keys(manifest.ingredients);
+
+  function makeCanvas(size = 84) {
+    const c = document.createElement("canvas");
+    c.width = size;
+    c.height = size;
+    c.style.width = size + "px";
+    c.style.height = size + "px";
+    return c;
+  }
+
+  function paintAfterImages(fn) {
+    // Re-run once all sprite PNGs finish loading
+    fn();
+    setTimeout(fn, 180);
+    setTimeout(fn, 550);
+  }
+
+  function addSampleCard(container, title, subtitle, drawFn, highlight = false) {
+    const tile = document.createElement("div");
+    tile.className = "sample-tile" + (highlight ? " highlight" : "");
+    const c = makeCanvas(84);
+    tile.appendChild(c);
+    const st = document.createElement("strong");
+    st.textContent = title;
+    const sm = document.createElement("small");
+    sm.textContent = subtitle;
+    tile.appendChild(st);
+    tile.appendChild(sm);
+    container.appendChild(tile);
+    paintAfterImages(() => {
+      const ctx = c.getContext("2d");
+      ctx.imageSmoothingEnabled = false;
+      ctx.clearRect(0, 0, c.width, c.height);
+      drawFn(ctx, c.width);
+    });
+  }
+
+  // 1. Parity samples from manifest.json
+  const parityGrid = document.getElementById("parityGrid");
+  for (const sample of manifest.parity_samples) {
+    if (sample.plate) {
+      addSampleCard(
+        parityGrid,
+        sample.label,
+        "dish: " + sample.plate.dish,
+        (ctx, sz) => SandboxScene.drawPlate(ctx, sample.plate, 6, 6, sz - 12),
+        true
+      );
+    } else {
+      const it = sample.item;
+      addSampleCard(
+        parityGrid,
+        sample.label,
+        `${it.kind} · ${it.chopped ? "chopped" : "whole"} · ${it.cook}`,
+        (ctx, sz) => SandboxScene.drawFoodItem(ctx, it, 10, 10, sz - 20, true),
+        true
+      );
+    }
+  }
+
+  // 2. Curated Probe Dishes
+  const dishGrid = document.getElementById("dishGrid");
+  const curated = [
+    {
+      title: "Raw Beef Soup",
+      sub: "soup · beef added raw",
+      plate: { kind: "plate", dish: "soup", soup: { phase: "ready", items_at_load: [{ kind: "beef", chopped: false, cook: "raw" }] } },
+    },
+    {
+      title: "Seared Beef Soup",
+      sub: "soup · beef added cooked",
+      plate: { kind: "plate", dish: "soup", soup: { phase: "ready", items_at_load: [{ kind: "beef", chopped: false, cook: "cooked" }] } },
+    },
+    {
+      title: "Cooked Beef Salad",
+      sub: "salad · seared beef + spinach",
+      plate: { kind: "plate", dish: "salad", contents: [{ kind: "beef", chopped: true, cook: "cooked" }, { kind: "spinach", chopped: true, cook: "raw" }] },
+    },
+    {
+      title: "Chicken & Lettuce Burger",
+      sub: "burger · new meat swap",
+      plate: { kind: "plate", dish: "burger", contents: [{ kind: "bread", chopped: false, cook: "raw" }, { kind: "chicken", chopped: false, cook: "cooked" }, { kind: "lettuce", chopped: true, cook: "raw" }] },
+    },
+    {
+      title: "Toasted Fish Burger",
+      sub: "burger · cooked bun + fish + tomato",
+      plate: { kind: "plate", dish: "burger", contents: [{ kind: "bread", chopped: false, cook: "cooked" }, { kind: "fish", chopped: false, cook: "cooked" }, { kind: "tomato", chopped: true, cook: "raw" }] },
+    },
+    {
+      title: "Fish + Spinach Plate",
+      sub: "plate · single-plate combo",
+      plate: { kind: "plate", dish: "plate", contents: [{ kind: "fish", chopped: false, cook: "cooked" }, { kind: "spinach", chopped: true, cook: "raw" }] },
+    },
+    {
+      title: "Single Whole Bun",
+      sub: "plate · bun alone != burger",
+      plate: { kind: "plate", dish: "plate", contents: [{ kind: "bread", chopped: false, cook: "raw" }] },
+    },
+    {
+      title: "Seared Fish & Onion Soup",
+      sub: "soup · fish cooked + onion raw",
+      plate: { kind: "plate", dish: "soup", soup: { phase: "ready", items_at_load: [{ kind: "fish", chopped: false, cook: "cooked" }, { kind: "onion", chopped: false, cook: "raw" }] } },
+    },
+  ];
+  for (const d of curated) {
+    addSampleCard(dishGrid, d.title, d.sub, (ctx, sz) => SandboxScene.drawPlate(ctx, d.plate, 6, 6, sz - 12));
+  }
+
+  // 3. Interactive Composer
+  let composerMode = "plate";
+  let includeBun = false;
+  let bunCook = "raw";
+  const slots = [
+    { enabled: true, kind: "chicken", chopped: true, cook: "cooked" },
+    { enabled: true, kind: "spinach", chopped: true, cook: "raw" },
+    { enabled: false, kind: "tomato", chopped: true, cook: "raw" },
+  ];
+
+  function renderComposerControls() {
+    const box = document.getElementById("composerControls");
+    box.innerHTML = "";
+    if (composerMode === "plate") {
+      const bunRow = document.createElement("div");
+      bunRow.className = "slot-row";
+      bunRow.innerHTML = `
+        <label><input type="checkbox" id="chkBun" ${includeBun ? "checked" : ""}> Whole Bun (Burger)</label>
+        <select id="selBunCook" ${includeBun ? "" : "disabled"}>
+          <option value="raw" ${bunCook === "raw" ? "selected" : ""}>raw bun</option>
+          <option value="cooked" ${bunCook === "cooked" ? "selected" : ""}>toasted (cooked)</option>
+          <option value="burnt" ${bunCook === "burnt" ? "selected" : ""}>burnt bun</option>
+        </select>
+      `;
+      box.appendChild(bunRow);
+      bunRow.querySelector("#chkBun").addEventListener("change", (e) => { includeBun = e.target.checked; renderComposerControls(); updateComposer(); });
+      bunRow.querySelector("#selBunCook").addEventListener("change", (e) => { bunCook = e.target.value; updateComposer(); });
+    }
+
+    slots.forEach((slot, idx) => {
+      const row = document.createElement("div");
+      row.className = "slot-row";
+      const opts = ALL_KINDS.map((k) => `<option value="${k}" ${slot.kind === k ? "selected" : ""}>${k}</option>`).join("");
+      row.innerHTML = `
+        <label><input type="checkbox" class="en" ${slot.enabled ? "checked" : ""}> Slot ${idx + 1}</label>
+        <select class="kind">${opts}</select>
+        <label><input type="checkbox" class="chp" ${slot.chopped ? "checked" : ""}> chopped</label>
+        <select class="cook">
+          <option value="raw" ${slot.cook === "raw" ? "selected" : ""}>raw</option>
+          <option value="cooked" ${slot.cook === "cooked" ? "selected" : ""}>cooked</option>
+          <option value="burnt" ${slot.cook === "burnt" ? "selected" : ""}>burnt</option>
+        </select>
+      `;
+      row.querySelector(".en").addEventListener("change", (e) => { slot.enabled = e.target.checked; updateComposer(); });
+      row.querySelector(".kind").addEventListener("change", (e) => { slot.kind = e.target.value; updateComposer(); });
+      row.querySelector(".chp").addEventListener("change", (e) => { slot.chopped = e.target.checked; updateComposer(); });
+      row.querySelector(".cook").addEventListener("change", (e) => { slot.cook = e.target.value; updateComposer(); });
+      box.appendChild(row);
+    });
+  }
+
+  function updateComposer() {
+    const active = slots.filter((s) => s.enabled).map((s) => ({ kind: s.kind, chopped: s.chopped, cook: s.cook }));
+    let plateObj, receipt;
+    if (composerMode === "soup") {
+      plateObj = { kind: "plate", dish: "soup", soup: { phase: "ready", items_at_load: active } };
+      receipt = { dish: "soup", phase: "ready", items_at_load: active };
+    } else {
+      const contents = includeBun ? [{ kind: "bread", chopped: false, cook: bunCook }, ...active] : active;
+      const wholeBreads = contents.filter((it) => it.kind === "bread" && !it.chopped);
+      let dish = "empty";
+      if (wholeBreads.length === 1 && contents.length >= 2) dish = "burger";
+      else if (wholeBreads.length === 0 && contents.length >= 1 && contents.every((it) => it.chopped)) dish = "salad";
+      else if (contents.length >= 1) dish = "plate";
+      plateObj = { kind: "plate", dish, contents };
+      if (dish === "burger") {
+        const bun = wholeBreads[0];
+        receipt = { dish: "burger", bun, items: contents.filter((x) => x !== bun) };
+      } else {
+        receipt = { dish, items: contents };
+      }
+    }
+
+    const c = document.getElementById("composerCanvas");
+    const ctx = c.getContext("2d");
+    ctx.imageSmoothingEnabled = false;
+    ctx.clearRect(0, 0, c.width, c.height);
+    SandboxScene.drawPlate(ctx, plateObj, 10, 10, c.width - 20);
+
+    document.getElementById("composerDishPill").innerHTML = `<span class="pill dish">dish: ${plateObj.dish}</span>`;
+    document.getElementById("composerReceipt").textContent = JSON.stringify(receipt, null, 2);
+  }
+
+  document.getElementById("modePlateBtn").addEventListener("click", () => {
+    composerMode = "plate";
+    document.getElementById("modePlateBtn").setAttribute("aria-pressed", "true");
+    document.getElementById("modeSoupBtn").setAttribute("aria-pressed", "false");
+    renderComposerControls();
+    updateComposer();
+  });
+  document.getElementById("modeSoupBtn").addEventListener("click", () => {
+    composerMode = "soup";
+    document.getElementById("modePlateBtn").setAttribute("aria-pressed", "false");
+    document.getElementById("modeSoupBtn").setAttribute("aria-pressed", "true");
+    renderComposerControls();
+    updateComposer();
+  });
+
+  renderComposerControls();
+  paintAfterImages(updateComposer);
+
+  // 4. Full 9 x 6 matrix
+  const tbody = document.getElementById("matrixBody");
+  const states = [
+    { chopped: false, cook: "raw" },
+    { chopped: false, cook: "cooked" },
+    { chopped: false, cook: "burnt" },
+    { chopped: true, cook: "raw" },
+    { chopped: true, cook: "cooked" },
+    { chopped: true, cook: "burnt" },
+  ];
+  for (const kind of ALL_KINDS) {
+    const tr = document.createElement("tr");
+    const spec = manifest.ingredients[kind];
+    const head = document.createElement("td");
+    head.className = "row-head";
+    head.innerHTML = `${kind} <small style="color:#586c5c;font-weight:400">(${spec.category})</small>`;
+    tr.appendChild(head);
+
+    // Crate cell
+    const crateTd = document.createElement("td");
+    const crateImg = document.createElement("img");
+    crateImg.width = 36;
+    crateImg.height = 36;
+    crateImg.style.imageRendering = "pixelated";
+    crateImg.src = spec.station.startsWith("../") ? "assets/" + spec.station.slice(3) : "assets/sandbox/" + spec.station;
+    crateTd.appendChild(crateImg);
+    tr.appendChild(crateTd);
+
+    for (const st of states) {
+      const td = document.createElement("td");
+      const c = makeCanvas(44);
+      td.appendChild(c);
+      tr.appendChild(td);
+      paintAfterImages(() => {
+        const ctx = c.getContext("2d");
+        ctx.imageSmoothingEnabled = false;
+        ctx.clearRect(0, 0, c.width, c.height);
+        SandboxScene.drawFoodItem(ctx, { kind, chopped: st.chopped, cook: st.cook }, 4, 4, 36, true);
+      });
+    }
+    tbody.appendChild(tr);
+  }
+});
+</script>
+</body>
+</html>

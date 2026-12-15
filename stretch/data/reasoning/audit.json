@@ -1,0 +1,11 @@
+{
+  "n": 24,
+  "passed": 24,
+  "baseline": 12,
+  "gain": 12,
+  "loss": 0,
+  "calls_attributed": 30,
+  "reasoning_present": 27,
+  "mean_brain_seconds": 4.218882499999999,
+  "source_sha256": "4378b41e2bb8155900f1eb6d3b480f1574c62e2c267a3df57748ee00f784ecd9"
+}

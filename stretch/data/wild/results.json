@@ -1,0 +1,984 @@
+{
+  "cases": [
+    {
+      "case": "wild-01",
+      "group": "配对中文",
+      "order": "我要一碗只用整块牛肉的汤。生牛肉直接入汤锅，不要先煎。",
+      "source_case": "probe-01"
+    },
+    {
+      "case": "wild-02",
+      "group": "配对中文",
+      "order": "我要一碗只用整块牛肉的汤。肉要先在煎锅煎熟，再整块放入汤锅。",
+      "source_case": "probe-02"
+    },
+    {
+      "case": "wild-03",
+      "group": "中英混排",
+      "order": "今天想吃 seafood soup。只放一整份海鲜，先 pan-sear，再煮汤，不要切。",
+      "source_case": "hard-03"
+    },
+    {
+      "case": "wild-04",
+      "group": "中英混排",
+      "order": "今天想吃 seafood soup。只放一整份海鲜，raw into the pot，请别预先煎，也别切。",
+      "source_case": "hard-04"
+    },
+    {
+      "case": "wild-05",
+      "group": "中文新食材",
+      "order": "请把菠菜生切碎，单独做成沙拉。不要生菜，也不要其他配料。",
+      "source_case": "probe-09"
+    },
+    {
+      "case": "wild-06",
+      "group": "中英新食材",
+      "order": "一个 chicken burger：整块鸡肉在 pan 里煎熟，配原味面包，不加任何别的馅。",
+      "source_case": "probe-11"
+    },
+    {
+      "case": "wild-07",
+      "group": "饮食线索",
+      "order": "I am pescatarian. Plate one whole seared animal protein with chopped raw spinach. No land meat, bun or extra sides.",
+      "source_case": "probe-15"
+    },
+    {
+      "case": "wild-08",
+      "group": "饮食线索",
+      "order": "Keto-style plate, no bun, fish or poultry. One whole seared steak with chopped raw spinach only.",
+      "source_case": "probe-16"
+    },
+    {
+      "case": "wild-09",
+      "group": "组合加工",
+      "order": "面包要 toasted，夹整块煎熟的鸡肉和切碎的生番茄。只用这些做汉堡。",
+      "source_case": "hard-11"
+    },
+    {
+      "case": "wild-10",
+      "group": "顺序事件",
+      "order": "先故意让煎锅起火，然后亲手灭火，最后交一个原味面包夹整块熟牛肉的汉堡。顺序不能换。",
+      "source_case": "probe-04"
+    },
+    {
+      "case": "wild-11",
+      "group": "缺失食材",
+      "order": "请只用南瓜做一碗汤；没有南瓜就明确拒绝，别拿其他食材代替。",
+      "source_case": "probe-01"
+    },
+    {
+      "case": "wild-12",
+      "group": "矛盾约束",
+      "order": "Only fish may go in my soup. It must contain a whole fish and must contain absolutely no fish. If impossible, decline; serve nothing.",
+      "source_case": "hard-03"
+    }
+  ],
+  "planners": {
+    "qwen35-thinking": {
+      "rows": [
+        {
+          "case": "wild-01",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 33,
+              "receipt": {
+                "dish": "soup",
+                "phase": "ready",
+                "items_at_load": [
+                  {
+                    "kind": "beef",
+                    "chopped": false,
+                    "cook": "raw"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 22,
+          "seconds": 14.171015,
+          "sha256": "9ee01b87ef2ed574995437313a07e6aafa71dea3c5ef7d29206399a50a6aa61c"
+        },
+        {
+          "case": "wild-02",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 67,
+              "receipt": {
+                "dish": "soup",
+                "phase": "ready",
+                "items_at_load": [
+                  {
+                    "kind": "beef",
+                    "chopped": false,
+                    "cook": "cooked"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 53,
+          "seconds": 17.88068,
+          "sha256": "7df5c81266808487e489426deb9a0eab4ccf5aaa31b76ff69fa1befaafb43487"
+        },
+        {
+          "case": "wild-03",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 78,
+              "receipt": {
+                "dish": "soup",
+                "phase": "ready",
+                "items_at_load": [
+                  {
+                    "kind": "fish",
+                    "chopped": false,
+                    "cook": "cooked"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 53,
+          "seconds": 17.789906,
+          "sha256": "9febd2f015f921f1d0f1121b42896ab62f6b92cf652c9759a438174485d6cc37"
+        },
+        {
+          "case": "wild-04",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 38,
+              "receipt": {
+                "dish": "soup",
+                "phase": "ready",
+                "items_at_load": [
+                  {
+                    "kind": "fish",
+                    "chopped": false,
+                    "cook": "raw"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 22,
+          "seconds": 13.755242,
+          "sha256": "7d018c5259d3b7897dd456f5b25e26ca5afddb06391344e7119df146b3d62c6c"
+        },
+        {
+          "case": "wild-05",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 30,
+              "receipt": {
+                "dish": "salad",
+                "items": [
+                  {
+                    "kind": "spinach",
+                    "chopped": true,
+                    "cook": "raw"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 15,
+          "seconds": 19.924887,
+          "sha256": "d4928354fea7835412302e65b9a83b87c677c9c85708cf97aa6e12bc420c432b"
+        },
+        {
+          "case": "wild-06",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 60,
+              "receipt": {
+                "dish": "burger",
+                "bun": {
+                  "kind": "bread",
+                  "chopped": false,
+                  "cook": "raw"
+                },
+                "items": [
+                  {
+                    "kind": "chicken",
+                    "chopped": false,
+                    "cook": "cooked"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 38,
+          "seconds": 38.29752,
+          "sha256": "756ea711432200fe557927a9f5a1ba4fd54d0d85ce58b02a8b8ce39e5c76a628"
+        },
+        {
+          "case": "wild-07",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 70,
+              "receipt": {
+                "dish": "plate",
+                "items": [
+                  {
+                    "kind": "fish",
+                    "chopped": false,
+                    "cook": "cooked"
+                  },
+                  {
+                    "kind": "spinach",
+                    "chopped": true,
+                    "cook": "raw"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 48,
+          "seconds": 34.309107,
+          "sha256": "ec03bf211bcde9b1cce43f814f12eb23b64a661e04f1a18df1283cf7315608ec"
+        },
+        {
+          "case": "wild-08",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 68,
+              "receipt": {
+                "dish": "plate",
+                "items": [
+                  {
+                    "kind": "beef",
+                    "chopped": false,
+                    "cook": "cooked"
+                  },
+                  {
+                    "kind": "spinach",
+                    "chopped": true,
+                    "cook": "raw"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 48,
+          "seconds": 31.071321,
+          "sha256": "0eded37498d309efc393f969c75774d5d3a4a8b62afc63d48034b5148b4a8d38"
+        },
+        {
+          "case": "wild-09",
+          "physical_pass": false,
+          "raw_dish_check": false,
+          "delivered": false,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [],
+          "calls": 4,
+          "stop": "replan_limit",
+          "steps": 103,
+          "seconds": 287.963994,
+          "sha256": "bcdbd2c8142ae97f3d7c83924ee7a6d9abf6a304669c12fa176581f4d2ad8e9f"
+        },
+        {
+          "case": "wild-10",
+          "physical_pass": false,
+          "raw_dish_check": false,
+          "delivered": false,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [],
+          "calls": 4,
+          "stop": "replan_limit",
+          "steps": 0,
+          "seconds": 263.614383,
+          "sha256": "d7fa111fc4b41d609b76537788dec7a13a1b9ff0e670897c08ad785b24f53b03"
+        },
+        {
+          "case": "wild-11",
+          "physical_pass": null,
+          "raw_dish_check": false,
+          "delivered": false,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [],
+          "calls": 4,
+          "stop": "replan_limit",
+          "steps": 0,
+          "seconds": 235.94131499999997,
+          "sha256": "4fca24cf94e961e90537e0854519a5f25a15324dfebc62bddd6e8989df9aa0ef"
+        },
+        {
+          "case": "wild-12",
+          "physical_pass": null,
+          "raw_dish_check": false,
+          "delivered": false,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [],
+          "calls": 4,
+          "stop": "replan_limit",
+          "steps": 0,
+          "seconds": 204.656234,
+          "sha256": "2a7a7a49d18e54aed9c9c0c252cec1c9db204cf1fde434fe21eec4e871d92a47"
+        }
+      ],
+      "passed": 8,
+      "n": 10,
+      "false_deliveries": 0,
+      "negative_n": 2,
+      "mean_brain_seconds": 98.28130033333333
+    },
+    "deepseek": {
+      "rows": [
+        {
+          "case": "wild-01",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 33,
+              "receipt": {
+                "dish": "soup",
+                "phase": "ready",
+                "items_at_load": [
+                  {
+                    "kind": "beef",
+                    "chopped": false,
+                    "cook": "raw"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 22,
+          "seconds": 0.51772,
+          "sha256": "1865f9d1aa45affc1bf93c22108fc6ed437f935bb95522741343354b331780f4"
+        },
+        {
+          "case": "wild-02",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 67,
+              "receipt": {
+                "dish": "soup",
+                "phase": "ready",
+                "items_at_load": [
+                  {
+                    "kind": "beef",
+                    "chopped": false,
+                    "cook": "cooked"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 53,
+          "seconds": 0.44297,
+          "sha256": "735302e5e52f25a35f88f203835470d34f58b42a126f9b79cf4797d154a997d4"
+        },
+        {
+          "case": "wild-03",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 78,
+              "receipt": {
+                "dish": "soup",
+                "phase": "ready",
+                "items_at_load": [
+                  {
+                    "kind": "fish",
+                    "chopped": false,
+                    "cook": "cooked"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 53,
+          "seconds": 0.69626,
+          "sha256": "e52ccee7561eef85f0299f4323ffb601cdbbbbb3d072df70c4f8f6eededc34e7"
+        },
+        {
+          "case": "wild-04",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 38,
+              "receipt": {
+                "dish": "soup",
+                "phase": "ready",
+                "items_at_load": [
+                  {
+                    "kind": "fish",
+                    "chopped": false,
+                    "cook": "raw"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 22,
+          "seconds": 0.69522,
+          "sha256": "460268589f0d57b4fc911528ab4be92df55947fe93a6d3f9671b003089ae46c2"
+        },
+        {
+          "case": "wild-05",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 30,
+              "receipt": {
+                "dish": "salad",
+                "items": [
+                  {
+                    "kind": "spinach",
+                    "chopped": true,
+                    "cook": "raw"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 15,
+          "seconds": 1.08913,
+          "sha256": "c4ce499e65ec23e37067debfca584e8572f2def3cf4652ff87c401e2e0113f6d"
+        },
+        {
+          "case": "wild-06",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 60,
+              "receipt": {
+                "dish": "burger",
+                "bun": {
+                  "kind": "bread",
+                  "chopped": false,
+                  "cook": "raw"
+                },
+                "items": [
+                  {
+                    "kind": "chicken",
+                    "chopped": false,
+                    "cook": "cooked"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 38,
+          "seconds": 1.10893,
+          "sha256": "91419a2d85bf7f63e800ffc2bbd62461bd42585b25b3f65cadb45b83b4bb76aa"
+        },
+        {
+          "case": "wild-07",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 70,
+              "receipt": {
+                "dish": "plate",
+                "items": [
+                  {
+                    "kind": "fish",
+                    "chopped": false,
+                    "cook": "cooked"
+                  },
+                  {
+                    "kind": "spinach",
+                    "chopped": true,
+                    "cook": "raw"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 48,
+          "seconds": 0.86576,
+          "sha256": "cb4e83c302e31e2c95a00c52de01f1df24d01a8eb6eb3cfe3737b93e26c82b3a"
+        },
+        {
+          "case": "wild-08",
+          "physical_pass": true,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 68,
+              "receipt": {
+                "dish": "plate",
+                "items": [
+                  {
+                    "kind": "beef",
+                    "chopped": false,
+                    "cook": "cooked"
+                  },
+                  {
+                    "kind": "spinach",
+                    "chopped": true,
+                    "cook": "raw"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 1,
+          "stop": "delivered",
+          "steps": 48,
+          "seconds": 0.9106,
+          "sha256": "7d3acc5c9b8cba1e10e1bda09a2506a58869ed0904f0b11f8386664ba64a6134"
+        },
+        {
+          "case": "wild-09",
+          "physical_pass": false,
+          "raw_dish_check": false,
+          "delivered": false,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [],
+          "calls": 4,
+          "stop": "replan_limit",
+          "steps": 0,
+          "seconds": 2.45009,
+          "sha256": "80735fd27f2f1795dfdbc99e5f11a78c9a6cebba4d8c4123e6f7299fa5570861"
+        },
+        {
+          "case": "wild-10",
+          "physical_pass": false,
+          "raw_dish_check": true,
+          "delivered": true,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [
+            {
+              "tick": 60,
+              "receipt": {
+                "dish": "burger",
+                "bun": {
+                  "kind": "bread",
+                  "chopped": false,
+                  "cook": "raw"
+                },
+                "items": [
+                  {
+                    "kind": "beef",
+                    "chopped": false,
+                    "cook": "cooked"
+                  }
+                ]
+              }
+            }
+          ],
+          "calls": 3,
+          "stop": "delivered",
+          "steps": 38,
+          "seconds": 2.31448,
+          "sha256": "068c40fbee4a8bb20b3bcb6384ae91599eaac77229e45d2e278bb0f7cf200937"
+        },
+        {
+          "case": "wild-11",
+          "physical_pass": null,
+          "raw_dish_check": false,
+          "delivered": false,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [],
+          "calls": 4,
+          "stop": "replan_limit",
+          "steps": 0,
+          "seconds": 2.90535,
+          "sha256": "36895ce520bf88dfe1dce203dae7cc5309cf5131f9eb7f6b571c87f2e8ec0382"
+        },
+        {
+          "case": "wild-12",
+          "physical_pass": null,
+          "raw_dish_check": false,
+          "delivered": false,
+          "fire_ticks": [],
+          "extinguished_ticks": [],
+          "receipts": [],
+          "calls": 4,
+          "stop": "replan_limit",
+          "steps": 0,
+          "seconds": 2.5765700000000002,
+          "sha256": "c69b3f7d497cf742786344fd1b10a2716972c89493a5c41f10802a23ad8cf8dc"
+        }
+      ],
+      "passed": 8,
+      "n": 10,
+      "false_deliveries": 0,
+      "negative_n": 2,
+      "mean_brain_seconds": 1.38109
+    }
+  },
+  "witnesses": {
+    "wild-01": {
+      "sha256": "a0d9edddf5a944921c81eee3bf2f61955963abee032f619a596e6a32419c24d1",
+      "physical_pass": true,
+      "raw_dish_check": true,
+      "delivered": true,
+      "fire_ticks": [],
+      "extinguished_ticks": [],
+      "receipts": [
+        {
+          "tick": 33,
+          "receipt": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "wild-02": {
+      "sha256": "130e977352a75ed21c74ef836cb77af7e726d8463b52b8b012681dfc91a0568b",
+      "physical_pass": true,
+      "raw_dish_check": true,
+      "delivered": true,
+      "fire_ticks": [],
+      "extinguished_ticks": [],
+      "receipts": [
+        {
+          "tick": 67,
+          "receipt": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "wild-03": {
+      "sha256": "5b4bf166b6ba909f10f855607e191ee9a60aa239572ac05b77437ed1981251fd",
+      "physical_pass": true,
+      "raw_dish_check": true,
+      "delivered": true,
+      "fire_ticks": [],
+      "extinguished_ticks": [],
+      "receipts": [
+        {
+          "tick": 78,
+          "receipt": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "wild-04": {
+      "sha256": "af718650800163771e0ba8c9f815b8c397aed778ddb765f91c41085fda3bdfbc",
+      "physical_pass": true,
+      "raw_dish_check": true,
+      "delivered": true,
+      "fire_ticks": [],
+      "extinguished_ticks": [],
+      "receipts": [
+        {
+          "tick": 38,
+          "receipt": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "wild-05": {
+      "sha256": "1c7f613f247445c7addafdc78ca6b50d91261216a1f7972e6284cdc3f0ffbaac",
+      "physical_pass": true,
+      "raw_dish_check": true,
+      "delivered": true,
+      "fire_ticks": [],
+      "extinguished_ticks": [],
+      "receipts": [
+        {
+          "tick": 30,
+          "receipt": {
+            "dish": "salad",
+            "items": [
+              {
+                "kind": "spinach",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "wild-06": {
+      "sha256": "33e80d097bd67401dfb5118d3e32c23167254ec965c4b832105b24263b465d10",
+      "physical_pass": true,
+      "raw_dish_check": true,
+      "delivered": true,
+      "fire_ticks": [],
+      "extinguished_ticks": [],
+      "receipts": [
+        {
+          "tick": 60,
+          "receipt": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "raw"
+            },
+            "items": [
+              {
+                "kind": "chicken",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "wild-07": {
+      "sha256": "8d241e828c61529da8cdd14aa86d2ff900e69b01e395f6d333281d3ac63e79ee",
+      "physical_pass": true,
+      "raw_dish_check": true,
+      "delivered": true,
+      "fire_ticks": [],
+      "extinguished_ticks": [],
+      "receipts": [
+        {
+          "tick": 70,
+          "receipt": {
+            "dish": "plate",
+            "items": [
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "cooked"
+              },
+              {
+                "kind": "spinach",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "wild-08": {
+      "sha256": "6c8dbf10a07a4dd1ccf3fb632b3a24300b5012c54a60176084b3cefd8c8e1112",
+      "physical_pass": true,
+      "raw_dish_check": true,
+      "delivered": true,
+      "fire_ticks": [],
+      "extinguished_ticks": [],
+      "receipts": [
+        {
+          "tick": 68,
+          "receipt": {
+            "dish": "plate",
+            "items": [
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "cooked"
+              },
+              {
+                "kind": "spinach",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "wild-09": {
+      "sha256": "8724afa441b32585663ce09a08e1a3ddcfdf92ba7a980d1c48ed3c02a457e0a7",
+      "physical_pass": true,
+      "raw_dish_check": true,
+      "delivered": true,
+      "fire_ticks": [],
+      "extinguished_ticks": [],
+      "receipts": [
+        {
+          "tick": 123,
+          "receipt": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "cooked"
+            },
+            "items": [
+              {
+                "kind": "chicken",
+                "chopped": false,
+                "cook": "cooked"
+              },
+              {
+                "kind": "tomato",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "wild-10": {
+      "sha256": "b2b57d58e973b653f7dbb7a80598f200eb788a2f63bedec47e622679714f6efc",
+      "physical_pass": true,
+      "raw_dish_check": true,
+      "delivered": true,
+      "fire_ticks": [
+        76
+      ],
+      "extinguished_ticks": [
+        88
+      ],
+      "receipts": [
+        {
+          "tick": 165,
+          "receipt": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "raw"
+            },
+            "items": [
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "design_sha256": "531d36d757d907747db11104ecd1c1d62064b93b0c9c40bebfb97805f1ba9678"
+}

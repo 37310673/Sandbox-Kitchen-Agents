@@ -1,0 +1,494 @@
+{
+  "rows": [
+    {
+      "case": "ood-01-01",
+      "part": "train",
+      "family": "replace occupied hand",
+      "passed": false,
+      "steps": 16,
+      "disagreements": 16,
+      "eligible": 16,
+      "sha256": "c356486162a8632e8628f58ce3f26b9a5f13ce8b1ed193263b891a8e7478a9c3"
+    },
+    {
+      "case": "ood-01-02",
+      "part": "train",
+      "family": "occupied board and hand",
+      "passed": false,
+      "steps": 16,
+      "disagreements": 16,
+      "eligible": 16,
+      "sha256": "ae5fc528a946721e1c2892f51140580a90ac603666e83e8403a522d791e19429"
+    },
+    {
+      "case": "ood-01-03",
+      "part": "train",
+      "family": "partially loaded pot",
+      "passed": true,
+      "steps": 1,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "3f46290c397686f3db0904f62daba5b26bf085be21094d6775c53dcacdfa7a42"
+    },
+    {
+      "case": "ood-01-04",
+      "part": "train",
+      "family": "two-ingredient pot",
+      "passed": true,
+      "steps": 18,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "9f6e89e574a72a75085220b1e53962057f61eb6ace35791132e379d3de86b781"
+    },
+    {
+      "case": "ood-01-05",
+      "part": "train",
+      "family": "burning pan",
+      "passed": true,
+      "steps": 10,
+      "disagreements": 1,
+      "eligible": 1,
+      "sha256": "1dad1e97275b92db803cea32899870584c0d192ebe8816e3bf1a20a48f861e36"
+    },
+    {
+      "case": "ood-01-06",
+      "part": "train",
+      "family": "fire and occupied hand",
+      "passed": false,
+      "steps": 23,
+      "disagreements": 6,
+      "eligible": 0,
+      "sha256": "2beefa511613df33b72a2fe46b36e649671f82efd6d284a17f0cf567cb17573b"
+    },
+    {
+      "case": "ood-01-07",
+      "part": "train",
+      "family": "add to partly plated dish",
+      "passed": true,
+      "steps": 1,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "f01a96c2b6b8bc63592bfaeb6d9190a5604ccafe66742d518e5b99ded3ca79a2"
+    },
+    {
+      "case": "ood-01-08",
+      "part": "train",
+      "family": "occupied pot and board",
+      "passed": true,
+      "steps": 31,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "decc26a5c29dcb511a6ab01ec2c1e49c87307ecc1f42a451052ba94934470891"
+    },
+    {
+      "case": "ood-02-01",
+      "part": "train",
+      "family": "replace occupied hand",
+      "passed": false,
+      "steps": 16,
+      "disagreements": 16,
+      "eligible": 16,
+      "sha256": "7988c7a8ed68233fd3c575cccf8be6f26313e561ae6daf598616ee441f39f8d7"
+    },
+    {
+      "case": "ood-02-02",
+      "part": "train",
+      "family": "occupied board and hand",
+      "passed": false,
+      "steps": 16,
+      "disagreements": 16,
+      "eligible": 16,
+      "sha256": "ba06bfff244bf35531774b68d975ac073a77811147d6691390dc33ca5bfabbe1"
+    },
+    {
+      "case": "ood-02-03",
+      "part": "train",
+      "family": "partially loaded pot",
+      "passed": true,
+      "steps": 1,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "8ada0f691c4fcb6b02cb3f96f8994c069644d92ce7aab31a62b23ffb4372d95d"
+    },
+    {
+      "case": "ood-02-04",
+      "part": "train",
+      "family": "two-ingredient pot",
+      "passed": true,
+      "steps": 15,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "1d482c9c02fb0b66771c2e45fa7bf84e8f9a2470d45bbebf3589ca4516246583"
+    },
+    {
+      "case": "ood-02-05",
+      "part": "train",
+      "family": "burning pan",
+      "passed": false,
+      "steps": 23,
+      "disagreements": 17,
+      "eligible": 17,
+      "sha256": "37d77b085e6f2e6add8631fa03085499dd629cad346f2b0f2eb6aa5a8c23dfc2"
+    },
+    {
+      "case": "ood-02-06",
+      "part": "train",
+      "family": "fire and occupied hand",
+      "passed": false,
+      "steps": 23,
+      "disagreements": 23,
+      "eligible": 0,
+      "sha256": "9b24ca28980261ae1f30b8919e2aeff2402ea48fe509adea9d6a6afc6b910ea2"
+    },
+    {
+      "case": "ood-02-07",
+      "part": "train",
+      "family": "add to partly plated dish",
+      "passed": true,
+      "steps": 1,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "54d2ba8ccb30df3e3e340a91547cefd998ca8cbf7a6f36914e1debde67f10dee"
+    },
+    {
+      "case": "ood-02-08",
+      "part": "train",
+      "family": "occupied pot and board",
+      "passed": true,
+      "steps": 31,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "44af70e3b6a6f09e5b305a66ce4b760807f972025e603e14127277d3d68a1dbc"
+    },
+    {
+      "case": "ood-03-01",
+      "part": "train",
+      "family": "replace occupied hand",
+      "passed": false,
+      "steps": 16,
+      "disagreements": 16,
+      "eligible": 16,
+      "sha256": "46cc1deae6e6ab4df7d232793cdf541f682f3fc618778e75959c8ababbdaca45"
+    },
+    {
+      "case": "ood-03-02",
+      "part": "train",
+      "family": "occupied board and hand",
+      "passed": false,
+      "steps": 16,
+      "disagreements": 16,
+      "eligible": 16,
+      "sha256": "4c2d6e6e4f72d64269e13736366a7b4aed4d73338997c0bbab4aa331ff9540b5"
+    },
+    {
+      "case": "ood-03-03",
+      "part": "train",
+      "family": "partially loaded pot",
+      "passed": true,
+      "steps": 1,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "275debb000cec027b4df557a6131be8a6e6c42f7a0909041b7702efe35d605c6"
+    },
+    {
+      "case": "ood-03-04",
+      "part": "train",
+      "family": "two-ingredient pot",
+      "passed": true,
+      "steps": 19,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "42dae8353095f2858562474b6b1cefca5a96967cc734ff5d15085b70695af723"
+    },
+    {
+      "case": "ood-03-05",
+      "part": "train",
+      "family": "burning pan",
+      "passed": true,
+      "steps": 9,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "8c6667652aa32f87ba95d6db68625f908aa4575ae4a3db1cb11a3f5ce23180f9"
+    },
+    {
+      "case": "ood-03-06",
+      "part": "train",
+      "family": "fire and occupied hand",
+      "passed": false,
+      "steps": 23,
+      "disagreements": 22,
+      "eligible": 0,
+      "sha256": "04a51f7fcc12cc4274afe848d7f44d0e1f728d8f177b9a4e35fac022762647e3"
+    },
+    {
+      "case": "ood-03-07",
+      "part": "train",
+      "family": "add to partly plated dish",
+      "passed": true,
+      "steps": 1,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "ba399abab307ce9f1cbacc43f30650719d300e991aaabf0bc0e2317e642ebd9c"
+    },
+    {
+      "case": "ood-03-08",
+      "part": "train",
+      "family": "occupied pot and board",
+      "passed": true,
+      "steps": 31,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "3da8203eeccade5146ef97ff227228c10ac2289236bf267ac427b2ba2b6c27b4"
+    },
+    {
+      "case": "ood-04-01",
+      "part": "train",
+      "family": "replace occupied hand",
+      "passed": false,
+      "steps": 16,
+      "disagreements": 16,
+      "eligible": 16,
+      "sha256": "0c3a1f0f542b3740a7816eed7a5389fc5d10dd5fc6a87d8338a3e3a7b2e7e0dd"
+    },
+    {
+      "case": "ood-04-02",
+      "part": "train",
+      "family": "occupied board and hand",
+      "passed": false,
+      "steps": 16,
+      "disagreements": 16,
+      "eligible": 16,
+      "sha256": "5707aec78d3bf115219a3df67be2112c5ae61378aa14be91ab6818e78f5b9acb"
+    },
+    {
+      "case": "ood-04-03",
+      "part": "train",
+      "family": "partially loaded pot",
+      "passed": true,
+      "steps": 1,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "9c5ce97940c08284169d595a6fc8032374b524d4091c9b4a90495c7bc2033ce9"
+    },
+    {
+      "case": "ood-04-04",
+      "part": "train",
+      "family": "two-ingredient pot",
+      "passed": true,
+      "steps": 19,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "60bafc4be596538aa27caad96b7ab46f05438c11a3f7c8ebf0752f1a7266f68c"
+    },
+    {
+      "case": "ood-04-05",
+      "part": "train",
+      "family": "burning pan",
+      "passed": false,
+      "steps": 23,
+      "disagreements": 17,
+      "eligible": 17,
+      "sha256": "005fa8e64895af10ad01a839374ed258d7e1beb639cc7f6e382adae77e8c38a4"
+    },
+    {
+      "case": "ood-04-06",
+      "part": "train",
+      "family": "fire and occupied hand",
+      "passed": false,
+      "steps": 23,
+      "disagreements": 23,
+      "eligible": 0,
+      "sha256": "317fe5089452c47353a55da84585301eda0bdb0cfd6ff76198b6f65ba530ab7f"
+    },
+    {
+      "case": "ood-04-07",
+      "part": "train",
+      "family": "add to partly plated dish",
+      "passed": true,
+      "steps": 1,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "26754b6c6f5a84cc64887cd6776138244ce5ddc2bfcfa04b75563e1dacd2462c"
+    },
+    {
+      "case": "ood-04-08",
+      "part": "train",
+      "family": "occupied pot and board",
+      "passed": true,
+      "steps": 32,
+      "disagreements": 1,
+      "eligible": 1,
+      "sha256": "cd5bf5f901945b43cb859594a7c7d4853ee44a0aae2d92002ca8519b6d452bbf"
+    },
+    {
+      "case": "ood-05-01",
+      "part": "validation",
+      "family": "replace occupied hand",
+      "passed": false,
+      "steps": 16,
+      "disagreements": 16,
+      "eligible": 16,
+      "sha256": "ee652abcef28ac30f9566601f3ca3e15c0f504e216c89152ddcf39002a651f8f"
+    },
+    {
+      "case": "ood-05-02",
+      "part": "validation",
+      "family": "occupied board and hand",
+      "passed": false,
+      "steps": 16,
+      "disagreements": 16,
+      "eligible": 16,
+      "sha256": "dbd42f11a0aae30102a584168517f448d4895b3bf6a47ca11dfe63d3b3839c23"
+    },
+    {
+      "case": "ood-05-03",
+      "part": "validation",
+      "family": "partially loaded pot",
+      "passed": true,
+      "steps": 1,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "4750a31583af4b0a194f4fad0e22c3d17c8ae946be1fc4b3d512053f23e8005c"
+    },
+    {
+      "case": "ood-05-04",
+      "part": "validation",
+      "family": "two-ingredient pot",
+      "passed": true,
+      "steps": 16,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "79ea210a5a9f894ec8204082decca3d608a086c10bd308ded3195d628076a689"
+    },
+    {
+      "case": "ood-05-05",
+      "part": "validation",
+      "family": "burning pan",
+      "passed": true,
+      "steps": 9,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "11074121f6a4bdd687fb7f32d4c4f42a9f54e947f3238b831952f37140ec16d2"
+    },
+    {
+      "case": "ood-05-06",
+      "part": "validation",
+      "family": "fire and occupied hand",
+      "passed": false,
+      "steps": 23,
+      "disagreements": 18,
+      "eligible": 0,
+      "sha256": "5db6c268e5de010aabff30617fc3885c959b1b3f68b2bfb043eced518afeba5e"
+    },
+    {
+      "case": "ood-05-07",
+      "part": "validation",
+      "family": "add to partly plated dish",
+      "passed": true,
+      "steps": 1,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "2cd8c17f1bc2d65f59f39f62298da5a330503ee85e6185ea175da5d64e857821"
+    },
+    {
+      "case": "ood-05-08",
+      "part": "validation",
+      "family": "occupied pot and board",
+      "passed": true,
+      "steps": 31,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "a8bfb1b7d3fea8663fac46635e149b1bf1559aaf55652afe32bb9c8d07506b66"
+    },
+    {
+      "case": "ood-06-01",
+      "part": "validation",
+      "family": "replace occupied hand",
+      "passed": false,
+      "steps": 16,
+      "disagreements": 16,
+      "eligible": 16,
+      "sha256": "acb2611b17dee0989a1b7acd242a1c57872a11002bbc11774b26668daa5fc50d"
+    },
+    {
+      "case": "ood-06-02",
+      "part": "validation",
+      "family": "occupied board and hand",
+      "passed": false,
+      "steps": 16,
+      "disagreements": 16,
+      "eligible": 16,
+      "sha256": "3cae2bac82cf3a9ac73e67d3cc0505d9374f9472109a0bde425b0db0e9219e4a"
+    },
+    {
+      "case": "ood-06-03",
+      "part": "validation",
+      "family": "partially loaded pot",
+      "passed": true,
+      "steps": 1,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "b46c0fbe8ca572082ae1edefdc5bb85e5a372cd363c9b5b9ca3b04b59bcb1369"
+    },
+    {
+      "case": "ood-06-04",
+      "part": "validation",
+      "family": "two-ingredient pot",
+      "passed": true,
+      "steps": 16,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "2ce92ef7558e301414260840689cd9aece7433145788bad68241474ffe5505c5"
+    },
+    {
+      "case": "ood-06-05",
+      "part": "validation",
+      "family": "burning pan",
+      "passed": true,
+      "steps": 9,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "efdccb7ee7a26c8541a2bc782a7820674766cacd37259333968dded756b409cc"
+    },
+    {
+      "case": "ood-06-06",
+      "part": "validation",
+      "family": "fire and occupied hand",
+      "passed": false,
+      "steps": 23,
+      "disagreements": 23,
+      "eligible": 0,
+      "sha256": "fd47a1b5b4c910fc06cf62765a692e904c773bbeda8b80ebe32ebb15e22294aa"
+    },
+    {
+      "case": "ood-06-07",
+      "part": "validation",
+      "family": "add to partly plated dish",
+      "passed": true,
+      "steps": 1,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "efccc7d0d270b49b3d269cefe52722b3b48a6d608cd5ce6be88051247951bb5a"
+    },
+    {
+      "case": "ood-06-08",
+      "part": "validation",
+      "family": "occupied pot and board",
+      "passed": true,
+      "steps": 31,
+      "disagreements": 0,
+      "eligible": 0,
+      "sha256": "c6c37d7de71e7378f51959c6cd3620109bde01ed0a421497b299f624bce32951"
+    }
+  ],
+  "unique": {
+    "train": 164,
+    "validation": 64
+  },
+  "forbidden_occurrences": {
+    "spinach": 0,
+    "chicken": 0,
+    "fish": 0
+  },
+  "source": "200680665219500cbdc328fd1e5d43a22b7b9f298925030d700b47e3c27c41ac"
+}

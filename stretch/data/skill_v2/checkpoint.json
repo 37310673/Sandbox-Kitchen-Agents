@@ -1,0 +1,20 @@
+{
+  "trained": true,
+  "stage": "ood-v2",
+  "validation_ce": 0.2861023504973283,
+  "history": [
+    {
+      "epoch": 1,
+      "ce": 0.2861023504973283
+    }
+  ],
+  "steps_per_epoch": 352,
+  "lr": 1e-05,
+  "weights_sha256": "26ba6ddaa77f74f1b75ece4a99155aaba666340ad8677e31d7f9a3139b166913",
+  "parent": "f6cfdc78ad753140a4a4a4e037dd728d35645adede194c767f14662c5f1b4cde",
+  "files": {
+    "inputs": "9e2d355850afa2a79ab812f5bffaf33c30f6088a76dde460ffd78e078f8b0e82",
+    "ood": "05f23aed343eeded1096cbee1db6f74c3a03f1442fc9b3aa2a4278b902096998"
+  },
+  "relative_weights": "runtime_v2/weights/valen-9b/ood-v2.safetensors"
+}

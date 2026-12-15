@@ -1,0 +1,35 @@
+{
+  "archive_version": "jev-1.13.0",
+  "recalculated": {
+    "scoring_audit.json": "e668bc03c514214972ecf413cf13a199ae62dc849e2d4f3031f0b2d40b273e56",
+    "layer1_summary.json": "df7f11fec7d5c7e8982a176192f3c30d27c360cd6743310f06c900d571cc24d0"
+  },
+  "episodes": [
+    {
+      "id": "greens",
+      "passed": false
+    },
+    {
+      "id": "hot-pan-fire",
+      "passed": true
+    },
+    {
+      "id": "raw-beef-soup",
+      "passed": false
+    },
+    {
+      "id": "fried-beef-soup",
+      "passed": false
+    },
+    {
+      "id": "spinach-salad",
+      "passed": false
+    },
+    {
+      "id": "chicken-burger",
+      "passed": false
+    }
+  ],
+  "route_cases": 16,
+  "new_api_calls": 0
+}

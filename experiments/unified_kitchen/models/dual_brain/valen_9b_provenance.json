@@ -1,0 +1,139 @@
+{
+  "repo": "Valen-Team/Valen-Decision-1.5-9B",
+  "revision": "5a512117ebc0f2b69f311becfcf47cdef8abf568",
+  "source": "https://huggingface.co/api/models/Valen-Team/Valen-Decision-1.5-9B/revision/5a512117ebc0f2b69f311becfcf47cdef8abf568?blobs=true",
+  "files": [
+    {
+      "name": "batching.py",
+      "bytes": 2953,
+      "algorithm": "git-blob-sha1",
+      "digest": "6bd343e1d7a8479c6bbc45d73b987b1d1d2d5c28"
+    },
+    {
+      "name": "block_attention.py",
+      "bytes": 9512,
+      "algorithm": "git-blob-sha1",
+      "digest": "1b39f785dea722cea7d4e1d73bb56fc848f49bf0"
+    },
+    {
+      "name": "chat_template.jinja",
+      "bytes": 7756,
+      "algorithm": "git-blob-sha1",
+      "digest": "a585dec894e63da457d9440ec6aa7caa16d20860"
+    },
+    {
+      "name": "compiler.py",
+      "bytes": 16608,
+      "algorithm": "git-blob-sha1",
+      "digest": "49d6aea35d9ac09cb3061ab64ecffc8d01b1d8c5"
+    },
+    {
+      "name": "config.json",
+      "bytes": 3694,
+      "algorithm": "git-blob-sha1",
+      "digest": "d32fe658ae76d127c35c07f818eebe3a6996443b"
+    },
+    {
+      "name": "configuration_valen.py",
+      "bytes": 1954,
+      "algorithm": "git-blob-sha1",
+      "digest": "65250c06ce4b2519446900ecf29a1983f4fba91a"
+    },
+    {
+      "name": "data_types.py",
+      "bytes": 258,
+      "algorithm": "git-blob-sha1",
+      "digest": "ce1d6a8d6ee0f46600b13865ea941dcd7d803de0"
+    },
+    {
+      "name": "decisions.py",
+      "bytes": 8585,
+      "algorithm": "git-blob-sha1",
+      "digest": "342eb3a568672e8652fb1b1f3f96f22fb1741e30"
+    },
+    {
+      "name": "grounding.py",
+      "bytes": 7040,
+      "algorithm": "git-blob-sha1",
+      "digest": "80e2bbb6f11830642400cedaf83ec82e7e6fadc0"
+    },
+    {
+      "name": "heads.py",
+      "bytes": 6605,
+      "algorithm": "git-blob-sha1",
+      "digest": "47627b2dc79bfafeea627683628f949f80ab7692"
+    },
+    {
+      "name": "model-00001-of-00004.safetensors",
+      "bytes": 4911667400,
+      "algorithm": "sha256",
+      "digest": "c8febff8ad3c029006b7443624becd5394daa0bd5281df6e959da91c59662a34"
+    },
+    {
+      "name": "model-00002-of-00004.safetensors",
+      "bytes": 4987840960,
+      "algorithm": "sha256",
+      "digest": "e2e37962c95a303c63ea9d09534ceb7cbe5a0d6a0f186ebf4304f7df7a45fdb5"
+    },
+    {
+      "name": "model-00003-of-00004.safetensors",
+      "bytes": 4954728112,
+      "algorithm": "sha256",
+      "digest": "5988fd49da5e85fe045898d2540ce587dc53cbeee420dde45670812f7b5373b8"
+    },
+    {
+      "name": "model-00004-of-00004.safetensors",
+      "bytes": 1977552508,
+      "algorithm": "sha256",
+      "digest": "959a26154c0f432680036bfa041a6ea0058a6b34fb39d3ee8b7e1cc5e9c785a9"
+    },
+    {
+      "name": "model.safetensors.index.json",
+      "bytes": 75076,
+      "algorithm": "git-blob-sha1",
+      "digest": "2d0ad7506757b8d09cba19c87ba4092cbea03a12"
+    },
+    {
+      "name": "modeling_valen.py",
+      "bytes": 5719,
+      "algorithm": "git-blob-sha1",
+      "digest": "8637c5f3e44d140540e867a0a0b475671a011dfe"
+    },
+    {
+      "name": "processor_config.json",
+      "bytes": 1191,
+      "algorithm": "git-blob-sha1",
+      "digest": "33818c7f9e991ad735fd240209f4fa73e6c28c50"
+    },
+    {
+      "name": "responses.py",
+      "bytes": 1750,
+      "algorithm": "git-blob-sha1",
+      "digest": "78f8642d2b69eb778ddee53211d1824b04632b49"
+    },
+    {
+      "name": "runtime_model.py",
+      "bytes": 6606,
+      "algorithm": "git-blob-sha1",
+      "digest": "3f6d95d611774ab3f7e8c91fddde77009290c1c4"
+    },
+    {
+      "name": "schema.py",
+      "bytes": 6104,
+      "algorithm": "git-blob-sha1",
+      "digest": "fb909a59b0f82bcb2a07743da8852201305bd0a5"
+    },
+    {
+      "name": "tokenizer.json",
+      "bytes": 19989325,
+      "algorithm": "sha256",
+      "digest": "06b9509352d2af50381ab2247e083b80d32d5c0aba91c272ca9ff729b6a0e523"
+    },
+    {
+      "name": "tokenizer_config.json",
+      "bytes": 1164,
+      "algorithm": "git-blob-sha1",
+      "digest": "875b7b0a3aabbd4e5e2888802dfbd5624a4a2060"
+    }
+  ]
+}

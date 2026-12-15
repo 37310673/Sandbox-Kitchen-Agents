@@ -1,0 +1,8 @@
+{
+  "skills": [
+    "fetch(fish)",
+    "fry_held(cooked)",
+    "load_pot_held()",
+    "boil_and_serve_soup()"
+  ]
+}

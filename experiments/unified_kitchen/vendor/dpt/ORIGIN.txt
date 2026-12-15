@@ -1,0 +1,3 @@
+Source: https://github.com/sjtu-marl/DPT-Agent
+Commit: 967a621c7c41a375ba243e2cf8b2dce00ae20b1f
+The Python files come from coop_marl/envs/overcooked/gym_cooking/cooking_world/; only import paths have been changed. burger_s.json is from gym_cooking/utils/new_style_level/.

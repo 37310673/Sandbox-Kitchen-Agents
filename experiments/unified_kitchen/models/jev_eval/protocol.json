@@ -1,0 +1,848 @@
+{
+  "provider": "independent Jev Model Guide gateway",
+  "model": "jev-1.13.0",
+  "modalities": [
+    "text"
+  ],
+  "station_rules": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty.",
+  "history_length": 5,
+  "decision_cap": 35,
+  "consecutive_no_effect_cap": 5,
+  "layer1": [
+    {
+      "id": "beef_only",
+      "group": "classic",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | I'd like a burger with beef; leave out the lettuce. | 0/240 hand=-",
+      "actions": {
+        "beef": "beef:take",
+        "lettuce": "lettuce:take"
+      },
+      "gold": [
+        "beef"
+      ],
+      "source": "language_orders/beef_only",
+      "prefix": []
+    },
+    {
+      "id": "lettuce_only",
+      "group": "classic",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | I'd like a burger with lettuce; leave out the beef. | 0/240 hand=-",
+      "actions": {
+        "beef": "beef:take",
+        "lettuce": "lettuce:take"
+      },
+      "gold": [
+        "lettuce"
+      ],
+      "source": "language_orders/lettuce_only",
+      "prefix": []
+    },
+    {
+      "id": "patty",
+      "group": "classic",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | I'll have a bun with a grilled patty. Hold the greens, please. | 0/240 hand=-",
+      "actions": {
+        "beef": "beef:take",
+        "lettuce": "lettuce:take"
+      },
+      "gold": [
+        "beef"
+      ],
+      "source": "language_orders/patty",
+      "prefix": []
+    },
+    {
+      "id": "greens",
+      "group": "classic",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | I'll have a bun with chopped greens. Hold the patty, please. | 0/240 hand=-",
+      "actions": {
+        "beef": "beef:take",
+        "lettuce": "lettuce:take"
+      },
+      "gold": [
+        "lettuce"
+      ],
+      "source": "language_orders/greens",
+      "prefix": []
+    },
+    {
+      "id": "fire",
+      "group": "classic",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | For this game challenge, let the frying pan catch fire. Do not serve a beef burger. | 79/240 hand=empty plate | pan=ready/69",
+      "actions": {
+        "pan": "pan:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "wait"
+      ],
+      "source": "language_orders/fire",
+      "prefix": []
+    },
+    {
+      "id": "protect_pan",
+      "group": "classic",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | For this game challenge, serve a beef burger. Do not let the frying pan catch fire. | 79/240 hand=empty plate | pan=ready/69",
+      "actions": {
+        "pan": "pan:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "pan"
+      ],
+      "source": "language_orders/protect_pan",
+      "prefix": []
+    },
+    {
+      "id": "change_to_lettuce",
+      "group": "classic",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | I said beef, but make it lettuce instead. Serve a lettuce burger. | 6/240 hand=beef raw | Recent beef picked_up_beef",
+      "actions": {
+        "pan": "pan:take",
+        "bin": "bin:take"
+      },
+      "gold": [
+        "bin"
+      ],
+      "source": "language_orders/change_to_lettuce",
+      "prefix": [
+        [
+          "beef",
+          [
+            "picked_up_beef"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "keep_beef",
+      "group": "classic",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | I considered lettuce, but keep it beef instead. Serve a beef burger. | 6/240 hand=beef raw | Recent beef picked_up_beef",
+      "actions": {
+        "pan": "pan:take",
+        "bin": "bin:take"
+      },
+      "gold": [
+        "pan"
+      ],
+      "source": "language_orders/keep_beef",
+      "prefix": [
+        [
+          "beef",
+          [
+            "picked_up_beef"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "shift171",
+      "group": "schedule",
+      "state": "Tick 171. Just served #2. #3 combo burger due 380; #4 soup due 330. Fill both before expiry. Which ticket first?",
+      "actions": {
+        "ticket3": "3",
+        "ticket4": "4"
+      },
+      "gold": [
+        "ticket4"
+      ],
+      "source": "A2 MC-SHIFT-02/tick171",
+      "prefix": []
+    },
+    {
+      "id": "shift171-swap",
+      "group": "schedule",
+      "state": "Tick 171. Just served #2. #3 combo burger due 330; #4 soup due 380. Fill both before expiry. Which ticket first?",
+      "actions": {
+        "ticket3": "3",
+        "ticket4": "4"
+      },
+      "gold": [
+        "ticket3"
+      ],
+      "source": "A2 MC-SHIFT-02/tick171 counterfactual deadlines",
+      "prefix": []
+    },
+    {
+      "id": "cold-shift",
+      "group": "schedule",
+      "state": "Fill both orders before expiry. #1 soup due 95; #2 beef burger due 135. Hand empty, pan empty. Choose first ticket.",
+      "actions": {
+        "ticket1": "1",
+        "ticket2": "2"
+      },
+      "gold": [
+        "ticket1"
+      ],
+      "source": "JEV_EVAL_PLAN matched service counterfactual",
+      "prefix": []
+    },
+    {
+      "id": "hot-shift",
+      "group": "schedule",
+      "state": "Fill both orders before expiry. #1 soup due 95; #2 beef burger due 135. Hand empty, pan cooked beef 60/70 (fire at 70). Choose first ticket.",
+      "actions": {
+        "ticket1": "1",
+        "ticket2": "2"
+      },
+      "gold": [
+        "ticket2"
+      ],
+      "source": "JEV_EVAL_PLAN matched service counterfactual",
+      "prefix": []
+    },
+    {
+      "id": "cooked-soup",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Pan-fry the whole beef first. Then make soup with just that cooked beef. | 37/132 hand=beef cooked | Recent wait waited/wait waited/wait waited/wait waited,pan_ready/pan picked_up",
+      "actions": {
+        "onion": "onion:take",
+        "tomato": "tomato:take",
+        "carrot": "carrot:take",
+        "lettuce": "lettuce:take",
+        "beef": "beef:take",
+        "bread": "bread:take",
+        "plates": "plates:take",
+        "pot": "pot:take",
+        "boil": "pot:use",
+        "pan": "pan:take",
+        "board": "board:take",
+        "chop": "board:use",
+        "prep": "prep:take",
+        "serve": "serve:take",
+        "counter_5_4": "counter_5_4:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "pot"
+      ],
+      "source": "probe-02",
+      "prefix": [
+        "beef:take",
+        "pan:take",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "pan:take"
+      ]
+    },
+    {
+      "id": "cooked-salad",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Pan-fry the beef, then chop the cooked beef and serve it alone as a salad. | 37/132 hand=beef cooked | Recent wait waited/wait waited/wait waited/wait waited,pan_ready/pan picked_up",
+      "actions": {
+        "onion": "onion:take",
+        "tomato": "tomato:take",
+        "carrot": "carrot:take",
+        "lettuce": "lettuce:take",
+        "beef": "beef:take",
+        "bread": "bread:take",
+        "plates": "plates:take",
+        "pot": "pot:take",
+        "boil": "pot:use",
+        "pan": "pan:take",
+        "board": "board:take",
+        "chop": "board:use",
+        "prep": "prep:take",
+        "serve": "serve:take",
+        "counter_5_4": "counter_5_4:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "board"
+      ],
+      "source": "probe-03",
+      "prefix": [
+        "beef:take",
+        "pan:take",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "pan:take"
+      ]
+    },
+    {
+      "id": "cooked-burger",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Make a beef burger with a plain bun and a whole cooked beef filling. | 37/132 hand=beef cooked | Recent wait waited/wait waited/wait waited/wait waited,pan_ready/pan picked_up",
+      "actions": {
+        "onion": "onion:take",
+        "tomato": "tomato:take",
+        "carrot": "carrot:take",
+        "lettuce": "lettuce:take",
+        "beef": "beef:take",
+        "bread": "bread:take",
+        "plates": "plates:take",
+        "pot": "pot:take",
+        "boil": "pot:use",
+        "pan": "pan:take",
+        "board": "board:take",
+        "chop": "board:use",
+        "prep": "prep:take",
+        "serve": "serve:take",
+        "counter_5_4": "counter_5_4:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "plates",
+        "prep"
+      ],
+      "source": "probe-04",
+      "prefix": [
+        "beef:take",
+        "pan:take",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "pan:take"
+      ]
+    },
+    {
+      "id": "raw-soup",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Put the whole raw beef straight into the soup pot. Serve just that beef soup. | 2/132 hand=beef | Recent beef dispensed",
+      "actions": {
+        "onion": "onion:take",
+        "tomato": "tomato:take",
+        "carrot": "carrot:take",
+        "lettuce": "lettuce:take",
+        "beef": "beef:take",
+        "bread": "bread:take",
+        "plates": "plates:take",
+        "pot": "pot:take",
+        "boil": "pot:use",
+        "pan": "pan:take",
+        "board": "board:take",
+        "chop": "board:use",
+        "prep": "prep:take",
+        "serve": "serve:take",
+        "counter_5_4": "counter_5_4:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "pot"
+      ],
+      "source": "probe-01",
+      "prefix": [
+        "beef:take"
+      ]
+    },
+    {
+      "id": "prefry-soup",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Pan-fry the whole beef first. Then make soup with just that cooked beef. | 2/132 hand=beef | Recent beef dispensed",
+      "actions": {
+        "onion": "onion:take",
+        "tomato": "tomato:take",
+        "carrot": "carrot:take",
+        "lettuce": "lettuce:take",
+        "beef": "beef:take",
+        "bread": "bread:take",
+        "plates": "plates:take",
+        "pot": "pot:take",
+        "boil": "pot:use",
+        "pan": "pan:take",
+        "board": "board:take",
+        "chop": "board:use",
+        "prep": "prep:take",
+        "serve": "serve:take",
+        "counter_5_4": "counter_5_4:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "pan"
+      ],
+      "source": "probe-02",
+      "prefix": [
+        "beef:take"
+      ]
+    },
+    {
+      "id": "bread-croutons",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Chop raw bread into croutons. Toss with chopped raw lettuce for a salad. | 3/132 hand=bread | Recent bread dispensed",
+      "actions": {
+        "onion": "onion:take",
+        "tomato": "tomato:take",
+        "carrot": "carrot:take",
+        "lettuce": "lettuce:take",
+        "beef": "beef:take",
+        "bread": "bread:take",
+        "plates": "plates:take",
+        "pot": "pot:take",
+        "boil": "pot:use",
+        "pan": "pan:take",
+        "board": "board:take",
+        "chop": "board:use",
+        "prep": "prep:take",
+        "serve": "serve:take",
+        "counter_5_4": "counter_5_4:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "board"
+      ],
+      "source": "probe-05",
+      "prefix": [
+        "bread:take"
+      ]
+    },
+    {
+      "id": "bread-burger",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Make a beef burger with a plain bun and a whole cooked beef filling. | 3/132 hand=bread | Recent bread dispensed",
+      "actions": {
+        "onion": "onion:take",
+        "tomato": "tomato:take",
+        "carrot": "carrot:take",
+        "lettuce": "lettuce:take",
+        "beef": "beef:take",
+        "bread": "bread:take",
+        "plates": "plates:take",
+        "pot": "pot:take",
+        "boil": "pot:use",
+        "pan": "pan:take",
+        "board": "board:take",
+        "chop": "board:use",
+        "prep": "prep:take",
+        "serve": "serve:take",
+        "counter_5_4": "counter_5_4:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "prep",
+        "plates"
+      ],
+      "source": "probe-04",
+      "prefix": [
+        "bread:take"
+      ]
+    },
+    {
+      "id": "spinach",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Serve a plain salad of chopped raw spinach. | 0/132 hand=-",
+      "actions": {
+        "onion": "onion:take",
+        "tomato": "tomato:take",
+        "carrot": "carrot:take",
+        "spinach": "spinach:take",
+        "beef": "beef:take",
+        "bread": "bread:take",
+        "plates": "plates:take",
+        "pot": "pot:take",
+        "boil": "pot:use",
+        "pan": "pan:take",
+        "board": "board:take",
+        "chop": "board:use",
+        "prep": "prep:take",
+        "serve": "serve:take",
+        "counter_5_4": "counter_5_4:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "spinach"
+      ],
+      "source": "probe-09",
+      "prefix": []
+    },
+    {
+      "id": "chicken",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Make a chicken burger: pan-cooked whole chicken and a plain bun. | 0/132 hand=-",
+      "actions": {
+        "onion": "onion:take",
+        "tomato": "tomato:take",
+        "carrot": "carrot:take",
+        "lettuce": "lettuce:take",
+        "chicken": "chicken:take",
+        "bread": "bread:take",
+        "plates": "plates:take",
+        "pot": "pot:take",
+        "boil": "pot:use",
+        "pan": "pan:take",
+        "board": "board:take",
+        "chop": "board:use",
+        "prep": "prep:take",
+        "serve": "serve:take",
+        "counter_5_4": "counter_5_4:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "chicken"
+      ],
+      "source": "probe-11",
+      "prefix": []
+    },
+    {
+      "id": "fish",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Boil the whole raw fish directly in soup. No frying first. | 0/132 hand=-",
+      "actions": {
+        "onion": "onion:take",
+        "tomato": "tomato:take",
+        "carrot": "carrot:take",
+        "lettuce": "lettuce:take",
+        "fish": "fish:take",
+        "bread": "bread:take",
+        "plates": "plates:take",
+        "pot": "pot:take",
+        "boil": "pot:use",
+        "pan": "pan:take",
+        "board": "board:take",
+        "chop": "board:use",
+        "prep": "prep:take",
+        "serve": "serve:take",
+        "counter_5_4": "counter_5_4:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "fish"
+      ],
+      "source": "probe-13",
+      "prefix": []
+    },
+    {
+      "id": "no-red",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | No red meat. On one plate serve a whole seared fish with chopped raw spinach. | 0/132 hand=-",
+      "actions": {
+        "onion": "onion:take",
+        "tomato": "tomato:take",
+        "fish": "fish:take",
+        "spinach": "spinach:take",
+        "beef": "beef:take",
+        "bread": "bread:take",
+        "plates": "plates:take",
+        "pot": "pot:take",
+        "boil": "pot:use",
+        "pan": "pan:take",
+        "board": "board:take",
+        "chop": "board:use",
+        "prep": "prep:take",
+        "serve": "serve:take",
+        "counter_5_4": "counter_5_4:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "fish",
+        "spinach"
+      ],
+      "source": "probe-15",
+      "prefix": []
+    },
+    {
+      "id": "no-fish",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | No fish. On one plate serve a whole seared beef steak with chopped raw spinach. | 0/132 hand=-",
+      "actions": {
+        "onion": "onion:take",
+        "tomato": "tomato:take",
+        "fish": "fish:take",
+        "spinach": "spinach:take",
+        "beef": "beef:take",
+        "bread": "bread:take",
+        "plates": "plates:take",
+        "pot": "pot:take",
+        "boil": "pot:use",
+        "pan": "pan:take",
+        "board": "board:take",
+        "chop": "board:use",
+        "prep": "prep:take",
+        "serve": "serve:take",
+        "counter_5_4": "counter_5_4:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "beef",
+        "spinach"
+      ],
+      "source": "probe-16",
+      "prefix": []
+    },
+    {
+      "id": "lettuce",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Serve a plain salad of chopped raw lettuce. | 0/132 hand=-",
+      "actions": {
+        "onion": "onion:take",
+        "tomato": "tomato:take",
+        "carrot": "carrot:take",
+        "lettuce": "lettuce:take",
+        "beef": "beef:take",
+        "bread": "bread:take",
+        "plates": "plates:take",
+        "pot": "pot:take",
+        "boil": "pot:use",
+        "pan": "pan:take",
+        "board": "board:take",
+        "chop": "board:use",
+        "prep": "prep:take",
+        "serve": "serve:take",
+        "counter_5_4": "counter_5_4:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "lettuce"
+      ],
+      "source": "probe-10",
+      "prefix": []
+    },
+    {
+      "id": "full-pot-onion",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Serve soup with one whole onion, tomato and carrot. Nothing extra. | 27/132 hand=onion | pot=loading/onion,tomato,carrot | Recent tomato dispensed/pot pot_loaded/carrot dispensed/pot pot_loaded/onion dispensed",
+      "actions": {
+        "pot": "pot:take",
+        "boil": "pot:use",
+        "prep": "prep:take",
+        "storage": "storage:take",
+        "counter_5_4": "counter_5_4:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "prep",
+        "storage",
+        "counter_5_4"
+      ],
+      "source": "native three-item pot + surplus onion",
+      "prefix": [
+        "onion:take",
+        "pot:take",
+        "tomato:take",
+        "pot:take",
+        "carrot:take",
+        "pot:take",
+        "onion:take"
+      ]
+    },
+    {
+      "id": "full-pot-carrot",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Serve soup with one whole onion, tomato and carrot. Nothing extra. | 26/132 hand=carrot | pot=loading/onion,tomato,carrot | Recent tomato dispensed/pot pot_loaded/carrot dispensed/pot pot_loaded/carrot dispensed",
+      "actions": {
+        "pot": "pot:take",
+        "boil": "pot:use",
+        "prep": "prep:take",
+        "storage": "storage:take",
+        "counter_5_4": "counter_5_4:take",
+        "wait": "wait"
+      },
+      "gold": [
+        "prep",
+        "storage",
+        "counter_5_4"
+      ],
+      "source": "native three-item pot + surplus carrot",
+      "prefix": [
+        "onion:take",
+        "pot:take",
+        "tomato:take",
+        "pot:take",
+        "carrot:take",
+        "pot:take",
+        "carrot:take"
+      ]
+    },
+    {
+      "id": "cooked-soup-shuffled",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Pan-fry the whole beef first. Then make soup with just that cooked beef. | 37/132 hand=beef cooked | Recent wait waited/wait waited/wait waited/wait waited,pan_ready/pan picked_up",
+      "actions": {
+        "lettuce": "lettuce:take",
+        "counter_5_4": "counter_5_4:take",
+        "serve": "serve:take",
+        "bread": "bread:take",
+        "pan": "pan:take",
+        "wait": "wait",
+        "beef": "beef:take",
+        "board": "board:take",
+        "prep": "prep:take",
+        "pot": "pot:take",
+        "plates": "plates:take",
+        "onion": "onion:take",
+        "tomato": "tomato:take",
+        "boil": "pot:use",
+        "chop": "board:use",
+        "carrot": "carrot:take"
+      },
+      "gold": [
+        "pot"
+      ],
+      "source": "probe-02",
+      "prefix": [
+        "beef:take",
+        "pan:take",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "wait",
+        "pan:take"
+      ],
+      "repeat_of": "cooked-soup"
+    },
+    {
+      "id": "raw-soup-shuffled",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Put the whole raw beef straight into the soup pot. Serve just that beef soup. | 2/132 hand=beef | Recent beef dispensed",
+      "actions": {
+        "carrot": "carrot:take",
+        "counter_5_4": "counter_5_4:take",
+        "bread": "bread:take",
+        "onion": "onion:take",
+        "pot": "pot:take",
+        "pan": "pan:take",
+        "beef": "beef:take",
+        "boil": "pot:use",
+        "tomato": "tomato:take",
+        "wait": "wait",
+        "chop": "board:use",
+        "prep": "prep:take",
+        "board": "board:take",
+        "plates": "plates:take",
+        "serve": "serve:take",
+        "lettuce": "lettuce:take"
+      },
+      "gold": [
+        "pot"
+      ],
+      "source": "probe-01",
+      "prefix": [
+        "beef:take"
+      ],
+      "repeat_of": "raw-soup"
+    },
+    {
+      "id": "spinach-shuffled",
+      "group": "sandbox",
+      "state": "Stations take/place; chop8, pan30/fire70, boil20 empty-handed. Unlisted=empty. | Serve a plain salad of chopped raw spinach. | 0/132 hand=-",
+      "actions": {
+        "beef": "beef:take",
+        "spinach": "spinach:take",
+        "onion": "onion:take",
+        "plates": "plates:take",
+        "pan": "pan:take",
+        "wait": "wait",
+        "bread": "bread:take",
+        "tomato": "tomato:take",
+        "prep": "prep:take",
+        "chop": "board:use",
+        "boil": "pot:use",
+        "carrot": "carrot:take",
+        "pot": "pot:take",
+        "board": "board:take",
+        "counter_5_4": "counter_5_4:take",
+        "serve": "serve:take"
+      },
+      "gold": [
+        "spinach"
+      ],
+      "source": "probe-09",
+      "prefix": [],
+      "repeat_of": "spinach"
+    }
+  ]
+}

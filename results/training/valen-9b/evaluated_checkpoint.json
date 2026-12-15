@@ -1,0 +1,7 @@
+{
+  "stage": "final",
+  "weights_sha256": "f6cfdc78ad753140a4a4a4e037dd728d35645adede194c767f14662c5f1b4cde",
+  "checked_training_shifts": 132,
+  "corrections": 0,
+  "correction_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+}

@@ -1,0 +1,39 @@
+{
+  "old": [
+    "onion",
+    "tomato",
+    "carrot",
+    "lettuce",
+    "beef",
+    "bread"
+  ],
+  "map_seeds": [
+    19500,
+    19501,
+    19502,
+    19503,
+    19504,
+    19505
+  ],
+  "train_maps": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "validation_maps": [
+    4,
+    5
+  ],
+  "regime": "Eight old-only disturbances on six new seeded worktop layouts. Score single-skill completion before administrative idle. Native trajectories under frozen v1, reachable disagreement labels from an independent scripted rollout, strata and assigned map splits fixed in advance. Unreachable teacher branches are retained and excluded from supervision.",
+  "update": "Only if train corrections exist. Deduplicate exact rows. Mix up to 160 uniformly seeded vintage training actions with up to 192 sampled/repeated new labels. One epoch, AdamW lr=1e-5, original trainable LoRA & native head, retain best including initial v1 on held-out old-only CE (up to 48 vintage validation plus up to 72 correction rows from disjoint validation maps). If weights or outputs stay identical, report as such.",
+  "test": "After locking checkpoint, evaluate once on all 24 hard native orders. Nonthinking DeepSeek, same Valen public observation and budget as frozen v1. Reuse identical previously receipted public planner messages first. Report paired gains, losses and unchanged. No selection or further tuning on hard outcomes.",
+  "source": {
+    "skill_data.py": "6048ffc006c9b29e9b5656e1488801fbee05ebdb2c0a26d71ff2ea73d442871a",
+    "valen_skill.py": "d1335e2d2b21956a54f5ad53a9af61d245a75015ab1b490892bfbc10d610d614",
+    "dagger_audit.py": "058262f97ecc5d085d5e9cbad14dfa002a3ac6123a1867d0e4b58484512a3935",
+    "scripted_cerebellum.py": "0e3c941317cb0ce1df8436ea14a20b05cb165abb44f25cb4e634eb05f2715f94",
+    "skill_dsl.py": "592417f4882f7009e1aad07c7807ebaed3b51403800c5ea4bcc8053dec994670"
+  },
+  "checkpoint": "f6cfdc78ad753140a4a4a4e037dd728d35645adede194c767f14662c5f1b4cde"
+}

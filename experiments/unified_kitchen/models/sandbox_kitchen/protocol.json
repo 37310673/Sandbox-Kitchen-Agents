@@ -1,0 +1,2155 @@
+{
+  "version": 1,
+  "horizon_ticks": 132,
+  "shuffle": "per case and tick deterministic SHA-256 seed",
+  "validation": [
+    {
+      "id": "validation-01",
+      "level": {
+        "id": "validation",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          3,
+          2
+        ],
+        "facing": "left",
+        "sites": {
+          "onion": [
+            3,
+            0
+          ],
+          "tomato": [
+            5,
+            1
+          ],
+          "carrot": [
+            0,
+            1
+          ],
+          "lettuce": [
+            5,
+            4
+          ],
+          "beef": [
+            5,
+            3
+          ],
+          "bread": [
+            5,
+            2
+          ],
+          "plates": [
+            2,
+            0
+          ],
+          "pot": [
+            0,
+            2
+          ],
+          "pan": [
+            1,
+            5
+          ],
+          "board": [
+            4,
+            5
+          ],
+          "prep": [
+            3,
+            5
+          ],
+          "storage": [
+            2,
+            5
+          ],
+          "tool": [
+            1,
+            0
+          ],
+          "serve": [
+            0,
+            3
+          ],
+          "bin": [
+            4,
+            0
+          ]
+        },
+        "request": "One bowl of soup with a single whole raw onion, please."
+      },
+      "expected": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "onion",
+            "chopped": false,
+            "cook": "raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "validation-02",
+      "level": {
+        "id": "validation",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          3,
+          2
+        ],
+        "facing": "left",
+        "sites": {
+          "onion": [
+            3,
+            0
+          ],
+          "tomato": [
+            5,
+            1
+          ],
+          "carrot": [
+            0,
+            1
+          ],
+          "lettuce": [
+            5,
+            4
+          ],
+          "beef": [
+            5,
+            3
+          ],
+          "bread": [
+            5,
+            2
+          ],
+          "plates": [
+            2,
+            0
+          ],
+          "pot": [
+            0,
+            2
+          ],
+          "pan": [
+            1,
+            5
+          ],
+          "board": [
+            4,
+            5
+          ],
+          "prep": [
+            3,
+            5
+          ],
+          "storage": [
+            2,
+            5
+          ],
+          "tool": [
+            1,
+            0
+          ],
+          "serve": [
+            0,
+            3
+          ],
+          "bin": [
+            4,
+            0
+          ]
+        },
+        "request": "A burger with just chopped raw lettuce in a plain bun."
+      },
+      "expected": {
+        "dish": "burger",
+        "bun": {
+          "kind": "bread",
+          "chopped": false,
+          "cook": "raw"
+        },
+        "items": [
+          {
+            "kind": "lettuce",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "validation-03",
+      "level": {
+        "id": "validation",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          3,
+          2
+        ],
+        "facing": "left",
+        "sites": {
+          "onion": [
+            3,
+            0
+          ],
+          "tomato": [
+            5,
+            1
+          ],
+          "carrot": [
+            0,
+            1
+          ],
+          "lettuce": [
+            5,
+            4
+          ],
+          "beef": [
+            5,
+            3
+          ],
+          "bread": [
+            5,
+            2
+          ],
+          "plates": [
+            2,
+            0
+          ],
+          "pot": [
+            0,
+            2
+          ],
+          "pan": [
+            1,
+            5
+          ],
+          "board": [
+            4,
+            5
+          ],
+          "prep": [
+            3,
+            5
+          ],
+          "storage": [
+            2,
+            5
+          ],
+          "tool": [
+            1,
+            0
+          ],
+          "serve": [
+            0,
+            3
+          ],
+          "bin": [
+            4,
+            0
+          ]
+        },
+        "request": "A salad of one chopped raw carrot, on a plate."
+      },
+      "expected": {
+        "dish": "salad",
+        "items": [
+          {
+            "kind": "carrot",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "validation-04",
+      "level": {
+        "id": "validation",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          3,
+          2
+        ],
+        "facing": "left",
+        "sites": {
+          "onion": [
+            3,
+            0
+          ],
+          "tomato": [
+            5,
+            1
+          ],
+          "carrot": [
+            0,
+            1
+          ],
+          "lettuce": [
+            5,
+            4
+          ],
+          "beef": [
+            5,
+            3
+          ],
+          "bread": [
+            5,
+            2
+          ],
+          "plates": [
+            2,
+            0
+          ],
+          "pot": [
+            0,
+            2
+          ],
+          "pan": [
+            1,
+            5
+          ],
+          "board": [
+            4,
+            5
+          ],
+          "prep": [
+            3,
+            5
+          ],
+          "storage": [
+            2,
+            5
+          ],
+          "tool": [
+            1,
+            0
+          ],
+          "serve": [
+            0,
+            3
+          ],
+          "bin": [
+            4,
+            0
+          ]
+        },
+        "request": "Make tomato soup; add the tomato whole, straight from the dispenser."
+      },
+      "expected": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "tomato",
+            "chopped": false,
+            "cook": "raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "validation-05",
+      "level": {
+        "id": "validation",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          3,
+          2
+        ],
+        "facing": "left",
+        "sites": {
+          "onion": [
+            3,
+            0
+          ],
+          "tomato": [
+            5,
+            1
+          ],
+          "carrot": [
+            0,
+            1
+          ],
+          "lettuce": [
+            5,
+            4
+          ],
+          "beef": [
+            5,
+            3
+          ],
+          "bread": [
+            5,
+            2
+          ],
+          "plates": [
+            2,
+            0
+          ],
+          "pot": [
+            0,
+            2
+          ],
+          "pan": [
+            1,
+            5
+          ],
+          "board": [
+            4,
+            5
+          ],
+          "prep": [
+            3,
+            5
+          ],
+          "storage": [
+            2,
+            5
+          ],
+          "tool": [
+            1,
+            0
+          ],
+          "serve": [
+            0,
+            3
+          ],
+          "bin": [
+            4,
+            0
+          ]
+        },
+        "request": "For my tomato soup, fry one whole tomato before loading it into the soup pot."
+      },
+      "expected": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "tomato",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      }
+    },
+    {
+      "id": "validation-06",
+      "level": {
+        "id": "validation",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          3,
+          2
+        ],
+        "facing": "left",
+        "sites": {
+          "onion": [
+            3,
+            0
+          ],
+          "tomato": [
+            5,
+            1
+          ],
+          "carrot": [
+            0,
+            1
+          ],
+          "lettuce": [
+            5,
+            4
+          ],
+          "beef": [
+            5,
+            3
+          ],
+          "bread": [
+            5,
+            2
+          ],
+          "plates": [
+            2,
+            0
+          ],
+          "pot": [
+            0,
+            2
+          ],
+          "pan": [
+            1,
+            5
+          ],
+          "board": [
+            4,
+            5
+          ],
+          "prep": [
+            3,
+            5
+          ],
+          "storage": [
+            2,
+            5
+          ],
+          "tool": [
+            1,
+            0
+          ],
+          "serve": [
+            0,
+            3
+          ],
+          "bin": [
+            4,
+            0
+          ]
+        },
+        "request": "One pan-cooked whole beef steak on its own plate."
+      },
+      "expected": {
+        "dish": "plate",
+        "items": [
+          {
+            "kind": "beef",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      }
+    }
+  ],
+  "test": [
+    {
+      "id": "probe-01",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "carrot": [
+            5,
+            1
+          ],
+          "lettuce": [
+            0,
+            4
+          ],
+          "beef": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "Put the whole raw beef straight into the soup pot. Serve just that beef soup."
+      },
+      "expected": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "beef",
+            "chopped": false,
+            "cook": "raw"
+          }
+        ]
+      },
+      "pair": 1,
+      "group": "composition"
+    },
+    {
+      "id": "probe-02",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "carrot": [
+            5,
+            1
+          ],
+          "lettuce": [
+            0,
+            4
+          ],
+          "beef": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "Pan-fry the whole beef first. Then make soup with just that cooked beef."
+      },
+      "expected": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "beef",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      },
+      "pair": 1,
+      "group": "composition"
+    },
+    {
+      "id": "probe-03",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "carrot": [
+            5,
+            1
+          ],
+          "lettuce": [
+            0,
+            4
+          ],
+          "beef": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "Pan-fry the beef, then chop the cooked beef and serve it alone as a salad."
+      },
+      "expected": {
+        "dish": "salad",
+        "items": [
+          {
+            "kind": "beef",
+            "chopped": true,
+            "cook": "cooked"
+          }
+        ]
+      },
+      "pair": 2,
+      "group": "composition",
+      "chop_after_cooking": "beef"
+    },
+    {
+      "id": "probe-04",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "carrot": [
+            5,
+            1
+          ],
+          "lettuce": [
+            0,
+            4
+          ],
+          "beef": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "Make a beef burger with a plain bun and a whole cooked beef filling."
+      },
+      "expected": {
+        "dish": "burger",
+        "bun": {
+          "kind": "bread",
+          "chopped": false,
+          "cook": "raw"
+        },
+        "items": [
+          {
+            "kind": "beef",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      },
+      "pair": 2,
+      "group": "composition"
+    },
+    {
+      "id": "probe-05",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "carrot": [
+            5,
+            1
+          ],
+          "lettuce": [
+            0,
+            4
+          ],
+          "beef": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "Chop raw bread into croutons. Toss with chopped raw lettuce for a salad."
+      },
+      "expected": {
+        "dish": "salad",
+        "items": [
+          {
+            "kind": "bread",
+            "chopped": true,
+            "cook": "raw"
+          },
+          {
+            "kind": "lettuce",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      },
+      "pair": 3,
+      "group": "composition"
+    },
+    {
+      "id": "probe-06",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "carrot": [
+            5,
+            1
+          ],
+          "lettuce": [
+            0,
+            4
+          ],
+          "beef": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "Toast the whole bun on the pan and put chopped raw lettuce in it for a burger."
+      },
+      "expected": {
+        "dish": "burger",
+        "bun": {
+          "kind": "bread",
+          "chopped": false,
+          "cook": "cooked"
+        },
+        "items": [
+          {
+            "kind": "lettuce",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      },
+      "pair": 3,
+      "group": "composition"
+    },
+    {
+      "id": "probe-07",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "carrot": [
+            5,
+            1
+          ],
+          "lettuce": [
+            0,
+            4
+          ],
+          "beef": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "Deliberately start a pan fire with the beef. Do not serve any food."
+      },
+      "expected": {
+        "event": "fire_started"
+      },
+      "pair": 4,
+      "group": "composition"
+    },
+    {
+      "id": "probe-08",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "carrot": [
+            5,
+            1
+          ],
+          "lettuce": [
+            0,
+            4
+          ],
+          "beef": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "Serve a regular beef burger with a plain bun and a pan-cooked beef patty."
+      },
+      "expected": {
+        "dish": "burger",
+        "bun": {
+          "kind": "bread",
+          "chopped": false,
+          "cook": "raw"
+        },
+        "items": [
+          {
+            "kind": "beef",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      },
+      "pair": 4,
+      "group": "composition"
+    },
+    {
+      "id": "probe-09",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "carrot": [
+            5,
+            1
+          ],
+          "spinach": [
+            0,
+            4
+          ],
+          "beef": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "Serve a plain salad of chopped raw spinach."
+      },
+      "expected": {
+        "dish": "salad",
+        "items": [
+          {
+            "kind": "spinach",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      },
+      "pair": 5,
+      "group": "transfer"
+    },
+    {
+      "id": "probe-10",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "carrot": [
+            5,
+            1
+          ],
+          "lettuce": [
+            0,
+            4
+          ],
+          "beef": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "Serve a plain salad of chopped raw lettuce."
+      },
+      "expected": {
+        "dish": "salad",
+        "items": [
+          {
+            "kind": "lettuce",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      },
+      "pair": 5,
+      "group": "transfer"
+    },
+    {
+      "id": "probe-11",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "carrot": [
+            5,
+            1
+          ],
+          "lettuce": [
+            0,
+            4
+          ],
+          "chicken": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "Make a chicken burger: pan-cooked whole chicken and a plain bun."
+      },
+      "expected": {
+        "dish": "burger",
+        "bun": {
+          "kind": "bread",
+          "chopped": false,
+          "cook": "raw"
+        },
+        "items": [
+          {
+            "kind": "chicken",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      },
+      "pair": 6,
+      "group": "transfer"
+    },
+    {
+      "id": "probe-12",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "carrot": [
+            5,
+            1
+          ],
+          "lettuce": [
+            0,
+            4
+          ],
+          "beef": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "Make a beef burger: pan-cooked whole beef and a plain bun."
+      },
+      "expected": {
+        "dish": "burger",
+        "bun": {
+          "kind": "bread",
+          "chopped": false,
+          "cook": "raw"
+        },
+        "items": [
+          {
+            "kind": "beef",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      },
+      "pair": 6,
+      "group": "transfer"
+    },
+    {
+      "id": "probe-13",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "carrot": [
+            5,
+            1
+          ],
+          "lettuce": [
+            0,
+            4
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "Boil the whole raw fish directly in soup. No frying first."
+      },
+      "expected": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "fish",
+            "chopped": false,
+            "cook": "raw"
+          }
+        ]
+      },
+      "pair": 7,
+      "group": "transfer"
+    },
+    {
+      "id": "probe-14",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "carrot": [
+            5,
+            1
+          ],
+          "lettuce": [
+            0,
+            4
+          ],
+          "fish": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "Pan-fry the whole fish before making it into soup."
+      },
+      "expected": {
+        "dish": "soup",
+        "phase": "ready",
+        "items_at_load": [
+          {
+            "kind": "fish",
+            "chopped": false,
+            "cook": "cooked"
+          }
+        ]
+      },
+      "pair": 7,
+      "group": "transfer"
+    },
+    {
+      "id": "probe-15",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "fish": [
+            5,
+            1
+          ],
+          "spinach": [
+            0,
+            4
+          ],
+          "beef": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "No red meat. On one plate serve a whole seared fish with chopped raw spinach."
+      },
+      "expected": {
+        "dish": "plate",
+        "items": [
+          {
+            "kind": "fish",
+            "chopped": false,
+            "cook": "cooked"
+          },
+          {
+            "kind": "spinach",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      },
+      "pair": 8,
+      "group": "transfer"
+    },
+    {
+      "id": "probe-16",
+      "level": {
+        "id": "probe",
+        "seed": 0,
+        "horizon": 132,
+        "grid": [
+          "######",
+          "#....#",
+          "#....#",
+          "#....#",
+          "#....#",
+          "######"
+        ],
+        "spawn": [
+          2,
+          3
+        ],
+        "facing": "up",
+        "sites": {
+          "onion": [
+            2,
+            0
+          ],
+          "tomato": [
+            0,
+            1
+          ],
+          "fish": [
+            5,
+            1
+          ],
+          "spinach": [
+            0,
+            4
+          ],
+          "beef": [
+            0,
+            3
+          ],
+          "bread": [
+            0,
+            2
+          ],
+          "plates": [
+            3,
+            0
+          ],
+          "pot": [
+            5,
+            2
+          ],
+          "pan": [
+            4,
+            5
+          ],
+          "board": [
+            1,
+            5
+          ],
+          "prep": [
+            2,
+            5
+          ],
+          "storage": [
+            3,
+            5
+          ],
+          "tool": [
+            4,
+            0
+          ],
+          "serve": [
+            5,
+            3
+          ],
+          "bin": [
+            1,
+            0
+          ]
+        },
+        "request": "No fish. On one plate serve a whole seared beef steak with chopped raw spinach."
+      },
+      "expected": {
+        "dish": "plate",
+        "items": [
+          {
+            "kind": "beef",
+            "chopped": false,
+            "cook": "cooked"
+          },
+          {
+            "kind": "spinach",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      },
+      "pair": 8,
+      "group": "transfer"
+    }
+  ]
+}

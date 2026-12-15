@@ -1,0 +1,273 @@
+{
+  "version": 1,
+  "tile_size": 32,
+  "outline_color": "#000000",
+  "crate_bg": "#502b06",
+  "ingredients": {
+    "onion": {
+      "category": "vegetable",
+      "whole": "../FreshOnion.png",
+      "chopped": "../ChoppedOnion.png",
+      "station": "../oc-onions.png",
+      "broth_color": "#bdab65"
+    },
+    "tomato": {
+      "category": "vegetable",
+      "whole": "../FreshTomato.png",
+      "chopped": "../ChoppedTomato.png",
+      "station": "../oc-tomatoes.png",
+      "broth_color": "#a85c48"
+    },
+    "carrot": {
+      "category": "vegetable",
+      "whole": "../FreshCarrot.png",
+      "chopped": "../ChoppedCarrot.png",
+      "station": "../FreshCarrot.png",
+      "broth_color": "#ce9146"
+    },
+    "lettuce": {
+      "category": "vegetable",
+      "whole": "../FreshLettuce.png",
+      "chopped": "../ChoppedLettuce.png",
+      "station": "../LettuceStation.png",
+      "broth_color": "#8ea852"
+    },
+    "beef": {
+      "category": "meat",
+      "whole": "../Beef.png",
+      "chopped": "ChoppedBeef.png",
+      "station": "../BeefStation.png",
+      "cooked_whole_override": "../FriedBeef.png",
+      "burnt_whole_override": "../OvercookedBeef.png",
+      "broth_color": "#8f533b"
+    },
+    "bread": {
+      "category": "bread",
+      "whole": "../Bread.png",
+      "chopped": "ChoppedBread.png",
+      "station": "../BreadStation.png",
+      "bun_top": "BunTop.png",
+      "bun_bottom": "BunBottom.png",
+      "broth_color": "#c9a66b"
+    },
+    "spinach": {
+      "category": "vegetable",
+      "whole": "FreshSpinach.png",
+      "chopped": "ChoppedSpinach.png",
+      "station": "SpinachStation.png",
+      "broth_color": "#2f7a49"
+    },
+    "chicken": {
+      "category": "meat",
+      "whole": "FreshChicken.png",
+      "chopped": "ChoppedChicken.png",
+      "station": "ChickenStation.png",
+      "broth_color": "#c9a265"
+    },
+    "fish": {
+      "category": "meat",
+      "whole": "FreshFish.png",
+      "chopped": "ChoppedFish.png",
+      "station": "FishStation.png",
+      "broth_color": "#6d99b5"
+    }
+  },
+  "cook_overlays": {
+    "raw": {
+      "blend_rgb": null,
+      "blend_alpha": 0.0,
+      "stripe_period": 0,
+      "badge": null
+    },
+    "cooked": {
+      "blend_rgb": [
+        196,
+        114,
+        40
+      ],
+      "blend_alpha": 0.5,
+      "stripe_period": 5,
+      "stripe_offset": 2,
+      "stripe_scale": [
+        0.56,
+        0.5,
+        0.44
+      ],
+      "badge": "CookedBadge.png"
+    },
+    "burnt": {
+      "desaturate_base": 28,
+      "desaturate_lum_scale": 0.19,
+      "warm_offset": [
+        8,
+        3,
+        0
+      ],
+      "stripe_period": 5,
+      "stripe_offset": 2,
+      "stripe_scale": [
+        0.55,
+        0.55,
+        0.55
+      ],
+      "badge": "BurntBadge.png"
+    }
+  },
+  "soup_broth": {
+    "unheated": "#47546a",
+    "burnt_tint": "#3d3530",
+    "default_hot": "#b89f64"
+  },
+  "plate_layouts": {
+    "base_plate": "../Plate.png",
+    "soup_bowl": "../oc-soup-dish.png",
+    "portions": {
+      "1": {
+        "scale": 0.58,
+        "spots": [
+          [
+            0.21,
+            0.18
+          ]
+        ]
+      },
+      "2": {
+        "scale": 0.46,
+        "spots": [
+          [
+            0.09,
+            0.24
+          ],
+          [
+            0.46,
+            0.28
+          ]
+        ]
+      },
+      "3": {
+        "scale": 0.43,
+        "spots": [
+          [
+            0.1,
+            0.3
+          ],
+          [
+            0.48,
+            0.32
+          ],
+          [
+            0.29,
+            0.08
+          ]
+        ]
+      }
+    },
+    "burger": {
+      "bun_bottom": {
+        "x": 0.12,
+        "y": 0.65,
+        "w": 0.76,
+        "h": 0.19
+      },
+      "filling_start_y": 0.56,
+      "filling_step_y": 0.12,
+      "filling_scale": 0.42,
+      "bun_top_offset_y": 0.25,
+      "bun_top": {
+        "x": 0.12,
+        "w": 0.76,
+        "h": 0.28
+      }
+    },
+    "soup_garnish": {
+      "1": {
+        "scale": 0.38,
+        "spots": [
+          [
+            0.31,
+            0.28
+          ]
+        ]
+      },
+      "2": {
+        "scale": 0.3,
+        "spots": [
+          [
+            0.2,
+            0.3
+          ],
+          [
+            0.5,
+            0.32
+          ]
+        ]
+      },
+      "3": {
+        "scale": 0.27,
+        "spots": [
+          [
+            0.18,
+            0.36
+          ],
+          [
+            0.53,
+            0.36
+          ],
+          [
+            0.36,
+            0.18
+          ]
+        ]
+      }
+    }
+  },
+  "parity_samples": [
+    {
+      "id": "raw_spinach",
+      "label": "Raw Spinach",
+      "item": {
+        "kind": "spinach",
+        "chopped": false,
+        "cook": "raw"
+      }
+    },
+    {
+      "id": "cooked_chopped_chicken",
+      "label": "Cooked Chopped Chicken",
+      "item": {
+        "kind": "chicken",
+        "chopped": true,
+        "cook": "cooked"
+      }
+    },
+    {
+      "id": "burnt_fish",
+      "label": "Burnt Whole Fish",
+      "item": {
+        "kind": "fish",
+        "chopped": false,
+        "cook": "burnt"
+      }
+    },
+    {
+      "id": "crouton_salad",
+      "label": "Crouton Salad",
+      "plate": {
+        "kind": "plate",
+        "dish": "salad",
+        "contents": [
+          {
+            "kind": "bread",
+            "chopped": true,
+            "cook": "raw"
+          },
+          {
+            "kind": "lettuce",
+            "chopped": true,
+            "cook": "raw"
+          }
+        ]
+      }
+    }
+  ]
+}

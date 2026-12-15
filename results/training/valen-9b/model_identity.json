@@ -1,0 +1,18 @@
+{
+  "size": "9b",
+  "revision": "5a512117ebc0f2b69f311becfcf47cdef8abf568",
+  "config_sha256": "25595cf89d8552fe33405fe6e8e5b44fa1a8ff379ab92f0d4dd7863038b07f59",
+  "device": "NVIDIA L40S",
+  "backbone_dtypes": [
+    "torch.bfloat16",
+    "torch.float32"
+  ],
+  "trainable_parameters": {
+    "lora": 21639168,
+    "native_head": 2112297
+  },
+  "gradient_checkpointing": true,
+  "lora_rank": 8,
+  "lora_alpha": 16,
+  "low_cpu_mem_usage": true
+}

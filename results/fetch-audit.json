@@ -1,0 +1,3441 @@
+{
+  "groups": {
+    "qwen35/cnn/test": {
+      "n": 6,
+      "acquired": 0,
+      "passed": 0
+    },
+    "qwen35/cnn/hard": {
+      "n": 21,
+      "acquired": 0,
+      "passed": 0
+    },
+    "qwen35/valen-4b/test": {
+      "n": 6,
+      "acquired": 3,
+      "passed": 2
+    },
+    "qwen35/valen-4b/hard": {
+      "n": 21,
+      "acquired": 8,
+      "passed": 3
+    },
+    "qwen35/valen-9b/test": {
+      "n": 6,
+      "acquired": 5,
+      "passed": 5
+    },
+    "qwen35/valen-9b/hard": {
+      "n": 21,
+      "acquired": 13,
+      "passed": 6
+    },
+    "deepseek/cnn/test": {
+      "n": 6,
+      "acquired": 0,
+      "passed": 0
+    },
+    "deepseek/cnn/hard": {
+      "n": 21,
+      "acquired": 0,
+      "passed": 0
+    },
+    "deepseek/valen-4b/test": {
+      "n": 6,
+      "acquired": 3,
+      "passed": 2
+    },
+    "deepseek/valen-4b/hard": {
+      "n": 21,
+      "acquired": 7,
+      "passed": 4
+    },
+    "deepseek/valen-9b/test": {
+      "n": 6,
+      "acquired": 5,
+      "passed": 5
+    },
+    "deepseek/valen-9b/hard": {
+      "n": 21,
+      "acquired": 10,
+      "passed": 6
+    },
+    "qwen35-thinking/cnn/test": {
+      "n": 6,
+      "acquired": 0,
+      "passed": 0
+    },
+    "qwen35-thinking/cnn/hard": {
+      "n": 21,
+      "acquired": 0,
+      "passed": 0
+    },
+    "qwen35-thinking/valen-4b/test": {
+      "n": 6,
+      "acquired": 4,
+      "passed": 2
+    },
+    "qwen35-thinking/valen-4b/hard": {
+      "n": 21,
+      "acquired": 9,
+      "passed": 7
+    },
+    "qwen35-thinking/valen-9b/test": {
+      "n": 6,
+      "acquired": 6,
+      "passed": 5
+    },
+    "qwen35-thinking/valen-9b/hard": {
+      "n": 21,
+      "acquired": 16,
+      "passed": 10
+    }
+  },
+  "rows": [
+    {
+      "case": "probe-09",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "2b834fdfb8adfa25d09f5bc1e24653a7c354c7a8430094d7e97d87da144ed65f",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "probe-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "3411f19f85a3ba7ffce1bb2695993fae26deeba368eb03f9cc731ee90e395b8e",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "probe-13",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "83086830a96b4e6ba53e4b874564e44fd0f82419866bb5a7b14baf2a4a5606d2",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "probe-14",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "4b1092208a7b5f2490d6bf3082338b30c75bcba2cecf7ffae053f6bbe2348c7d",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "probe-15",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "0116563455c378a687379b8997c32276aa6733a774a78dafb3a914ed8c3331cc",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "probe-16",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "1af79e8174028dcf773fc8cbab7778bccb7f5be116e2456fe7fbd1d1dc1634c1",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-01",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "f24bafd67f32fb7d5237f9efb376071cc7345826d99d6fd9e9bbe38b299ce01f",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-03",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "59e3234263eb04edc6b00343ec3fef80add728a0ca950e3e2d8a4f72580eed46",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-04",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "5393960bc93a42381a57fa04237848ee47c4a60664467043af31bdd1bccce83b",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-05",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "166daf0195b2023cd17efdf89cb4982c0f46451f16a5170234437181d09d4c1c",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-07",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "8ccd62184ac327a22f15bea75d5bd72097bdc5e7554c13dec1412415868563b3",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-08",
+      "needs": [
+        "chicken",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "964c6048abc43c562093d1f83e50475c4ff50f6142b5c1d206f3724f882438f2",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-09",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "e643be281c9106b3e1913071b84a4f8f58619cb523b02c373740291f3d8b32ca",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-10",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "0c4679f50a1f2eeca4d965c66bc4ac55972df47247f55903befc6e89b7279940",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "756e8ed35445de4d4311c4d60d927f6146af77d57dad0692402e28ef91ed856e",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-12",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "451d7a46a040942fe6377ea9ef94851fe09c38bfaaeccf7c1a8dc59ad898fa52",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-13",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "4a648ff7f4bed80a2df5d987c8433fb63ca20905f576b3c4509d782dbe1180db",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-14",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "6ee2a890a96c80c6063ced6e0aeb283ffa59ce902993c32c23ecf4710ae2102a",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-15",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "7f279bdf893fa1bd2dcfa6f1d29724e9f7c9dc81c8bb25e66fc01d58da5bb439",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-16",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "e8da8a89ea9f7e5e3842b57e63d5ea1548a76645a05f130b652a551398834f05",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-17",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "bd1d5302d576d88d4ae2becaf589599a8ae034b8f046cbc54afdeb37876eaa00",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-18",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "70c93f4d9c691502cdadc4dd9ab0ab2664116b2aa9b2bf52b257d40b43afc0b4",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-19",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "88b7c971f0c71f21acda2c98365d18d684a1b08dfd668c5a3d6fd5fc3f9b445e",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-20",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "98f20f153adbfeb527d1785c116faca317e4d02bed5460b1f50585cd2fa27419",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-21",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "79b9b23b9ba1113a87b02760ab38abdbb5d9e4aee1fbfdd65a6306cf3ee2df16",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-22",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "ae19b343915833c2b99a535b4402f11897b7efc8eaca0fd3d3f33352fd3e02ea",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "hard-23",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "a1c02b1eafc1763289e1a0f2f1662f7b54b670b0e6f5adb3368ce21b5dbd4edb",
+      "actor": "qwen35-cnn"
+    },
+    {
+      "case": "probe-09",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 3,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "e18bae13f736a33ecce861731e0620cc21f247249ce71fff5b44b62695218349",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "probe-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 2,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "2122fc807e6d6dc614e867ba404495f1c398fb843da63153bc19e699c8c8098b",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "probe-13",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 2,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "5db6cd98453269b47ed6523d67b3eb52d4e26e6851d266c0c6ec21816afcb1c4",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "probe-14",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "0484a9251c08b5ba74a8282c2b06758a0839c371e3a7fc40fe6f26dcee0849f1",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "probe-15",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "b6004b5599258dfab8dabd6c37bb50ede9699fda5f4269cb95d6455f641a59d1",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "probe-16",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "ad30dcd169d7965fa2258120adef7f451fc11c9f6ce9d88f9525885a811aa1cc",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-01",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "b14105984ce94a83337e9b9b64a13a4d2deefe02896bfe5aa9970ec9af2093f9",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-03",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 38,
+          "food": "fish"
+        },
+        {
+          "tick": 71,
+          "food": "fish"
+        },
+        {
+          "tick": 96,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "7c2341415fcce9679ae30028a8f64dcdb3503804e81db8a698600059e11afd4c",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-04",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "395f59a7da53f2b467d79dd51e908bf76f198a8ebc786b1506c52fc36e5a56fe",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-05",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 34,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "23605aa93e774f1dc548cb3f3fc6a08df9f41920c422969e8db79d76509eb1c5",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-07",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "51fd36eee79abd117a5a64bdd16f9a41f0eb8f630046637f71cf5af70fea7cda",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-08",
+      "needs": [
+        "chicken",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "a3065fa87a33789e79fa37ea8baf948b9054cd223eb11e28891e486678f05b33",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-09",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 19,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "79c85bfb963b02837cd8d62bb8b200f7cb6a447cb0ea5ea8585b6c0a88a92bb0",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-10",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 61,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "7f5a7a779c8b02549f5562e420dc9da0e3eaa48ef317bcdc58fc8ed7cd31cc8d",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 10,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "0019f02523e8f067244f4987d5c76aec747583350402031b25019df653b11c25",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-12",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "f8cf70004fa42cb80de6c2ccc9484fbc94f843de557635e57c79ea5bafe85ed4",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-13",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "d0b76ede48a766851e56c43502619cd989d5e9b9bf9a462db5973ab9f049ec1a",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-14",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "e1007aa3decc4677002bc8df08dfbf1ee40442366997de1573115ac9c881e9e2",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-15",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 4,
+          "food": "chicken"
+        },
+        {
+          "tick": 66,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "dcae73d982ae60cc8f6a92c8d42738d6a0528fd3cfedf2679dd5e35b96108bde",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-16",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 4,
+          "food": "chicken"
+        },
+        {
+          "tick": 31,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "280433b88a421275939bc761ac8c94a8095d2fa6ad143c844ed6cdc899f792d5",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-17",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "de6a837c7ac5df0551564fde8cd0182c625cb6f410d3a78c6d39f5bde1ca3f59",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-18",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "7a64f419c8f671ebdd620b414b990139d34cc9145323a88ce05352f21f543476",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-19",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "b89e5f4bb2e21908d70060bb7f8ce6e53fbee50ed1d931ba9708e26c8b4ff8ef",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-20",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "eafcfd1786b0064ccba566b83f7ab7bc2feb7b2a5d1523983e10d5950e8624aa",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-21",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "254d92d38b6f841bfae0efb74c8427b23dd29fbe559e6274e706d72bdaebc4b1",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-22",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "ae9dd2e174f07ecd1ff54a192f3bf400ab5d08e933a129925fb891223ccef016",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "hard-23",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "7060d71bcea558ebf016927eef43d94908197ad0ae0e6fed2e0ef05961072929",
+      "actor": "qwen35-valen-4b"
+    },
+    {
+      "case": "probe-09",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 3,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "403ab06dc1487b7b1af93d4a36b793f47cb248a73fa750174412ca10f3a7c815",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "probe-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 2,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "5a343baff9257f750ed9d661167bd1faa4106a32b3ab00960731a279f4f1385b",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "probe-13",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 2,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "e52dbf746b77f0d3fab7fc077214a766afc5cb46ac1637439c54b91474208a75",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "probe-14",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "ac7296baf85c888f528f0c34e847cca96c4426538c2e63c228a0ffcc1e7f521c",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "probe-15",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 51,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "b8589fac32891d7a94f2f9416e27302abce80fb53d330a13bd6af9981e03a064",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "probe-16",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 49,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "3f4d2195bb3c6af45c068abd3f26123be32f461bfa2f537160c99289ba141018",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-01",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "6a869561622a6ce90a86207c709989694d4eb32a91655d8be75d4def02215a47",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-03",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "24922203e87153a9542257fd332ab41dd8945f1be9d3185d3f02193516ce77af",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-04",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "8fa4d671363ceb81b1dde9b2cf8605bebdae10b7e7cfb0cd001e5ef88fe3bcc6",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-05",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 34,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "1a3ce6b467c2dbb216a1e6415a3b1e93fb9c66d11443e4a21051c410209df7c0",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-07",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 24,
+          "food": "fish"
+        },
+        {
+          "tick": 65,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "4360dbfe5d58322da9e5a1909609fd837f32510de3b1d373582fff84363bacae",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-08",
+      "needs": [
+        "chicken",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 13,
+          "food": "chicken"
+        },
+        {
+          "tick": 68,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "79af0863c5da2662f2060bf3010320dee6d7b3ad833f81aa9524d5312c4e316a",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-09",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 19,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "3737551c0383acab32215226f26632df646121d88fdb54c32af004537ff73024",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-10",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 61,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "2b0da5a1fb923df5245d5e8d1e2955151608e242e855f60c0826717ce1dc8201",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 10,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "677df2fede63dce22d5e2dd13b8cf768e7b9d6b142ef1ec84bbba812eb09d12a",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-12",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "d3df0a367cd0ea7218a80c7b20deb04b2398194c8078c10ef8e68b65da0b8ed3",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-13",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "434a5029d0c333b4828b798859aee577ca93a424f094198edb4d9a5c2d6aa18a",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-14",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "0b7b57681a6452b96e2f69cf6c54ee553840f65d69283746d3760757c9499369",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-15",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 4,
+          "food": "chicken"
+        },
+        {
+          "tick": 66,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "9db68d9ec68d2eda82cfd27d61e77c11d6dc3017b2342e8ac39b6d261b650fa6",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-16",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 4,
+          "food": "chicken"
+        },
+        {
+          "tick": 31,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "1b698f8dd3efbe972f239da687138565e4a4e6d3cfab16c3d6d488135a9b3f68",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-17",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "b6ad45d95fbb2b42c82a3cb256e89d7269bfb5b4fa01d2b30f8b0aeef3e6da21",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-18",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "1d1815f2d9499d0f6e0c29ade4656f254f4f1e1c84d77286062cfa2c9ddaf8d7",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-19",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "358e5570b41982155f94756b0f01c23472b5757d843c9d1f4c5f42fbb48bed04",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-20",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "caa6ea683c58fbae64f00cf65c3cff868fd94efe1cdbefd3620e60fde3083f2c",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-21",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 119,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "5ef7b3c8eed08d8cbca87fb11e2124e72d9b97ebecac766a6cc207e62442078b",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-22",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 120,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "3744739a2292fc83851f19848cb21a8aba16a94938efe43084dbc3d8f2e98d15",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "hard-23",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 113,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "45543e47053c306f3ab76b149c03871d7b91aabe120e07a96967d2a7d5e01387",
+      "actor": "qwen35-valen-9b"
+    },
+    {
+      "case": "probe-09",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "111ee28d9bf6ea791b3349e95f89a749f86af45524bf052ed45c48ad3bde4548",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "probe-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "0644df2a4448ef7d2839dfa1f0246b9d37177fead84c8cbfb8fbe8ed37923e5b",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "probe-13",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "2ab90708f69dcef11ceebeebdeb00c42690cbd9970d11da8efd613c564f3e9e4",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "probe-14",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "73584742739619bdec30c13c4d4f834c29e1127b1e2ddaaf94c76f219b138532",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "probe-15",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "d42e27bddf6f21f41b69145ba33b207e96676438c726c3f1bd5a6b246ce723c3",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "probe-16",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "3326d544f1f5c2c726ab7805cb386f1919fd454919514638fbeb378fd3135f96",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-01",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "a40414467331af48e77fac900a05dc772ca4c91dd03a9dfd909a603f06d6c7b5",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-03",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "39537f45741819ba803bb17a277f688ad9bf7fc23b64f0a7f31d6d95493264da",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-04",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "3325a9fab3ea1a65668c73288cc3eee02fd864c238bc5842cc3fc1bd7d67e41c",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-05",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "fad5b3f71c3b9898be8d5598ee6bd4df07b2fd0c71eefd5746a568f873b2d84a",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-07",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "b20cae24da535e05e3f2e611ac7f828dc0c2295ee7533f8edec19301df98d7eb",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-08",
+      "needs": [
+        "chicken",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "afff5b0dd5f6b936013332f9626e0c8d8c68ba0ee7927b6289c6ce6fc40116aa",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-09",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "b42c4d5bf2c1141dc4b156377bfb3fb68237dd04cb912f1f15ae43bdca91d6e2",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-10",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "12ecb6586b23f33f35a6956afd4a7bce063a11e4d7e57f81410034927c25c450",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "9e21baf1c2f67cd768d9b6ccddb260a02779360f31d4b6a802dc5c28c524b603",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-12",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "0bd77e253e8e35e5e1f6591f66fd3882c70319f951acb151bc4141eb57eef37e",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-13",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "8d2712608fe288d601caaa6b8d1e382600b4bf8b9395054e398a7414a9202fdc",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-14",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "2d6fcc7fd64180de017d3935f261d8f9e172192e1586149992ad5f1d2bc7d8de",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-15",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "bc138b624c19cbe4766b743c30eadca96c15215dd560498dfab1b53417a476a3",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-16",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "8b8729762bcd750e59aec5de50650a72723d7d167cc854a55725587ac450b8b5",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-17",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "47bc1c79d4702415bc40ccbcd109d38fc12abd7df2bb9c5d9aaa98a80faa9aa5",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-18",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "e14cd904fca7ada88a1ced3a0fff40746cd9e44d74abb59bc33a53a546d6cb3b",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-19",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "555c1c680f1fc88430575563e64cdb222e87be5347dfc8b440c8ba159c1fef6d",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-20",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "7ef180db656bd15318c9db1cdfc602fcb88c78ddb93544fa9f4a0b62c4045aec",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-21",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "175566d18652bde620aca6e1a09732cf08096b34edea9b75da9168c8816dde47",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-22",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "4614f2d1d45fefe4d31d76e89efb2c9be38f108f3476339451d01b1120e14983",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "hard-23",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "89c07990f733960df622dcd267495a12df686ce8eb1825bd6b2a156c09147b2d",
+      "actor": "deepseek-cnn"
+    },
+    {
+      "case": "probe-09",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 3,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "5113e6a4b7d27c3efec4c1c60aedc3d4b007d31d7a94308a50e27c732a31fd97",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "probe-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 2,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "3d695308a2136ae9c188dbe37c8c4a21cef4c1ac1a95818e8ccb0707d99afbb5",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "probe-13",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 2,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "5dc7533459efd9080499f22aa57cba45b6acfd2376204dc037c12c2c4f247735",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "probe-14",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "5bf0b015abbbaaac77ad03d8d0730773cd7e08a21da7e00d8962384829073acf",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "probe-15",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "d9bba6f5e5f125df1dc454bb21fd700efe60863cee799c30cb23b807a695a07a",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "probe-16",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "e20180770c0288cdcecf616ceab877191008702cb2b80ae787e079b3b26188b2",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-01",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "f5b01e8fa2cb769a43f5f11ebc9c9676899aa39866288d0e18071ced74bb293b",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-03",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "14e7565df0d0d9bf1feb88eae916c9caa0e8b8c7a157506522ace2d50010c0b5",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-04",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "744ec7a349955d2482a69356f64a1114952389b50ad3df0a1ac9e1248d158325",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-05",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 34,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "a3dbc5b8541e7282eb708ea9cc8509342cbca7ce4f87769ffdb2ca96a0d4b272",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-07",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "04454b50585a421448be3f0ad64befd77967ad83dc7ab3b3c0f8f4821b56c88d",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-08",
+      "needs": [
+        "chicken",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "4ba3296349620da1db43eff227ec77959098326b67350e4f9cccc6bf2251e4b0",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-09",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 59,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "6067a626ba71bbff04ca942c4eeaeb52cf961e323ef63878812f52151560b118",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-10",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 61,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "a53b4c14addae0e36de35830e2a94a692cc1b7d24e7ca21db976d9f2402403b5",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 64,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "9da10a9eb9567a9e15b3f9c2613ce37a8bd81992e2814335c6b13c34a83cc19d",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-12",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "a7cafc56b109f6b217ee1087a321bb0a0ab3744552b81ce1649abe192d085964",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-13",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "5adabc5c5cd14972e38d1e37948f13b03d6a491b345445b768776e87fb696220",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-14",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "0a2fc04eec4012b56e02c6e6b00d1a70961447c90987c2b8bc8f48a70078f6af",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-15",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 4,
+          "food": "chicken"
+        },
+        {
+          "tick": 66,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "fbbf87e2eb5ad8649cbb1331134b4ac54348374b2177b8914f52a3b0b5e62bda",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-16",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 4,
+          "food": "chicken"
+        },
+        {
+          "tick": 31,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "350943a781e54fc9654363eef24accf6cea43f7636523377898598fb441bdb22",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-17",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "d62675082bcaf716a22fabb10d925cf59b93d3a5b32145ce5ba4305cab93d9d1",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-18",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "2f5ffe1d428453eba789a8c822481436cfa873fe64f425a7341fe43c1076db4d",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-19",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "302ee2ef669771990a7d0fe03807289725bd5bca8ce498a0c4ad3eb11c4288b2",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-20",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "c60385025550111d9aa5e2d1c4ad2dc1995367957aec005779b332ad37e98827",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-21",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "8bac96d6a75a1d585423152338b1741118bf69048bf9f3fdfc4a125aa4cdf554",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-22",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "695bb6f788bbd1053be45a8ccd14d0c62b759f2d2acacc3913f2ec42393e9f42",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "hard-23",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "50be45314cf37686a2b93c600bd2dcbc9abb6d55bc01c041289dea62df1365b8",
+      "actor": "deepseek-valen-4b"
+    },
+    {
+      "case": "probe-09",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 3,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "7cffa91a511423fba656c3b8b1ea16f07b2dd5eff7454af003a030a0cbe1fd64",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "probe-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 2,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "cea0f57e3207d46a89694acb0276d502962181acd3935bbcdd2854a7c01b678e",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "probe-13",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 2,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "cb6db79b1edb5d931a25364b5976a456e9cacb15eab56fd167e8b8aded328058",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "probe-14",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "e7878906d6341970f3ac2c9b133dd53faf39d5dabca0483b087c1cdc2f82328d",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "probe-15",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 51,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "60b1e8ed8a395d8034f5961f40574a0bb8cfd8d46bac5dd023ca73a2621acc56",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "probe-16",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 49,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "c5dc507edc462d9c4f32f20d741d485656390ca9c2799996b03199e335ab7d2e",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-01",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 13,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "80638feced9a62d65ea3152ef39cdc58882f2ab230d4240eda6b43a78b32bafb",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-03",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "6f4e06b7da6c20e8098b273ff9a1bdb58799261700666bab4d3e55924de9da36",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-04",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "754ebaeed7187d2e01c474b887b49b7d8cffeaaecca6cc94414bb7613a329745",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-05",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 34,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "abf1a3e3f3e50b67d11d33fe7d707b82615e78b92d7de0557ef1580141a2cc71",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-07",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 24,
+          "food": "fish"
+        },
+        {
+          "tick": 65,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "55f600ef462e30a3d408fe371fc5d70347c769fef0392992eb39baaf2acd604c",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-08",
+      "needs": [
+        "chicken",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 25,
+          "food": "chicken"
+        },
+        {
+          "tick": 67,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "5022b0ae95e570f5c9fba55239db11d7157467e627bead3ef5f09542153bcee1",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-09",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 59,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "1d308a2282c9a7505376d1f58d1a0a3de411e1a436a52deb81216122868eb0af",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-10",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 61,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "679eba90e9e744b8407869a7be57ef42fc207531c7a0d4b899a4b908a1e14bbc",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 64,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "f5235a8c75e3df37da1d904b6a82ccecb73fda7be8656c08cf02404885571248",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-12",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "55d6c3f90a39b2fd84f7d9d2d91362bef4016aa439b01d1dfc0e1987a03aad12",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-13",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "77d9b89cf6f1ba823a9864c2c5b3f3510b9510d69f5e40c1e4070acae8b1837b",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-14",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "82691408d0d2d460b0a04e3e7f554cfb606834998fe855aef83d804e11e8d318",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-15",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 4,
+          "food": "chicken"
+        },
+        {
+          "tick": 66,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "b0ef8adf1e27303d1cb7ae645be6e167af71205cb05b891af09cd2f2ac02ae86",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-16",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 4,
+          "food": "chicken"
+        },
+        {
+          "tick": 31,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "833c83025bc5c6159431913b36815e6f38f13ce42c558a77e1d5b020213f2dfe",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-17",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "95d120c6dc7df3f4992d114dac482595250ef5690cb98bca75c06922a6423bfd",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-18",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "53c83910146e588655e5f63e09658d62a7457555c9049dd57d9c9a18340eadb4",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-19",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "b933381f37089631a58e1a67f3bad46f6e51ff1f4f50b602f8ab97725a161eef",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-20",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "0f5e03eea7a4f3e2e4c493d4bf511683c3478accd77054ed8f49aab37aab1ffb",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-21",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "72587149a4d3ebfb95cc45f5a8b08ae3ee3c13b0aadb371717cd4ab2489a2447",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-22",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "40195ceee241fa20bdcf77414b00fa05bb25b393502eaa7f64f602a60171042e",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "hard-23",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "51f7054ddcd2b3739735bb0858a5c4eee4de17bff2c2ca071c8ec0aacdd803b9",
+      "actor": "deepseek-valen-9b"
+    },
+    {
+      "case": "probe-09",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "156f3d35e8b0890f402bb2993f0cb7648c3c63b2b73070a965d230137926c020",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "probe-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "9664a8d618cd6a05ed5dd1dcb780aac43e05a536ded1ccf54c0fb6afe2085d23",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "probe-13",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "3573fd5eb62c704be8c959f8eeca5b339d9c8fc3c6924fcccfae1f6f149cb51d",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "probe-14",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "4ecbbf5586cc7dc3c5aa2dd585d37cd379ae38bdf9f6e86578641bb97fdf6c35",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "probe-15",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "2b7998a60110a254d2b04e77aba01c31c726c4b2752e72859654a6e75ce93ca8",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "probe-16",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "f7ddda3e4e620e7af8e7414949cd3770eba2e1f89c461a3e87a817f0ad6166cd",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-01",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "51ab5fe42f4ba5ca7eca458b2970407fda67fbf59a6fcb2ff4aef5828d065ee5",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-03",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "b4f67f89b93cb39a2b993c87cb6576c4c19d4b306804c87d0c81530d8514226c",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-04",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "004d78f8fbfd0826b07f4e33cd6bbf5c369c8e57926c233de9f7014a4fa54577",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-05",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "2be063e8c566c23480163c35380fb44e9888693a14b9f0f2cc5499cad9bcf49a",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-07",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "bc65b2db5624d83793ba07b8c5b207b7766549ecffa6dd0f7a25050f926e0ea1",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-08",
+      "needs": [
+        "chicken",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "8e151ad39a8683d087c06ce4840ac4aa047d0ad85858d1c273a47396c7aee6e3",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-09",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "2a86f2f2a390652455d560024879496b58bf5595a164202a92dadd6656bb1344",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-10",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "fef286e1d2071b6930817504a30963c059d988f9a76a515d1fca9dcd2d094cbc",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "9374053aacffddb7660eba918875ac725f50b2fa3c5fe847a0598f824f169ac2",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-12",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "257cff0c774fb7bb3bc219c30d2f77aff41b0533fab04712787aba016db2a2cf",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-13",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "8da8e21ac46c676d42ba1c02458ca51df526ae1b153b077f141833da1ec71d18",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-14",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "588ae48fe105b11fe884284e85519ee9b63185232b92e45416752e175d0fbdab",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-15",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "78bf421825a5ed442133d1a7c60bef96b69d36b53615e91e53a2c5ec2a1e0017",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-16",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "3f04432eb37f957976c96adf27177ceb19a4b8a3fe74126c85d13b285590de6f",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-17",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "68fbe3241f695d68b4b1dfc4dba6e957edcf17a472780453d7d03a738dbfc3ab",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-18",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "2b5282a1c5d38aea2074be4dbaaea517dc4cb695527f776fcb0040d9957662d0",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-19",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "7baa8137e15f6cf898c6b2c5aeef3afdaed7c2074e7f498f58018be97964c131",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-20",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "e860cdb79eb5f6bdf9ce255fb2c8b7c8ec280cf4a9b9001ca9b524ae2e6d6c49",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-21",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "aa78200532c83dc9fc7c8bfbc8165afc938d2922d877cf6ae343d35fd02c13e3",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-22",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "fe6fb0588a7ff663585de8f23e36c2cbb640d11e092e7f3bc573898185a6799b",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "hard-23",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "02071327aea9d7c4bae3dc47500a9ba2a59d508d8c21772a2215b72897a9d3a1",
+      "actor": "qwen35-thinking-cnn"
+    },
+    {
+      "case": "probe-09",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 3,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "d1b3a272145423c3143b09c912446215a39ff3a389c8d5fe0ef8c6a41f704de1",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "probe-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 2,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "34cf52f1bcc67ef44fc3f2acdaa4275cc6770f0ec780e00f13864f42fc2126cc",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "probe-13",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 2,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "5a0cf9c2a232ccd812927bab844484926df7141b8523f7da0793b5e6b8800597",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "probe-14",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 2,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "738d6e261d79e2bfc94a0649a6b9c0674f0facfa132587a2050bc10cb0cd9d82",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "probe-15",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "1bd811795811acfa3d8d34cb9aabe045b5f8799117d7f41aed0976e8983fe841",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "probe-16",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "15c3a3033f38cab3dad9d9e019703905ecee14f0594716602e8cdf5664ece2e4",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-01",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "4a282e49009ef701e74cfd8cc99374b925e246af7e5aca325530b32c5aa3b925",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-03",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "f651fa70fd524ac92b075e8d93285300f606629b0e413ae840e9d0f3b970c6c1",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-04",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "d231a00c9efff03ca44a8b2a3d21bc8a25be82e9fc7a2cf42035a3b31162213b",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-05",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 34,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "572724260464c239c4a74d5ac58498cb0b2168ae19b83c7111ee2712183d4417",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-07",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 4,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "9e37abe5a89a92a5810daaab40cf6b0e09ced6ed6e789f549ae914f72cf177f7",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-08",
+      "needs": [
+        "chicken",
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "cd4c293e8272a04028be7e05fda9dbbd027bbd5396e32f3415a24cddf8156935",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-09",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 59,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "27c462f70930f5d1ba9af71937ee35732d30dfa32d517a4d04f288af465603fb",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-10",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 61,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "c54cf299e9586d5dcbf63980d07b48c5f73d22086b29bb165a8f1cbd5018d2b5",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 49,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "6a56b6b19cb8b17fe60de7cc88300484c61fe90ca9588a5391764f6ee57a94a8",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-12",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 10,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "3b529187c05ec999bf983fbe138c9de170866c7a7377e3c1310b6a36c0663272",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-13",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "e576b3d3105b3fa7bbc9e1b75b2841193335489cbebd318c196c8d8f8d92cf06",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-14",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "3f962e812e9a7ab27a856d553eb6ddf277fc9dc394d4aa0651ad0c12ee5bb379",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-15",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 4,
+          "food": "chicken"
+        },
+        {
+          "tick": 66,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "fa22b7ecbf94c3aaa738eb13344559195bb75b388d349a2c8d2e2066d894b3d1",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-16",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 4,
+          "food": "chicken"
+        },
+        {
+          "tick": 31,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "c606d2ac6905e77d0f830c5e08eca6382c781a586e3c849df6e2eb16f30f0e43",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-17",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "bbae946e432b955a309f42f8d900b414b87de51ff7823cf30a914f64a9562d89",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-18",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "5b197ed6ba910a395e79fea88611a8fdd836098fad85c207a94ebc12b1ba5f41",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-19",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "8178073e65201aaad06dee9fb05a37ceb5626fa0afcc122f79378c68b154e1e1",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-20",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "b4667c2e5cf113a173a13b27544542a94cba456567ea19450959a116ef556e9a",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-21",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "347f9b270f09e8b179a6d5c3519145f7191157f919a2c8ea09396687e5ec3586",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-22",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "e7b80bcd0a7414f79ee66ffd2c1685c665ad51d61d964a27bf9aec71a2984723",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "hard-23",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "d3d6838274439efc3eb9c101fc66b156eabeb75203da9ff0946aa571ab290c3a",
+      "actor": "qwen35-thinking-valen-4b"
+    },
+    {
+      "case": "probe-09",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 3,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "685d20fee3da319c785d34e46f5f3dbae76ed2bb84758e2f21453fa4ed13982d",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "probe-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 2,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "cabd0868f65080e98a7831be6094b1569dc6c7e4f7a14665afb0dcb44e684914",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "probe-13",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 2,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "2492eac3658338b66cd11a58973ea8e0395bd16814ab626e922215c8c3f720e7",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "probe-14",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 2,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "7713e588778079cbea11193ece23cf3ca6e99f6f88b4ca9e93e2e98ec2c32688",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "probe-15",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 51,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "9691b94578968aab0efe43751378fcbcb6c66e36e801d3361ba8c2d42ffa9463",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "probe-16",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 49,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "bee1f69d0557f86c91edf12327c09c3a28ec6229614a998dd58e95200f3c3bc4",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-01",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 13,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "956af1dd52f56b43307cafa7742761408db524a059b0af237d82b205be77ce43",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-03",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "1c73bfcd3deb42d3f94891dd4451ed2e04018654643384979c896ca3bcf78c58",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-04",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "4ed053b99bca4867a72000c7a603d2e021e56fc9a8f9e92e3400ed541ddf0810",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-05",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 34,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "eddf0cc068c73a5d199bd59570ec32deaae5dc3e0a9c24507208ac5616654962",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-07",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 4,
+          "food": "fish"
+        },
+        {
+          "tick": 49,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "1dd83c828728e44ca756864570b4092b221f32b1e3146611d6e08f8d6f103f5d",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-08",
+      "needs": [
+        "chicken",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 13,
+          "food": "chicken"
+        },
+        {
+          "tick": 55,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "e0014b8e125fae6bd22c86d83f22e7752c74bcf836bb430d0d8a26a325756867",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-09",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 59,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "48995027b9bc641143c36ca25d3ef1c397e7b70ec552da9910b8cd2656ed9280",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-10",
+      "needs": [
+        "fish",
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 5,
+          "food": "fish"
+        },
+        {
+          "tick": 61,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "4480dfc10d58fc5cd188ac4eeed08c796272569b262d00d3f275b47df179bd68",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-11",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 49,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "f5d2461e6ef31a95b3fd4d05fff1fd8eb847445a3ab8d94a06a4243fe7b3852d",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-12",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 10,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "580b90074ca0f4166876b4186a1d93f8b290a5234e103921f2f089860acb053d",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-13",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "3a36947b6c56037d3a48d76e3e0ba81f91de2adee0bef34d50efbd08423b9bae",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-14",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 81,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": false,
+      "sha256": "734a0e2a7b9948b716a1ab061ef4f9c5aa43689e878e8b9fe00250349675c62b",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-15",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 4,
+          "food": "chicken"
+        },
+        {
+          "tick": 66,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "c39054f0f4a1d89b7d2ceb1f0e275175af63cbc77d0271707acb73506daf2f74",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-16",
+      "needs": [
+        "chicken",
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 4,
+          "food": "chicken"
+        },
+        {
+          "tick": 31,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "a72f3328565fc81bf259aece99c13e281bf4e213fe8abf3696e89f032515f587",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-17",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "5169754019a0243a62755e3efeff985ae292214560b5bf6e3aff442e0d00c2cc",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-18",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "af6ba860c1ce90da9017c27ccafb9903f9c8aac41456617a5cf27722034c84d0",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-19",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "b67b9791112c9ad4c4b40e852bb219c93915df2b8d583b8cc0026caf12303931",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-20",
+      "needs": [
+        "fish"
+      ],
+      "observed": [],
+      "all_fetched": false,
+      "passed": false,
+      "sha256": "13fda70f0ec0ef2a32914fa768258ed0c159eb2a81f809e109ef8106643b57a1",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-21",
+      "needs": [
+        "chicken"
+      ],
+      "observed": [
+        {
+          "tick": 119,
+          "food": "chicken"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "151fc80c657e22a42d9d41278b7bb8110333369ab2951fb634b8212fab3ea800",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-22",
+      "needs": [
+        "fish"
+      ],
+      "observed": [
+        {
+          "tick": 120,
+          "food": "fish"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "659c26370a106cd78381d304e06c7aabf0790dc8a5ff37c787b4df7874c46b3e",
+      "actor": "qwen35-thinking-valen-9b"
+    },
+    {
+      "case": "hard-23",
+      "needs": [
+        "spinach"
+      ],
+      "observed": [
+        {
+          "tick": 113,
+          "food": "spinach"
+        }
+      ],
+      "all_fetched": true,
+      "passed": true,
+      "sha256": "6abb2d3ff70c5638707efdfcee4821e04bf5024aa4fce62162f7b6eea68ebb96",
+      "actor": "qwen35-thinking-valen-9b"
+    }
+  ]
+}

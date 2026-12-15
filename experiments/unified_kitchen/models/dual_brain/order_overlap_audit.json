@@ -1,0 +1,1217 @@
+{
+  "training_shifts_sha256": "d89917c79cc6e7cceb71d09be50dad71053c121b7932ec42bd514d0bd18d5768",
+  "base_protocol_sha256": "e88090ba8c5e534f9a021cf14b2ff9477119004befd0167528b519e5371329a9",
+  "hard_protocol_sha256": "c41e3ef334dde269a0ebec5f5d9649a8ba26862cc6b99e55ea830a706ddccf9f",
+  "splits": {
+    "test": {
+      "cases": 16,
+      "seen_final_target": 4,
+      "outcomes": [
+        {
+          "id": "probe-01",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-108"
+          ]
+        },
+        {
+          "id": "probe-02",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-014",
+            "train-074",
+            "train-086"
+          ]
+        },
+        {
+          "id": "probe-03",
+          "expected": {
+            "dish": "salad",
+            "items": [
+              {
+                "kind": "beef",
+                "chopped": true,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "probe-04",
+          "expected": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "raw"
+            },
+            "items": [
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "probe-05",
+          "expected": {
+            "dish": "salad",
+            "items": [
+              {
+                "kind": "bread",
+                "chopped": true,
+                "cook": "raw"
+              },
+              {
+                "kind": "lettuce",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "probe-06",
+          "expected": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "cooked"
+            },
+            "items": [
+              {
+                "kind": "lettuce",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "probe-07",
+          "expected": {
+            "event": "fire_started"
+          },
+          "matching_train_shifts": [
+            "train-011",
+            "train-023",
+            "train-035",
+            "train-047",
+            "train-059",
+            "train-071",
+            "train-083",
+            "train-095",
+            "train-107",
+            "train-119",
+            "train-131"
+          ]
+        },
+        {
+          "id": "probe-08",
+          "expected": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "raw"
+            },
+            "items": [
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "probe-09",
+          "expected": {
+            "dish": "salad",
+            "items": [
+              {
+                "kind": "spinach",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "probe-10",
+          "expected": {
+            "dish": "salad",
+            "items": [
+              {
+                "kind": "lettuce",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-061"
+          ]
+        },
+        {
+          "id": "probe-11",
+          "expected": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "raw"
+            },
+            "items": [
+              {
+                "kind": "chicken",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "probe-12",
+          "expected": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "raw"
+            },
+            "items": [
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "probe-13",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "probe-14",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "probe-15",
+          "expected": {
+            "dish": "plate",
+            "items": [
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "cooked"
+              },
+              {
+                "kind": "spinach",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "probe-16",
+          "expected": {
+            "dish": "plate",
+            "items": [
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "cooked"
+              },
+              {
+                "kind": "spinach",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        }
+      ]
+    },
+    "hard": {
+      "cases": 24,
+      "seen_final_target": 0,
+      "outcomes": [
+        {
+          "id": "hard-01",
+          "expected": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "raw"
+            },
+            "items": [
+              {
+                "kind": "chicken",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-02",
+          "expected": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "raw"
+            },
+            "items": [
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-03",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-04",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-05",
+          "expected": {
+            "dish": "salad",
+            "items": [
+              {
+                "kind": "bread",
+                "chopped": true,
+                "cook": "raw"
+              },
+              {
+                "kind": "spinach",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-06",
+          "expected": {
+            "dish": "salad",
+            "items": [
+              {
+                "kind": "bread",
+                "chopped": true,
+                "cook": "raw"
+              },
+              {
+                "kind": "lettuce",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-07",
+          "expected": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "raw"
+            },
+            "items": [
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "cooked"
+              },
+              {
+                "kind": "spinach",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-08",
+          "expected": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "raw"
+            },
+            "items": [
+              {
+                "kind": "chicken",
+                "chopped": false,
+                "cook": "cooked"
+              },
+              {
+                "kind": "spinach",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-09",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "cooked"
+              },
+              {
+                "kind": "onion",
+                "chopped": false,
+                "cook": "raw"
+              },
+              {
+                "kind": "spinach",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-10",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "raw"
+              },
+              {
+                "kind": "onion",
+                "chopped": false,
+                "cook": "cooked"
+              },
+              {
+                "kind": "spinach",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-11",
+          "expected": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "cooked"
+            },
+            "items": [
+              {
+                "kind": "chicken",
+                "chopped": false,
+                "cook": "cooked"
+              },
+              {
+                "kind": "tomato",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-12",
+          "expected": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "raw"
+            },
+            "items": [
+              {
+                "kind": "chicken",
+                "chopped": false,
+                "cook": "cooked"
+              },
+              {
+                "kind": "tomato",
+                "chopped": true,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-13",
+          "expected": {
+            "dish": "salad",
+            "items": [
+              {
+                "kind": "beef",
+                "chopped": true,
+                "cook": "cooked"
+              },
+              {
+                "kind": "bread",
+                "chopped": true,
+                "cook": "raw"
+              },
+              {
+                "kind": "spinach",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-14",
+          "expected": {
+            "dish": "salad",
+            "items": [
+              {
+                "kind": "beef",
+                "chopped": true,
+                "cook": "raw"
+              },
+              {
+                "kind": "bread",
+                "chopped": true,
+                "cook": "cooked"
+              },
+              {
+                "kind": "spinach",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-15",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "chicken",
+                "chopped": true,
+                "cook": "cooked"
+              },
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-16",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "chicken",
+                "chopped": true,
+                "cook": "raw"
+              },
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-17",
+          "expected": {
+            "dish": "salad",
+            "items": [
+              {
+                "kind": "chicken",
+                "chopped": true,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-18",
+          "expected": {
+            "dish": "salad",
+            "items": [
+              {
+                "kind": "chicken",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-19",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-20",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-21",
+          "expected": {
+            "dish": "plate",
+            "items": [
+              {
+                "kind": "chicken",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-22",
+          "expected": {
+            "dish": "plate",
+            "items": [
+              {
+                "kind": "fish",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-23",
+          "expected": {
+            "dish": "salad",
+            "items": [
+              {
+                "kind": "spinach",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "hard-24",
+          "expected": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "raw"
+            },
+            "items": [
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        }
+      ]
+    },
+    "planner_validation": {
+      "cases": 6,
+      "seen_final_target": 6,
+      "outcomes": [
+        {
+          "id": "validation-01",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "onion",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-000",
+            "train-084"
+          ]
+        },
+        {
+          "id": "validation-02",
+          "expected": {
+            "dish": "burger",
+            "bun": {
+              "kind": "bread",
+              "chopped": false,
+              "cook": "raw"
+            },
+            "items": [
+              {
+                "kind": "lettuce",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-033",
+            "train-093"
+          ]
+        },
+        {
+          "id": "validation-03",
+          "expected": {
+            "dish": "salad",
+            "items": [
+              {
+                "kind": "carrot",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-049"
+          ]
+        },
+        {
+          "id": "validation-04",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "tomato",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-072"
+          ]
+        },
+        {
+          "id": "validation-05",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "tomato",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-026",
+            "train-038",
+            "train-062",
+            "train-122"
+          ]
+        },
+        {
+          "id": "validation-06",
+          "expected": {
+            "dish": "plate",
+            "items": [
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-058"
+          ]
+        }
+      ]
+    },
+    "skill_validation": {
+      "cases": 18,
+      "seen_final_target": 13,
+      "outcomes": [
+        {
+          "id": "validation-000",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "bread",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-012"
+          ]
+        },
+        {
+          "id": "validation-001",
+          "expected": {
+            "dish": "salad",
+            "items": [
+              {
+                "kind": "bread",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-037",
+            "train-073",
+            "train-085",
+            "train-109",
+            "train-121"
+          ]
+        },
+        {
+          "id": "validation-002",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "tomato",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-026",
+            "train-038",
+            "train-062",
+            "train-122"
+          ]
+        },
+        {
+          "id": "validation-003",
+          "expected": {
+            "dish": "plate",
+            "items": [
+              {
+                "kind": "carrot",
+                "chopped": true,
+                "cook": "cooked"
+              },
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-087"
+          ]
+        },
+        {
+          "id": "validation-004",
+          "expected": {
+            "dish": "plate",
+            "items": [
+              {
+                "kind": "lettuce",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-052",
+            "train-088"
+          ]
+        },
+        {
+          "id": "validation-005",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "tomato",
+                "chopped": false,
+                "cook": "raw"
+              },
+              {
+                "kind": "onion",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "validation-006",
+          "expected": {
+            "dish": "plate",
+            "items": [
+              {
+                "kind": "tomato",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-004",
+            "train-028",
+            "train-112",
+            "train-124"
+          ]
+        },
+        {
+          "id": "validation-007",
+          "expected": {
+            "dish": "plate",
+            "items": [
+              {
+                "kind": "carrot",
+                "chopped": false,
+                "cook": "raw"
+              },
+              {
+                "kind": "lettuce",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "validation-008",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "carrot",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "validation-009",
+          "expected": {
+            "dish": "plate",
+            "items": [
+              {
+                "kind": "carrot",
+                "chopped": false,
+                "cook": "raw"
+              },
+              {
+                "kind": "onion",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-021"
+          ]
+        },
+        {
+          "id": "validation-010",
+          "expected": {
+            "dish": "plate",
+            "items": [
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-058"
+          ]
+        },
+        {
+          "id": "validation-011",
+          "expected": {
+            "event": "fire_started"
+          },
+          "matching_train_shifts": [
+            "train-011",
+            "train-023",
+            "train-035",
+            "train-047",
+            "train-059",
+            "train-071",
+            "train-083",
+            "train-095",
+            "train-107",
+            "train-119",
+            "train-131"
+          ]
+        },
+        {
+          "id": "validation-012",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "onion",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-000",
+            "train-084"
+          ]
+        },
+        {
+          "id": "validation-013",
+          "expected": {
+            "dish": "salad",
+            "items": [
+              {
+                "kind": "onion",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-001",
+            "train-013"
+          ]
+        },
+        {
+          "id": "validation-014",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "beef",
+                "chopped": false,
+                "cook": "cooked"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-014",
+            "train-074",
+            "train-086"
+          ]
+        },
+        {
+          "id": "validation-015",
+          "expected": {
+            "dish": "plate",
+            "items": [
+              {
+                "kind": "lettuce",
+                "chopped": true,
+                "cook": "cooked"
+              },
+              {
+                "kind": "carrot",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        },
+        {
+          "id": "validation-016",
+          "expected": {
+            "dish": "plate",
+            "items": [
+              {
+                "kind": "bread",
+                "chopped": false,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": [
+            "train-030",
+            "train-064",
+            "train-076",
+            "train-078",
+            "train-126"
+          ]
+        },
+        {
+          "id": "validation-017",
+          "expected": {
+            "dish": "soup",
+            "phase": "ready",
+            "items_at_load": [
+              {
+                "kind": "carrot",
+                "chopped": false,
+                "cook": "raw"
+              },
+              {
+                "kind": "bread",
+                "chopped": true,
+                "cook": "raw"
+              }
+            ]
+          },
+          "matching_train_shifts": []
+        }
+      ]
+    }
+  }
+}

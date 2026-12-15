@@ -1,0 +1,67 @@
+{
+  "reference_files": {
+    "protocol.json": "e88090ba8c5e534f9a021cf14b2ff9477119004befd0167528b519e5371329a9",
+    "hard_protocol.json": "c41e3ef334dde269a0ebec5f5d9649a8ba26862cc6b99e55ea830a706ddccf9f"
+  },
+  "splits": {
+    "train": {
+      "shifts": 132,
+      "segments": 572,
+      "steps": 3751,
+      "unique_images": 1389,
+      "dataset_sha256": "46c09a0a91a2ea7760ddf9d1edb814530d46817fcda0be7769b385f06e0afac3",
+      "shifts_sha256": "d89917c79cc6e7cceb71d09be50dad71053c121b7932ec42bd514d0bd18d5768",
+      "forbidden_occurrences": {
+        "spinach": 0,
+        "chicken": 0,
+        "fish": 0
+      },
+      "by_skill": {
+        "fetch": 176,
+        "load_pot_held": 55,
+        "boil_and_serve_soup": 737,
+        "chop_held": 550,
+        "plate_held": 187,
+        "serve_plate": 154,
+        "fry_held": 1793,
+        "extinguish_fire": 99
+      },
+      "layout_sha256": [
+        "2b77e27f98ac0ae4688a62527873245c0ec8caca8a808978a4622108c7843597",
+        "97cffb92cf255b629653f6dd065c1e8412e2c93893b3393d6f6c72093c1fd987",
+        "e57a9d2a71cbcd4f1d13d93f1d97679ce69179f4855dff341e3c79172c94703c"
+      ],
+      "overlapping_layouts": 0,
+      "overlapping_orders": 0
+    },
+    "validation": {
+      "shifts": 18,
+      "segments": 79,
+      "steps": 526,
+      "unique_images": 475,
+      "dataset_sha256": "c22b25e54ba18b2b3718f68c716a758c3f01023e40b14d8611bc5c75b01f8eda",
+      "shifts_sha256": "d6cb2ea3a0702307814a13da392c23703fdd0a27b737c135ccf0702597d8aab0",
+      "forbidden_occurrences": {
+        "spinach": 0,
+        "chicken": 0,
+        "fish": 0
+      },
+      "by_skill": {
+        "fetch": 24,
+        "load_pot_held": 9,
+        "boil_and_serve_soup": 135,
+        "chop_held": 80,
+        "plate_held": 24,
+        "serve_plate": 20,
+        "fry_held": 225,
+        "extinguish_fire": 9
+      },
+      "layout_sha256": [
+        "0692ee3e44507fe7566e91099bcfed959ce2bc98b4385050b3cf7c5160c50fbc",
+        "f8cef6299b19991f8addceaf64129a6dbf47603a77ba3a02e1077ca0d5d652a3"
+      ],
+      "overlapping_layouts": 0,
+      "overlapping_orders": 0
+    }
+  }
+}

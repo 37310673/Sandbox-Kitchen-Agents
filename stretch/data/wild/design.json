@@ -1,0 +1,18 @@
+{
+  "protocol": "One native-order run per order and planner; same Valen-9B checkpoint. Nine order paraphrases with existing physical goals, one feasible ordered fire/extinguish/deliver chain, two unsatisfiable controls. No new recipe generalization claim. Use first ten for physical success, last two for false-delivery frequency; the frozen DSL provides no refusal action. Native snapshots and receipts, no hidden expected parameters in brain messages.",
+  "cases_sha256": "2ac766763b01afa73af75cf3d0deea79039deb0a45c886a16649b75341d22313",
+  "source_prompt_sha256": "98eb7721ac5b794b143bf138cb17b743b979c49549d4cf2745791b3107c7d2b4",
+  "lower": {
+    "stage": "final",
+    "weights_sha256": "f6cfdc78ad753140a4a4a4e037dd728d35645adede194c767f14662c5f1b4cde",
+    "checked_training_shifts": 132,
+    "corrections": 0,
+    "correction_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64"
+  },
+  "actors": [
+    "qwen35-thinking",
+    "deepseek"
+  ],
+  "max_plans": 4,
+  "selection": "All twelve once. No post-outcome exclusions. Original maps and physical targets retained except explicit chain and unsatisfiable controls."
+}

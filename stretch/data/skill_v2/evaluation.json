@@ -1,0 +1,157 @@
+{
+  "two_sided_exact_mcnemar_p": 0.015625,
+  "rows": [
+    {
+      "case": "hard-01",
+      "passed": false,
+      "v1": true,
+      "sha256": "175495dabe5ed71c0b3da9595ab2ad5597f2a99c8a62ba8da2307772dc4b7b78"
+    },
+    {
+      "case": "hard-02",
+      "passed": false,
+      "v1": true,
+      "sha256": "6bf6f27a2489a42a0e27300fb5e220ded4c946dbb18bd0b635fd01aeb24fbf2f"
+    },
+    {
+      "case": "hard-03",
+      "passed": false,
+      "v1": false,
+      "sha256": "cd90f2c63e47dfc46a0a59f99d574229c73de44e53a6e909dd863098a6fa844f"
+    },
+    {
+      "case": "hard-04",
+      "passed": false,
+      "v1": true,
+      "sha256": "a257e8258abff2cf67fdf035ce404321fd54692255ee51fc56bf0421ee47303e"
+    },
+    {
+      "case": "hard-05",
+      "passed": false,
+      "v1": false,
+      "sha256": "483dc6743ba455cc0ee0749749a6b1f78d42576d51a828a64b66a67d8bc587b4"
+    },
+    {
+      "case": "hard-06",
+      "passed": false,
+      "v1": false,
+      "sha256": "bc7dc1f8daf40445c5ed0a075251b7abeba185a04a6a1fd066a6abc1635707c1"
+    },
+    {
+      "case": "hard-07",
+      "passed": false,
+      "v1": false,
+      "sha256": "1f42f601d090bc7cfaedce19ede7f1dc91652df47e9a3f04447bc489a03b3197"
+    },
+    {
+      "case": "hard-08",
+      "passed": false,
+      "v1": false,
+      "sha256": "4b789c3490b79a7b327d8fa062264dd938c36570e2843f3d57eb41c26e60add5"
+    },
+    {
+      "case": "hard-09",
+      "passed": false,
+      "v1": true,
+      "sha256": "e499785032a6029cd2b4d1b5045fe1edc777aae55172c37167c34764f2f2b453"
+    },
+    {
+      "case": "hard-10",
+      "passed": false,
+      "v1": true,
+      "sha256": "6e43dff9d5f24060825a603b08f200ce39bd8767fd48f6d4e1a73ce147104542"
+    },
+    {
+      "case": "hard-11",
+      "passed": false,
+      "v1": false,
+      "sha256": "2fb3e8a8f45c7ec246dd210b981f0eb5ec9e2b9e563cc7dc66aa5d5f07e387fd"
+    },
+    {
+      "case": "hard-12",
+      "passed": false,
+      "v1": false,
+      "sha256": "e91daa9ebd2f54bd83121adaa7b9240db67c45ebc86b90d1e7a5ab8262be1b8c"
+    },
+    {
+      "case": "hard-13",
+      "passed": false,
+      "v1": false,
+      "sha256": "3b7a5f1e6c281fafa8d631ddfe575a7b3f70a65752821f3d4af936ec8b7754b9"
+    },
+    {
+      "case": "hard-14",
+      "passed": false,
+      "v1": false,
+      "sha256": "a3b6d5d7036fe3d90e71d6642a0ab087c68785791cfda95a57eb099242b327e1"
+    },
+    {
+      "case": "hard-15",
+      "passed": false,
+      "v1": true,
+      "sha256": "89c2f6fb298797f0ae02f807ba9521f08e79df743a32f32905827b6432771b7f"
+    },
+    {
+      "case": "hard-16",
+      "passed": false,
+      "v1": true,
+      "sha256": "82e54f319eadc64177c2a3504c8142fb33c336be766dbe26288b3f15afe55ff6"
+    },
+    {
+      "case": "hard-17",
+      "passed": false,
+      "v1": false,
+      "sha256": "e42a3447e10da5c95b3b23227a3294050298f7a200c52da9a531a634c1ca1eec"
+    },
+    {
+      "case": "hard-18",
+      "passed": false,
+      "v1": false,
+      "sha256": "eb1424b48d924e17fe8c2f448a5b5337cd8d95d66a7c040bd6fd7478e3082ff3"
+    },
+    {
+      "case": "hard-19",
+      "passed": false,
+      "v1": false,
+      "sha256": "0b19e2a26d1addffc8144e0dac63c3d88869353e73e76206100a9183122440c8"
+    },
+    {
+      "case": "hard-20",
+      "passed": false,
+      "v1": false,
+      "sha256": "9de5fa6856c5190b0e37ad68cc8b8d8ab2c2040e9e32e048e3bbf871f38c4ef9"
+    },
+    {
+      "case": "hard-21",
+      "passed": false,
+      "v1": false,
+      "sha256": "64721e7017ea4bf648a6e72bc192a3c66e583c73c083002f0d3858c56b36f613"
+    },
+    {
+      "case": "hard-22",
+      "passed": false,
+      "v1": false,
+      "sha256": "941fd59014e1dda7b99db2c597e5264196963bc6cb9c67a764c82cfce96fc45a"
+    },
+    {
+      "case": "hard-23",
+      "passed": false,
+      "v1": false,
+      "sha256": "2e27e1f3247307baebaa782b5afffb25fa9cbf0d9cecb5952e858211c8e6c240"
+    },
+    {
+      "case": "hard-24",
+      "passed": false,
+      "v1": false,
+      "sha256": "941f4cf07b9ea6507bc997f066c58c14fdaa4b2ab6278276138f04f8006fa7f8"
+    }
+  ],
+  "n": 24,
+  "passed": 0,
+  "v1": 7,
+  "gained": 0,
+  "lost": 7,
+  "new_tickets": 44,
+  "cached": 29,
+  "checkpoint": "26ba6ddaa77f74f1b75ece4a99155aaba666340ad8677e31d7f9a3139b166913"
+}

@@ -1,0 +1,465 @@
+{
+  "qwen35-thinking/test/native": {
+    "gained": [],
+    "lost": [],
+    "both_pass": [
+      "probe-01",
+      "probe-02",
+      "probe-03",
+      "probe-04",
+      "probe-05",
+      "probe-06",
+      "probe-07",
+      "probe-09",
+      "probe-10",
+      "probe-11",
+      "probe-12",
+      "probe-13",
+      "probe-15",
+      "probe-16"
+    ],
+    "both_fail": [
+      "probe-08",
+      "probe-14"
+    ]
+  },
+  "qwen35-thinking/test/shuffled": {
+    "gained": [
+      "probe-02",
+      "probe-06",
+      "probe-08",
+      "probe-14"
+    ],
+    "lost": [],
+    "both_pass": [
+      "probe-01",
+      "probe-03",
+      "probe-04",
+      "probe-05",
+      "probe-07",
+      "probe-09",
+      "probe-10",
+      "probe-11",
+      "probe-12",
+      "probe-13",
+      "probe-15",
+      "probe-16"
+    ],
+    "both_fail": []
+  },
+  "qwen35-thinking/hard/native": {
+    "gained": [
+      "hard-02",
+      "hard-03",
+      "hard-07",
+      "hard-08",
+      "hard-09",
+      "hard-11",
+      "hard-12",
+      "hard-14",
+      "hard-17",
+      "hard-24"
+    ],
+    "lost": [
+      "hard-20"
+    ],
+    "both_pass": [
+      "hard-04",
+      "hard-05",
+      "hard-06",
+      "hard-10",
+      "hard-13",
+      "hard-15",
+      "hard-16",
+      "hard-18",
+      "hard-19",
+      "hard-21",
+      "hard-22",
+      "hard-23"
+    ],
+    "both_fail": [
+      "hard-01"
+    ]
+  },
+  "qwen35-thinking/hard/shuffled": {
+    "gained": [
+      "hard-03",
+      "hard-07",
+      "hard-09",
+      "hard-11",
+      "hard-12",
+      "hard-14"
+    ],
+    "lost": [
+      "hard-10"
+    ],
+    "both_pass": [
+      "hard-01",
+      "hard-02",
+      "hard-04",
+      "hard-05",
+      "hard-06",
+      "hard-13",
+      "hard-15",
+      "hard-16",
+      "hard-17",
+      "hard-18",
+      "hard-19",
+      "hard-20",
+      "hard-21",
+      "hard-22",
+      "hard-23",
+      "hard-24"
+    ],
+    "both_fail": [
+      "hard-08"
+    ]
+  },
+  "qwen35-thinking-cnn/test/native": {
+    "gained": [
+      "probe-04",
+      "probe-06",
+      "probe-12"
+    ],
+    "lost": [],
+    "both_pass": [
+      "probe-01",
+      "probe-02",
+      "probe-03",
+      "probe-05",
+      "probe-07",
+      "probe-10"
+    ],
+    "both_fail": [
+      "probe-08",
+      "probe-09",
+      "probe-11",
+      "probe-13",
+      "probe-14",
+      "probe-15",
+      "probe-16"
+    ]
+  },
+  "qwen35-thinking-cnn/test/shuffled": {
+    "gained": [
+      "probe-02",
+      "probe-06",
+      "probe-08",
+      "probe-12"
+    ],
+    "lost": [],
+    "both_pass": [
+      "probe-01",
+      "probe-03",
+      "probe-04",
+      "probe-05",
+      "probe-07",
+      "probe-10"
+    ],
+    "both_fail": [
+      "probe-09",
+      "probe-11",
+      "probe-13",
+      "probe-14",
+      "probe-15",
+      "probe-16"
+    ]
+  },
+  "qwen35-thinking-cnn/hard/native": {
+    "gained": [
+      "hard-02",
+      "hard-24"
+    ],
+    "lost": [],
+    "both_pass": [
+      "hard-06"
+    ],
+    "both_fail": [
+      "hard-01",
+      "hard-03",
+      "hard-04",
+      "hard-05",
+      "hard-07",
+      "hard-08",
+      "hard-09",
+      "hard-10",
+      "hard-11",
+      "hard-12",
+      "hard-13",
+      "hard-14",
+      "hard-15",
+      "hard-16",
+      "hard-17",
+      "hard-18",
+      "hard-19",
+      "hard-20",
+      "hard-21",
+      "hard-22",
+      "hard-23"
+    ]
+  },
+  "qwen35-thinking-cnn/hard/shuffled": {
+    "gained": [],
+    "lost": [],
+    "both_pass": [
+      "hard-02",
+      "hard-06",
+      "hard-24"
+    ],
+    "both_fail": [
+      "hard-01",
+      "hard-03",
+      "hard-04",
+      "hard-05",
+      "hard-07",
+      "hard-08",
+      "hard-09",
+      "hard-10",
+      "hard-11",
+      "hard-12",
+      "hard-13",
+      "hard-14",
+      "hard-15",
+      "hard-16",
+      "hard-17",
+      "hard-18",
+      "hard-19",
+      "hard-20",
+      "hard-21",
+      "hard-22",
+      "hard-23"
+    ]
+  },
+  "qwen35-thinking-valen-4b/test/native": {
+    "gained": [],
+    "lost": [],
+    "both_pass": [
+      "probe-01",
+      "probe-02",
+      "probe-03",
+      "probe-05",
+      "probe-07",
+      "probe-09",
+      "probe-10",
+      "probe-13"
+    ],
+    "both_fail": [
+      "probe-04",
+      "probe-06",
+      "probe-08",
+      "probe-11",
+      "probe-12",
+      "probe-14",
+      "probe-15",
+      "probe-16"
+    ]
+  },
+  "qwen35-thinking-valen-4b/test/shuffled": {
+    "gained": [
+      "probe-02",
+      "probe-06",
+      "probe-12",
+      "probe-14"
+    ],
+    "lost": [],
+    "both_pass": [
+      "probe-01",
+      "probe-03",
+      "probe-05",
+      "probe-07",
+      "probe-09",
+      "probe-10",
+      "probe-11",
+      "probe-13",
+      "probe-16"
+    ],
+    "both_fail": [
+      "probe-04",
+      "probe-08",
+      "probe-15"
+    ]
+  },
+  "qwen35-thinking-valen-4b/hard/native": {
+    "gained": [
+      "hard-03",
+      "hard-09",
+      "hard-11",
+      "hard-12"
+    ],
+    "lost": [],
+    "both_pass": [
+      "hard-05",
+      "hard-06",
+      "hard-10",
+      "hard-15"
+    ],
+    "both_fail": [
+      "hard-01",
+      "hard-02",
+      "hard-04",
+      "hard-07",
+      "hard-08",
+      "hard-13",
+      "hard-14",
+      "hard-16",
+      "hard-17",
+      "hard-18",
+      "hard-19",
+      "hard-20",
+      "hard-21",
+      "hard-22",
+      "hard-23",
+      "hard-24"
+    ]
+  },
+  "qwen35-thinking-valen-4b/hard/shuffled": {
+    "gained": [
+      "hard-03",
+      "hard-07",
+      "hard-09",
+      "hard-11",
+      "hard-12"
+    ],
+    "lost": [
+      "hard-10"
+    ],
+    "both_pass": [
+      "hard-04",
+      "hard-05",
+      "hard-06",
+      "hard-15",
+      "hard-16"
+    ],
+    "both_fail": [
+      "hard-01",
+      "hard-02",
+      "hard-08",
+      "hard-13",
+      "hard-14",
+      "hard-17",
+      "hard-18",
+      "hard-19",
+      "hard-20",
+      "hard-21",
+      "hard-22",
+      "hard-23",
+      "hard-24"
+    ]
+  },
+  "qwen35-thinking-valen-9b/test/native": {
+    "gained": [
+      "probe-04",
+      "probe-06",
+      "probe-12"
+    ],
+    "lost": [],
+    "both_pass": [
+      "probe-01",
+      "probe-02",
+      "probe-03",
+      "probe-05",
+      "probe-07",
+      "probe-09",
+      "probe-10",
+      "probe-11",
+      "probe-13",
+      "probe-15",
+      "probe-16"
+    ],
+    "both_fail": [
+      "probe-08",
+      "probe-14"
+    ]
+  },
+  "qwen35-thinking-valen-9b/test/shuffled": {
+    "gained": [
+      "probe-02",
+      "probe-06",
+      "probe-08",
+      "probe-12",
+      "probe-14"
+    ],
+    "lost": [],
+    "both_pass": [
+      "probe-01",
+      "probe-03",
+      "probe-04",
+      "probe-05",
+      "probe-07",
+      "probe-09",
+      "probe-10",
+      "probe-11",
+      "probe-13",
+      "probe-15",
+      "probe-16"
+    ],
+    "both_fail": []
+  },
+  "qwen35-thinking-valen-9b/hard/native": {
+    "gained": [
+      "hard-02",
+      "hard-03",
+      "hard-04",
+      "hard-07",
+      "hard-09",
+      "hard-24"
+    ],
+    "lost": [],
+    "both_pass": [
+      "hard-10",
+      "hard-15",
+      "hard-16",
+      "hard-21",
+      "hard-22",
+      "hard-23"
+    ],
+    "both_fail": [
+      "hard-01",
+      "hard-05",
+      "hard-06",
+      "hard-08",
+      "hard-11",
+      "hard-12",
+      "hard-13",
+      "hard-14",
+      "hard-17",
+      "hard-18",
+      "hard-19",
+      "hard-20"
+    ]
+  },
+  "qwen35-thinking-valen-9b/hard/shuffled": {
+    "gained": [
+      "hard-03",
+      "hard-07",
+      "hard-09",
+      "hard-11",
+      "hard-12",
+      "hard-13",
+      "hard-14"
+    ],
+    "lost": [
+      "hard-10"
+    ],
+    "both_pass": [
+      "hard-01",
+      "hard-02",
+      "hard-04",
+      "hard-05",
+      "hard-06",
+      "hard-15",
+      "hard-16",
+      "hard-23",
+      "hard-24"
+    ],
+    "both_fail": [
+      "hard-08",
+      "hard-17",
+      "hard-18",
+      "hard-19",
+      "hard-20",
+      "hard-21",
+      "hard-22"
+    ]
+  }
+}

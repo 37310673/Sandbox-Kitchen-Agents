@@ -1,0 +1,39 @@
+{
+  "splits": {
+    "train": {
+      "n": 352,
+      "anchors": 160,
+      "corrections": 192,
+      "unique_images": 309,
+      "maps": [
+        "13fa24b8eb1ac00f8914f84e8ca4cc85bd74810ad9542450d602968e2e929743",
+        "1bc5c92e124b2a05eb4106a5d5dfc7bc38d4dda8e74ec186f97dfae11be74076",
+        "2b77e27f98ac0ae4688a62527873245c0ec8caca8a808978a4622108c7843597",
+        "4125690b6d9ed19b61213c16a0c48df6467f439135197530b1eb2ea59e8433ad",
+        "97cffb92cf255b629653f6dd065c1e8412e2c93893b3393d6f6c72093c1fd987",
+        "e57a9d2a71cbcd4f1d13d93f1d97679ce69179f4855dff341e3c79172c94703c",
+        "edaceff505764cd92322d813bd70446adbe6e76dec2c80ff0f554ce41110c33d"
+      ]
+    },
+    "validation": {
+      "n": 112,
+      "anchors": 48,
+      "corrections": 64,
+      "unique_images": 111,
+      "maps": [
+        "0692ee3e44507fe7566e91099bcfed959ce2bc98b4385050b3cf7c5160c50fbc",
+        "288e259a0b4a2265014b2f83f3d75c337ad79ac4c342cc304be597e194630353",
+        "81712ad913e12737d78956b9f7fd9ecb1cfeebba51de96d2bb4215cd88b550c5",
+        "f8cef6299b19991f8addceaf64129a6dbf47603a77ba3a02e1077ca0d5d652a3"
+      ]
+    }
+  },
+  "checkpoint_sha256": "26ba6ddaa77f74f1b75ece4a99155aaba666340ad8677e31d7f9a3139b166913",
+  "weights_changed": true,
+  "samples_sha256": "8733b08a8d34a9906d01e26802e89c721a260ecac3241980f251ba3f44f7f0b2",
+  "forbidden_occurrences": {
+    "spinach": 0,
+    "chicken": 0,
+    "fish": 0
+  }
+}

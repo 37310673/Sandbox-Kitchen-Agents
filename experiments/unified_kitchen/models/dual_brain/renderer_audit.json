@@ -1,0 +1,18 @@
+{
+  "platform": "Linux",
+  "pillow": "11.1.0",
+  "splits": {
+    "train": {
+      "decisions": 3751,
+      "identical_rgb": 3751,
+      "identical_png_bytes": 0,
+      "dataset_sha256": "46c09a0a91a2ea7760ddf9d1edb814530d46817fcda0be7769b385f06e0afac3"
+    },
+    "validation": {
+      "decisions": 526,
+      "identical_rgb": 526,
+      "identical_png_bytes": 0,
+      "dataset_sha256": "c22b25e54ba18b2b3718f68c716a758c3f01023e40b14d8611bc5c75b01f8eda"
+    }
+  }
+}

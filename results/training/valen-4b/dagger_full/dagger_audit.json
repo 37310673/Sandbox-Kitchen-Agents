@@ -1,0 +1,21 @@
+{
+  "old_training_shifts": 132,
+  "shifts_passed": 132,
+  "policy_decisions": 3751,
+  "no_effect_decisions": 0,
+  "no_effect_matching_teacher": 0,
+  "teacher_disagreements": 0,
+  "excluded_unrecoverable": 0,
+  "corrections": 0,
+  "corrections_by_skill": {},
+  "dataset_sha256": "9ceffb7310338057cfe71a4ae1e2c98d2c485d81cdef906532a801f457a38d64",
+  "original_sha256": "46c09a0a91a2ea7760ddf9d1edb814530d46817fcda0be7769b385f06e0afac3",
+  "forbidden_occurrences": {
+    "spinach": 0,
+    "chicken": 0,
+    "fish": 0
+  },
+  "overlapping_probe_shifts": 0,
+  "teacher_finishes_from_corrected_state": 0,
+  "unrecoverable": []
+}

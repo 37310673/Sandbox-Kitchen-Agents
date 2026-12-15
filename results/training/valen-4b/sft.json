@@ -1,0 +1,16 @@
+{
+  "validation_ce": 0.020467667715351412,
+  "history": [
+    {
+      "epoch": 1,
+      "ce": 0.020467667715351412
+    },
+    {
+      "epoch": 2,
+      "ce": 0.09077400377994252
+    }
+  ],
+  "steps_per_epoch": 3751,
+  "lr": 2e-05,
+  "weights_sha256": "db7e1035c231fc0aa15df30e94a609d04d96577845bba99a311b8c63ce19a4a6"
+}

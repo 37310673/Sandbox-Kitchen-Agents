@@ -1,0 +1,48 @@
+{
+  "layout_cases": [
+    "hard-01",
+    "hard-03",
+    "hard-05"
+  ],
+  "targets": [
+    "spinach",
+    "chicken",
+    "fish",
+    "lettuce",
+    "beef",
+    "tomato"
+  ],
+  "old": [
+    "lettuce",
+    "beef",
+    "tomato"
+  ],
+  "new": [
+    "spinach",
+    "chicken",
+    "fish"
+  ],
+  "permutations": [
+    0,
+    1
+  ],
+  "seed": "probe-v1",
+  "conditions": [
+    "intact",
+    "pixels_masked",
+    "sites_anonymous",
+    "both_masked"
+  ],
+  "primary": "Native first decision yields the requested food in hand and a dispenser event. Exact take logit margin is a secondary model measurement.",
+  "mask": "Replace RGB with a uniform midgray image of the same dimensions. For the lexical intervention rename all food dispenser keys in both candidate criteria and public sites to their coordinates; target skill name and action verbs stay visible. Independently shuffled sites/menu order shared across all conditions.",
+  "scope": "3 fixed maps × 6 target foods × 2 orderings per model; single-step diagnostic with repeated states, not independent whole games.",
+  "source_sha256": {
+    "valen_skill.py": "d1335e2d2b21956a54f5ad53a9af61d245a75015ab1b490892bfbc10d610d614",
+    "hard_protocol.json": "c41e3ef334dde269a0ebec5f5d9649a8ba26862cc6b99e55ea830a706ddccf9f",
+    "sandbox_observation.py": "e00b764d4f2057ba97594df8836fc3ceceda4139996a6a7a345a37ef21215cd3"
+  },
+  "checkpoints": {
+    "4b": "5df8c102118292c63f620ae056b315769a55bfb86b4057a53cd89df74214b4fa",
+    "9b": "f6cfdc78ad753140a4a4a4e037dd728d35645adede194c767f14662c5f1b4cde"
+  }
+}

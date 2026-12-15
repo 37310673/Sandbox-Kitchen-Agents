@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#244e42">
+<title>Sandbox Kitchen — Free-Form Cooking &amp; Replay Studio</title>
+<link rel="icon" href="assets/agent-blue-arrow_down.png">
+<link rel="stylesheet" href="sandbox.css?v=1">
+<script defer src="sandbox_scene.js?v=1"></script>
+<script defer src="sandbox.js?v=1"></script>
+</head>
+<body>
+<main>
+  <header class="mast">
+    <div class="brand">
+      <img src="assets/agent-blue-arrow_down.png" alt="">
+      <h1>Sandbox Kitchen<span class="subtitle-badge">SANDBOX v1</span></h1>
+    </div>
+    <nav class="nav-pills" aria-label="Sandbox pages">
+      <a href="sandbox.html" aria-current="page">Interactive Kitchen</a>
+      <a href="sandbox_gallery.html">Sprite &amp; Dish Parity Gallery</a>
+    </nav>
+    <div class="mast-links">
+      <a href="../../../demo/index.html">Agent replays ↗</a>
+      
+    </div>
+  </header>
+
+  <div class="layout">
+    <section class="cabinet" aria-label="Sandbox kitchen canvas">
+      <div class="servicebar">
+        <div>
+          <span class="lamp" id="lamp"></span>
+          <strong id="modeStatus" role="status">Sandbox Play · Any ingredient can be chopped, fried, boiled, or plated</strong>
+        </div>
+        <div class="stats">
+          <span>Served <b id="servedCount">0</b></span>
+          <span>Fires <b id="fireCount">0</b></span>
+          <span>Tick <b id="tickCount">0</b></span>
+        </div>
+      </div>
+
+      <section class="rail" aria-label="Active customer request">
+        <div class="rail-label">Request</div>
+        <div class="ticket-banner">
+          <strong id="requestText">Free sandbox — test any processing chain (e.g., sear beef → empty-handed pickup → chop or boil).</strong>
+          <small id="requestMeta">Rules: Bread + 1–3 items = burger · 1–3 all-chopped items = salad · Pot (1–3 items) = soup (tracks items_at_load) · Single bun / mixed = plate</small>
+        </div>
+      </section>
+
+      <canvas id="board" width="640" height="448" tabindex="0" aria-label="Sandbox kitchen floor"></canvas>
+
+      <div class="inspector" aria-live="polite">
+        <span class="inspector-tag" id="inspectLabel">Facing</span>
+        <span class="inspector-text" id="inspectStation">—</span>
+        <span class="pill-row" id="inspectPills"></span>
+      </div>
+
+      <div class="transport">
+        <button id="resetBtn" type="button">Reset shift</button>
+        <button id="stepWaitBtn" type="button" title="Advance 1 tick (.)">Wait +1</button>
+        <button id="fastCookBtn" type="button" title="Advance 10 ticks to speed up cooking">Wait +10</button>
+        <label id="replaySpeedField" hidden>Speed
+          <select id="replaySpeed">
+            <option value="280">Slow</option>
+            <option value="130" selected>Normal</option>
+            <option value="45">Fast</option>
+          </select>
+        </label>
+        <span class="last-event" id="lastEvent">ready</span>
+      </div>
+
+      <div class="manual-controls" id="manualControls">
+        <div class="dpad" aria-label="Walk">
+          <button data-action="up" aria-label="Up">↑</button>
+          <button data-action="left" aria-label="Left">←</button>
+          <button data-action="down" aria-label="Down">↓</button>
+          <button data-action="right" aria-label="Right">→</button>
+        </div>
+        <div class="verbs">
+          <button data-action="take"><kbd>Space</kbd> Take / Place</button>
+          <button data-action="use"><kbd>E</kbd> Use (Chop / Boil / Extinguish)</button>
+          <button data-action="wait"><kbd>.</kbd> Wait</button>
+        </div>
+        <small>WASD/Arrows to walk · Click any station to auto-route &amp; interact (Shift+Click to Use).</small>
+      </div>
+    </section>
+
+    <aside class="pad" aria-label="Sandbox controls and receipts">
+      <div class="field-row">
+        <label for="layoutSelect">Layout</label>
+        <select id="layoutSelect">
+          <option value="all9" selected>Full 9-Ingredient Sandbox</option>
+          <option value="classic6">Classic 6 Ingredients</option>
+          <option value="swap_spinach">Matched-Coord: Spinach Swap</option>
+          <option value="swap_chicken">Matched-Coord: Chicken Swap</option>
+          <option value="swap_fish">Matched-Coord: Fish Swap</option>
+        </select>
+      </div>
+
+      <div class="tabs" role="tablist">
+        <button id="tabPlay" aria-pressed="true" type="button">Challenges</button>
+        <button id="tabState" aria-pressed="false" type="button">State &amp; Receipt</button>
+        <button id="tabReplay" aria-pressed="false" type="button">Replay JSON</button>
+      </div>
+
+      <!-- Tab 1: Sandbox Challenges & Quick Scenes -->
+      <section class="sheet" id="panelPlay">
+        <div class="section-label"><span>Chef Hand</span><span id="handSummary">Empty</span></div>
+        <div class="hand-preview">
+          <canvas id="handCanvas" width="48" height="48"></canvas>
+          <div class="pill-row" id="handPills"><span class="pill">empty-handed</span></div>
+        </div>
+
+        <div class="section-label"><span>Quick Probe Scenes</span><span>Click to load</span></div>
+        <div class="preset-list" id="presetList"></div>
+      </section>
+
+      <!-- Tab 2: Live Compact Caption & Delivery Receipts -->
+      <section class="sheet" id="panelState" hidden>
+        <div class="section-label"><span>Compact Model Caption</span><span>Snapshot</span></div>
+        <div class="caption-box" id="compactCaption"></div>
+
+        <div class="section-label"><span>Delivery Receipts</span><span id="receiptCount">0 served</span></div>
+        <div id="deliveryList"><small style="color:#5b6b5d">Serve any plate at the star window to inspect its exact structured JSON receipt.</small></div>
+        <div class="receipt-box" id="latestReceiptJson" hidden></div>
+      </section>
+
+      <!-- Tab 3: Replay JSON Loader (for Sandbox's Round 1–3 trajectories) -->
+      <section class="sheet" id="panelReplay" hidden>
+        <div class="section-label"><span>Load Sandbox Replay JSON</span></div>
+        <div class="drop-zone" id="dropZone">
+          Drop a <code>sandbox_kitchen</code> replay JSON here, or select a file:
+          <input type="file" id="replayFile" accept=".json,application/json">
+        </div>
+        <button class="primary" type="button" id="loadSamplePairBtn">Try fetching samples/beef_soup_pair.json</button>
+        <div id="replayControls" hidden>
+          <div class="section-label"><span>Episode</span><span id="replayFrameInfo">0 / 0</span></div>
+          <select id="episodePicker" style="width:100%;margin-bottom:6px" hidden></select>
+          <input type="range" id="replayScrubber" class="scrubber" min="0" max="0" value="0">
+          <div style="display:flex;gap:6px;margin-top:4px">
+            <button type="button" id="replayPrev" style="flex:1">◀ Step</button>
+            <button type="button" id="replayPlayPause" style="flex:1.4">Play</button>
+            <button type="button" id="replayNext" style="flex:1">Step ▶</button>
+          </div>
+          <button type="button" id="exitReplayBtn" style="width:100%;margin-top:8px">Return to Interactive Play</button>
+        </div>
+        <p id="replayNotice" style="margin-top:8px;font-size:12px;color:#4a5e4f"></p>
+      </section>
+    </aside>
+  </div>
+
+  <footer>
+    Shared manifest: <a href="assets/sandbox/manifest.json">assets/sandbox/manifest.json</a> ·
+    <a href="sandbox_gallery.html">Dual-End Visual Parity Gallery</a> ·
+    <a href="credits.html">Game art credits</a>
+  </footer>
+</main>
+</body>
+</html>

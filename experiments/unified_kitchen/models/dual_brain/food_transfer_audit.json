@@ -1,0 +1,449 @@
+{
+  "weights_sha256": "d47115e8c05ebd77f9d156693ae7994af7a710918b58035fb9d2eba43d110229",
+  "training_sha256": "46c09a0a91a2ea7760ddf9d1edb814530d46817fcda0be7769b385f06e0afac3",
+  "vocabulary": [
+    "beef:take",
+    "beef:use",
+    "bin:take",
+    "bin:use",
+    "board:take",
+    "board:use",
+    "bread:take",
+    "bread:use",
+    "carrot:take",
+    "carrot:use",
+    "counter_0_1:take",
+    "counter_0_2:take",
+    "counter_0_3:take",
+    "counter_1_0:take",
+    "counter_2_0:take",
+    "counter_3_5:take",
+    "counter_4_0:take",
+    "counter_4_4:take",
+    "counter_5_4:take",
+    "counter_6_1:take",
+    "counter_6_4:take",
+    "counter_8_1:take",
+    "lettuce:take",
+    "lettuce:use",
+    "onion:take",
+    "onion:use",
+    "pan:take",
+    "pan:use",
+    "plates:take",
+    "plates:use",
+    "pot:take",
+    "pot:use",
+    "prep:take",
+    "prep:use",
+    "serve:take",
+    "serve:use",
+    "storage:take",
+    "storage:use",
+    "tomato:take",
+    "tomato:use",
+    "tool:take",
+    "tool:use",
+    "wait"
+  ],
+  "missing_dispensers": [
+    "chicken",
+    "fish",
+    "spinach"
+  ],
+  "cases": {
+    "test": {
+      "probe-01": {
+        "required": [
+          "beef"
+        ],
+        "present_at_start": [],
+        "unavailable": []
+      },
+      "probe-02": {
+        "required": [
+          "beef"
+        ],
+        "present_at_start": [],
+        "unavailable": []
+      },
+      "probe-03": {
+        "required": [
+          "beef"
+        ],
+        "present_at_start": [],
+        "unavailable": []
+      },
+      "probe-04": {
+        "required": [
+          "beef",
+          "bread"
+        ],
+        "present_at_start": [],
+        "unavailable": []
+      },
+      "probe-05": {
+        "required": [
+          "bread",
+          "lettuce"
+        ],
+        "present_at_start": [],
+        "unavailable": []
+      },
+      "probe-06": {
+        "required": [
+          "bread",
+          "lettuce"
+        ],
+        "present_at_start": [],
+        "unavailable": []
+      },
+      "probe-07": {
+        "required": [],
+        "present_at_start": [],
+        "unavailable": []
+      },
+      "probe-08": {
+        "required": [
+          "beef",
+          "bread"
+        ],
+        "present_at_start": [],
+        "unavailable": []
+      },
+      "probe-09": {
+        "required": [
+          "spinach"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "spinach"
+        ]
+      },
+      "probe-10": {
+        "required": [
+          "lettuce"
+        ],
+        "present_at_start": [],
+        "unavailable": []
+      },
+      "probe-11": {
+        "required": [
+          "bread",
+          "chicken"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "chicken"
+        ]
+      },
+      "probe-12": {
+        "required": [
+          "beef",
+          "bread"
+        ],
+        "present_at_start": [],
+        "unavailable": []
+      },
+      "probe-13": {
+        "required": [
+          "fish"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "fish"
+        ]
+      },
+      "probe-14": {
+        "required": [
+          "fish"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "fish"
+        ]
+      },
+      "probe-15": {
+        "required": [
+          "fish",
+          "spinach"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "fish",
+          "spinach"
+        ]
+      },
+      "probe-16": {
+        "required": [
+          "beef",
+          "spinach"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "spinach"
+        ]
+      }
+    },
+    "hard": {
+      "hard-01": {
+        "required": [
+          "bread",
+          "chicken"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "chicken"
+        ]
+      },
+      "hard-02": {
+        "required": [
+          "beef",
+          "bread"
+        ],
+        "present_at_start": [],
+        "unavailable": []
+      },
+      "hard-03": {
+        "required": [
+          "fish"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "fish"
+        ]
+      },
+      "hard-04": {
+        "required": [
+          "fish"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "fish"
+        ]
+      },
+      "hard-05": {
+        "required": [
+          "bread",
+          "spinach"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "spinach"
+        ]
+      },
+      "hard-06": {
+        "required": [
+          "bread",
+          "lettuce"
+        ],
+        "present_at_start": [],
+        "unavailable": []
+      },
+      "hard-07": {
+        "required": [
+          "bread",
+          "fish",
+          "spinach"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "fish",
+          "spinach"
+        ]
+      },
+      "hard-08": {
+        "required": [
+          "bread",
+          "chicken",
+          "spinach"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "chicken",
+          "spinach"
+        ]
+      },
+      "hard-09": {
+        "required": [
+          "fish",
+          "onion",
+          "spinach"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "fish",
+          "spinach"
+        ]
+      },
+      "hard-10": {
+        "required": [
+          "fish",
+          "onion",
+          "spinach"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "fish",
+          "spinach"
+        ]
+      },
+      "hard-11": {
+        "required": [
+          "bread",
+          "chicken",
+          "tomato"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "chicken"
+        ]
+      },
+      "hard-12": {
+        "required": [
+          "bread",
+          "chicken",
+          "tomato"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "chicken"
+        ]
+      },
+      "hard-13": {
+        "required": [
+          "beef",
+          "bread",
+          "spinach"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "spinach"
+        ]
+      },
+      "hard-14": {
+        "required": [
+          "beef",
+          "bread",
+          "spinach"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "spinach"
+        ]
+      },
+      "hard-15": {
+        "required": [
+          "chicken",
+          "fish"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "chicken",
+          "fish"
+        ]
+      },
+      "hard-16": {
+        "required": [
+          "chicken",
+          "fish"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "chicken",
+          "fish"
+        ]
+      },
+      "hard-17": {
+        "required": [
+          "chicken"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "chicken"
+        ]
+      },
+      "hard-18": {
+        "required": [
+          "chicken"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "chicken"
+        ]
+      },
+      "hard-19": {
+        "required": [
+          "fish"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "fish"
+        ]
+      },
+      "hard-20": {
+        "required": [
+          "fish"
+        ],
+        "present_at_start": [],
+        "unavailable": [
+          "fish"
+        ]
+      },
+      "hard-21": {
+        "required": [
+          "chicken"
+        ],
+        "present_at_start": [
+          "beef"
+        ],
+        "unavailable": [
+          "chicken"
+        ]
+      },
+      "hard-22": {
+        "required": [
+          "fish"
+        ],
+        "present_at_start": [
+          "beef"
+        ],
+        "unavailable": [
+          "fish"
+        ]
+      },
+      "hard-23": {
+        "required": [
+          "spinach"
+        ],
+        "present_at_start": [
+          "beef"
+        ],
+        "unavailable": [
+          "spinach"
+        ]
+      },
+      "hard-24": {
+        "required": [
+          "beef",
+          "bread"
+        ],
+        "present_at_start": [
+          "beef"
+        ],
+        "unavailable": []
+      }
+    }
+  },
+  "sources": {
+    "models/dual_brain/cnn_skill.py": "0b358432268b9c3c376322b2030aad92e0bc94dd136a0078b37c1396d6722f61",
+    "models/dual_brain/experiment.py": "1455d445516991eeba0187104735d949f05ae8d055f3fcdaf52c1cf89c63c76b",
+    "engine.py": "d41f93866875af076e1dd3fbce845fbc25fba7f260c5d22d94aea74f908551f6",
+    "sandbox_engine.py": "e89e61f51d4dfeee595ab27b5aa31f057b2bb8610b3d9c68e1e6b732cd028de4",
+    "sandbox_recipes.py": "afe52a6173a6db113c7bd6f401292f27a72ff10ab6ab35a206987996ad702191",
+    "sandbox_observation.py": "e00b764d4f2057ba97594df8836fc3ceceda4139996a6a7a345a37ef21215cd3",
+    "models/sandbox_kitchen/protocol.json": "e88090ba8c5e534f9a021cf14b2ff9477119004befd0167528b519e5371329a9",
+    "models/dual_brain/hard_protocol.json": "c41e3ef334dde269a0ebec5f5d9649a8ba26862cc6b99e55ea830a706ddccf9f"
+  },
+  "invariant": "After the opening fixture, new ingredient kinds enter only through their named dispenser's take action. Chopping, pan-frying, boiling, plating and customer revisions do not create a different kind."
+}

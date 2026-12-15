@@ -1,0 +1,56 @@
+{
+  "qwen35-cnn": {
+    "num_episodes": 24,
+    "num_actions": 1182,
+    "median_ms_per_action": 11.246025,
+    "cached_actions": 0
+  },
+  "qwen35-valen-4b": {
+    "num_episodes": 24,
+    "num_actions": 1693,
+    "median_ms_per_action": 189.62917,
+    "cached_actions": 1414
+  },
+  "qwen35-valen-9b": {
+    "num_episodes": 24,
+    "num_actions": 1480,
+    "median_ms_per_action": 189.57999,
+    "cached_actions": 1176
+  },
+  "deepseek-cnn": {
+    "num_episodes": 24,
+    "num_actions": 1292,
+    "median_ms_per_action": 8.81095,
+    "cached_actions": 0
+  },
+  "deepseek-valen-4b": {
+    "num_episodes": 24,
+    "num_actions": 1244,
+    "median_ms_per_action": 189.389925,
+    "cached_actions": 765
+  },
+  "deepseek-valen-9b": {
+    "num_episodes": 24,
+    "num_actions": 1223,
+    "median_ms_per_action": 189.78553,
+    "cached_actions": 692
+  },
+  "qwen35-thinking-cnn": {
+    "num_episodes": 24,
+    "num_actions": 1471,
+    "median_ms_per_action": 11.1267,
+    "cached_actions": 0
+  },
+  "qwen35-thinking-valen-4b": {
+    "num_episodes": 24,
+    "num_actions": 1770,
+    "median_ms_per_action": 189.55791,
+    "cached_actions": 1549
+  },
+  "qwen35-thinking-valen-9b": {
+    "num_episodes": 24,
+    "num_actions": 1694,
+    "median_ms_per_action": 188.52999,
+    "cached_actions": 1432
+  }
+}

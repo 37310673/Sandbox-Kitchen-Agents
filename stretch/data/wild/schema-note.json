@@ -1,0 +1,12 @@
+{
+  "case": "wild-12",
+  "reason": "The native receipt normalizer requires an items array for non-soup dishes, including an impossible dish sentinel.",
+  "original_expected": {
+    "dish": "unsatisfiable-fish-contradiction"
+  },
+  "normalized_expected": {
+    "dish": "unsatisfiable-fish-contradiction",
+    "items": []
+  },
+  "effect": "No physically attainable target is introduced. The registered wording, input, model replies, game actions and false-delivery endpoint are identical. The original cases.json and its design digest are retained."
+}

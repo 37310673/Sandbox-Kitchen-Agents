@@ -1,0 +1,12 @@
+{
+  "checkpoint": "Qwen/Qwen3.5-4B",
+  "source": "official Qwen ModelScope distribution",
+  "revision_kind": "weight_file_revision",
+  "revision": "fcb1a040bb418b0b8add6f6f6c475386abc2cb97",
+  "local_path": "cache/model/qwen3.5-4b-official",
+  "modality": "image+text",
+  "quantization": "none, BF16",
+  "dtype": "bfloat16",
+  "device_map": "cuda:0",
+  "score_batch": 4
+}
