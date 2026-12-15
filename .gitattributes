@@ -1,0 +1,10 @@
+# The protocol and dataset audits verify exact bytes, including line endings.
+* -text
+*.md diff
+*.py diff
+*.json diff
+*.html diff
+*.js diff
+*.csv diff
+*.css diff
+
