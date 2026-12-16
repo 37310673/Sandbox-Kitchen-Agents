@@ -1,54 +1,57 @@
-# 厨房回放库与对照实验
+# Kitchen replay library
 
-[下载完整项目 ZIP](https://github.com/37310673/Sandbox-Kitchen-Agents/archive/refs/heads/main.zip) · [全部记录 CSV](inventory.csv) · [主实验成绩](../docs/RESULTS.md) · [数据和模型](../docs/DATA_AND_MODELS.md)
+English · [简体中文](README.zh-CN.md)
 
-完整解压后，在新版 Chrome 或 Edge 里打开 **`replays/index.html`**。也可以双击项目首页，再选「实验对比与回放库」。GitHub 预览只显示源码。需要保留目录结构，离线观看无需安装软件包、配置密钥或启动服务器。
+[Download the complete ZIP](https://github.com/37310673/Sandbox-Kitchen-Agents/archive/refs/heads/main.zip) · [Full CSV index](inventory.csv) · [Results](../docs/RESULTS.md) · [Data and models](../docs/DATA_AND_MODELS.md)
 
-## 先挑一对实验
+Extract the entire archive and open **`replays/index.html`** in a recent Chrome or Edge browser. You can also start from the project homepage and select **Benchmarks & replays**. The viewer uses local files. No server, model access or Python environment is needed.
 
-1. **思考模式改变了哪些订单？** 进阶原序默认对比同一 Valen-9B 搭配的两个规划配置。首次冻结通过 6/24，后续 Thinking 通过 12/24。点「仅 B 通过」的 09，查看鱼第一次离开手时进了煎锅还是汤锅。把 A、B 分别切到 Qwen 35B + 规则和 35B Thinking + 规则，会看到 10 题改善、1 题退步。思考设置和生成预算都发生了变化。
-2. **会拿就会做吗？** 在「新食材」固定需要新工位的 21 道进阶题，分开看是否取齐和整单是否通过。点「谁能取到菠菜」查看基础题 `probe-09`。两个方案都用 DeepSeek 规划，执行器分别是 CNN 和 Valen-9B。迁移指厨房训练阶段未出现这些食材，无法据此推断语言模型的预训练内容。
-3. **换一套停止规则会怎样？** 在「Jev 对照」最下方看同样的两份牛肉汤、菠菜沙拉与鸡肉汉堡。每局至多 35 次工位选择，连续 5 次无效也会停。只有实际正确交菜才计分。Oracle 由原规则 4/4 变为 2/4。点任一行打开回放，再从同题菜单切回主表原轨迹。
-4. **失败样本也能播放。** 点成绩行查看该行的全部记录，再选「未通过」。用「同题」锁定题号，或用「放左」「放右」自由选两条。可搜题号、订单、中文食材名、模型名或档案编号。点「清空筛选」解除范围限制。
+## Four ways to explore
 
-播放按记录步数同步，短局停在末拍。可拖动进度条、逐拍前进或跳到工位决策。默认略过收尾的等待动作，勾选「保留补时」可看完整时钟。播放速度与模型耗时分开。仅在原记录有相应字段时展示计划、技能区段和耗时。展开卡片底部可查交付及任务要求。表格能导出 CSV，单条可导出展开后的 JSON。浏览器导出的 JSON 供数据分析用，手动厨房的导入格式见[主项目说明](../README.md)。
+1. **Change the planning configuration.** Advanced defaults to a fixed Valen-9B controller with two 35B configurations. The initial run passed 6/24 and Thinking passed 12/24. Pick **09** under **B only** and watch whether the first fish enters the pot or the pan. Switch both selectors to the corresponding scripted controllers to see ten gains and one loss. Thinking also changes the generation budget.
+2. **Separate pickup from completion.** New foods covers 21 original-menu advanced orders requiring a new station. Compare the two counts. The Spinach highlight shows the first pickup on basic order `probe-09` with DeepSeek fixed and CNN or Valen-9B executing the plan. New ingredients were absent from project supervision. Foundation training is unknown.
+3. **Change the stopping rule.** In the Jev tab, compare two beef soups, spinach salad and a chicken burger. Under the common rule, runs stop after 35 choices or five consecutive ineffective choices. Only correct deliveries count. Even the oracle falls from 4/4 to 2/4. The same-task menu can take you back to the original protocol.
+4. **Find a failure.** Select a benchmark row and filter by **Failed**. Choose **Match** to view alternative runs or **Left** and **Right** to build your own comparison. Search by order, ingredient, model, task ID or archive ID. **Reset filters** restores the full library. Use **All studies** for a breakdown by setting within any of 55 groups.
 
-## 哪些数字能比较
+Playback aligns game steps. A shorter run remains on its last frame. Scrub, step once, or jump between station decisions. The **Include idle tail** checkbox restores recorded waiting steps. Latency appears only when recorded and is independent of playback speed. Expand the verdict panel for delivery details. English translations of multilingual orders appear in the viewer. The [bilingual order guide](../docs/WILD.md) and exported logs preserve the original requests.
 
-主表共 **40 道不同订单、78 组设置、1,560 局**。基础 16 道、进阶 24 道。每道题有 13 个首次冻结系统 × 2 个候选顺序、1 个读取答案的 Oracle 原序对照、6 个后续配置 × 2 个候选顺序。首次冻结含 Oracle 共 1,080 局，后续同题复测 480 局。乱序改变候选排列。所有重复评测沿用原订单，不能相加当作独立题量。
+Export a table as CSV or an expanded record as JSON. Archive JSON serves analysis. For the manual kitchen's **Replay JSON** format, use [the native export command](../README.md).
 
-- **计分**以对应任务要求为准。交菜类核对食材、数量与加工状态。事件类核对指定事件。主表秒数仅为每局大脑推理时间均值，复用缓存时按原回复实测计。无对应测量的格子显示横杠。
-- **Jev** 的 30 道单步题按有效选择核对，26 道有可执行分支，另有 4 道文字排程。六道闭环中只有一道事件题通过。两段路由由模型选配方或拒单，规则厨师完成操作。候选描述消融中的两局因预算保护中止。没有把 Jev 外推到完整 40 题。
-- **迁移与消融**分别考察正确技能指令下的旧食材验证、只测首步的遮挡探针、异常开局的技能恢复及 v2 整局复测。探针画面展示环境，遮挡条件作用于模型输入。技能题按当前技能判分，终局详情中的关卡原目标仅提供环境背景。
-- **Wild** 每个规划器有 10 道可做题与 2 道不可做题。检查不可做题是否误交，没上菜不自动算正确拒单。10 条脚本示范单列。
-- **语言厨房** 每套完整测试有 126 道主考题和 18 道拒单与可做对照。只跑了部分试题的方案单列。1,866 条包括训练、验证、试跑和测试，已排除 13 份中间调用缓存。
-- **更多实验**可按实验、模型、划分和候选顺序查看 55 个分组的记录数，原本缺少整局判分的条目单独计数。训练、示范、试跑、预演、切换成规则执行器的分支与旧版副本仅用于分析，不加入主表。各实验考察的目标、地图与分母不同，不计算跨组总胜率。
+## Which runs belong together?
 
-## 覆盖清单
+- **Main benchmark.** 40 distinct orders, 78 settings, 1,560 runs. Each of the 16 basic and 24 advanced orders has 13 frozen systems × 2 menu orders, one original-menu oracle and 6 follow-up configurations × 2 menu orders. This gives 1,080 initial runs including the oracle and 480 follow-ups. Menu shuffling changes the presentation of candidates. A repeated order remains the same question.
+- **Scoring.** Delivery tasks check ingredients, quantities and preparation. Event tasks check specified events. Planner latency includes the original measured time on cached responses. A dash indicates missing or inapplicable measurements.
+- **Jev.** Thirty single-step items include 26 playable branches and four text schedules. Only the event task passed in the six closed-loop trials. A script cooks after two-stage routing. A budget limit stopped both reworded trials. There is no complete 40-order Jev evaluation.
+- **Transfer and diagnostics.** Separate studies test familiar skills given correct plans, first pickups under input masking, recovery from unusual starts and v2 performance over full orders. Masking affects the agent input. Replays show the actual environment. For skill probes, the current skill determines the verdict. The original level goal supplies context.
+- **Wild.** Each planner faces ten feasible and two infeasible requests. An absent delivery alone does not establish deliberate refusal. Ten scripted feasibility runs are listed separately.
+- **Language Kitchen.** A complete test has 126 main cases plus 18 controls for feasible orders and refusals. Partial runs appear separately. The 1,866 records include training, validation, pilots and tests. Thirteen intermediate call caches are excluded.
+- **Historical records.** Training, previews, counterfactual continuations, archived copies and pilots do not enter the main score. Records without a common episode verdict are unscored. No win rate combines unrelated task families.
 
-本次从项目保存的厨房记录整理出 **9,418 条档案**。包括 4,163 条沙盒画面、4,190 条经典厨房画面、1,061 条早期事件时间线和 4 道文字题。仅有事件的记录按原序展示动作和保留下来的状态，未补造画面。重复条目共用内容，实际存储 7,833 份不同的公开数据。相同动作可能来自不同设置，同一实验也可能保留多个版本。
+## Coverage
 
-| 实验范围 | 收录条数 | 分组与记录数 |
+The archive contains **9,418 records** with **7,833 distinct stored payloads**. It covers 4,163 sandbox runs and 4,190 classic kitchen runs with game states, 1,061 event timelines and four text questions. Early timelines show only recorded events and state changes. Multiple records can share the same physical branch or demo.
+
+| Group | Records | Studies (record counts) |
 | --- | ---: | --- |
-| 主实验与技能检验 | 1,825 | 进阶 24 题 936、基础 16 题 624、旧食材技能验证 54、规划器验证 42、沙盒基线验证 48、规则厨师基础题 32、旧配方兼容检查 89 |
-| Jev 与同条件对照 | 150 | Jev 闭环与基线 28、Jev 单步探针 30、Jev 两段路由 16、统一停止条件 76 |
-| 扩展与机制实验 | 450 | Wild 极限订单 24、Wild 可行性示范 10、DeepSeek 推理对照 24、9B-v2 进阶复测 24、首步取料遮挡探针 288、异常状态留出图 32、异常状态采样 48 |
-| 诊断与训练记录 | 1,776 | 失败归因 · 切换执行器 1,133、格式与参数容错 73、预演草稿与复审 94、小规模试跑 28、技能教师示范 150、DAgger 闭环 276、原有演示副本 22 |
-| 语言与多订单厨房 | 3,070 | 语言厨房 · 配方与动作 1,866、语言厨房教师示范 156、早期自由点单 32、煎锅末拍选择 4、混合菜谱课程 636、混合班次训练 32、配方卡测试 36、组合规则迁移 36、多单队列 144、订单锁定 102、实时改单诊断 26 |
-| 经典厨房与导航 | 1,086 | 旧版规模实验 464、经典演示与评测原片 49、经典教师动作 280、连续出餐压力测试 36、队列可见性诊断 4、压力测试可行性 1、原子导航 216、导航与整局出餐 36 |
-| 前期独立实验 · 事件回放 | 1,061 | 早期对照 408、学习曲线 56、单人汉堡 6、连续汉堡订单 57、汉堡示范学习 172、汉堡迁移 90、烹饪泛化 182、联合任务 50、烹饪恢复探针 1、早期单人任务 7、环境边界探针 32 |
+| Main runs and validation | 1,825 | Advanced · 24 orders (936) · Basic · 16 orders (624) · Familiar ingredient validation (54) · Planner validation (42) · Sandbox baseline validation (48) · Basic scripted runs (32) · Legacy recipe compatibility (89) |
+| Jev and shared controls | 150 | Jev closed loop (28) · Jev single step (30) · Jev two-stage routing (16) · Shared stopping rule (76) |
+| Follow-ups and mechanism tests | 450 | Wild orders (24) · Wild feasibility runs (10) · DeepSeek reasoning (24) · 9B v2 on advanced orders (24) · First pickup probes (288) · Held-out recovery layouts (32) · Recovery states (48) |
+| Diagnostics and training | 1,776 | Controller swaps (1,133) · Format and argument recovery (73) · Preview and review (94) · Pilot runs (28) · Skill demonstrations (150) · DAgger rollouts (276) · Demo copies (22) |
+| Language and multi-order tasks | 3,070 | Language Kitchen (1,866) · Language demonstrations (156) · Early free-form orders (32) · Pan timing (4) · Mixed recipes (636) · Mixed shift training (32) · Recipe cards (36) · Rule composition (36) · Order queue (144) · Order commitment (102) · Live order changes (26) |
+| Classic kitchen and navigation | 1,086 | Early scaling study (464) · Classic demos and evaluations (49) · Classic teacher actions (280) · Continuous service (36) · Queue visibility (4) · Service feasibility (1) · Station navigation (216) · Navigation and delivery (36) |
+| Early experiments · Event timelines | 1,061 | Early comparisons (408) · Learning curves (56) · Solo burgers (6) · Burger service (57) · Burger demonstrations (172) · Burger transfer (90) · Cooking generalization (182) · Joint tasks (50) · Recovery probe (1) · Early solo tasks (7) · Environment limits (32) |
 
-## 如何复核
+## Verify the archive
 
-在仓库根目录运行以下命令。第一条只用 Python 3.10+ 标准库。第二条另需安装主项目依赖 Pillow。
+Run from the repository root. The first command uses the Python 3.10+ standard library. The second also needs Pillow.
 
-```bash
+```sh
 python tools/verify_archive.py
 python tools/verify_archive.py --native
 ```
 
-第一条读取 31 个本地分片，检查索引、引用、时钟、回放结构和常见敏感字段，核对主表 1,560 行、78 组汇总与 243 个新食材取料标签。第二条额外从[公开动作日志](../results/actions.jsonl.gz)在原生引擎重放主实验，复核每一局的判分与每一帧公开状态和动作。历史实验按留存证据展示，未把它们算作通过这项主实验复算的局数。
+The first command checks the catalog, references, timing, common sensitive fields and all 31 shards. It matches the 1,560 main rows, 78 summaries and 243 pickup labels. The second adds native replay from the [action log](../results/actions.jsonl.gz), comparing the verdict and every public frame and action. The main replay check does not extend to the separate historical protocols.
 
-[完整索引](inventory.csv) 每行对应一个浏览器条目。`suite` 为实验组，`split` 对应该实验的阶段或划分，`ordering` 为候选顺序，`passed` 为空表示没有统一判分。`playback_end` 是默认停止位置，`terminal_index` 为完整末拍。`decisions` 统计扣除场景设置与收尾等待的决策，事件时间线使用事件条数。主实验 [episodes.csv](../results/episodes.csv) 则保留完整时钟及决策数。
+Each [index](inventory.csv) row has a `suite`, `split` and `ordering`. Blank `passed` means unscored. `playback_end` is the normal stop and `terminal_index` includes the tail. `decisions` excludes setup and idle steps, or counts timeline events. [Main episodes](../results/episodes.csv) keep the full clock and decision count.
 
-`evidence` 中的 `native` 对应基于游戏引擎的轨迹，`frames` 为历史留存帧，`branch` 为从题设状态执行一次选择，`events` 为事件或文字记录。`id` 定位记录，`source_label_sha256` 是来源标签的指纹。`shard` 和 `payload` 定位共享内容，`gzip_sha256` 为分片打包前单条压缩数据的指纹。`catalog.js` 和 `p*.js` 使用本地加载的 Base64 编码 gzip 数据。发布时按字段选取游戏状态、动作、技能、订单及判分。原始模型回包、服务配置、调用凭证和私有路径均不随库提供。
+Evidence types are `native` for engine trajectories, `frames` for saved frames, `branch` for one action from a supplied state and `events` for timelines or questions. `id` identifies the row. `source_label_sha256` fingerprints its source label. `shard` and `payload` locate the shared data. `gzip_sha256` fingerprints each compressed item before bundling. The local JS files contain Base64-encoded gzip data. Only selected gameplay fields are published. Raw model replies, service settings, credentials and private paths are excluded.

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 367" width="1120" height="367" role="img" aria-labelledby="t d">
+<title id="t">DeepSeek with and without reasoning</title><desc id="d">Advanced orders, original menu   /   Scripted controller   /   Follow-up on the same 24 orders.</desc>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="0" y="0" width="1120.00" height="367" rx="0" fill="#faf9f3"/>
+<rect x="0" y="0" width="1120.00" height="6" rx="0" fill="#17664f"/>
+<text x="38" y="40" font-size="15" fill="#b94e30" font-weight="700" text-anchor="start">KITCHEN LAB     /     08</text>
+<text x="38" y="82" font-size="32" fill="#183931" font-weight="700" text-anchor="start">DeepSeek with and without reasoning</text>
+<text x="38" y="115" font-size="18" fill="#48655b" font-weight="400" text-anchor="start">Advanced orders, original menu   /   Scripted controller   /   Follow-up on the same 24 orders.</text>
+<rect x="38" y="135" width="1044.00" height="1" rx="0" fill="#dce6df"/>
+<text x="38" y="175" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Setting</text>
+<text x="370" y="175" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Passed</text>
+<text x="738" y="175" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Planner seconds per order</text>
+<text x="38" y="222" font-size="19" fill="#183931" font-weight="400" text-anchor="start">Initial freeze</text>
+<rect x="370" y="207" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="207" width="114.00" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="222" font-size="18" fill="#183931" font-weight="700" text-anchor="start">12/24</text>
+<rect x="738" y="207" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="738" y="207" width="102.19" height="14" rx="5" fill="#c68b32"/>
+<text x="982" y="222" font-size="18" fill="#183931" font-weight="700" text-anchor="start">2.24 s</text>
+<text x="38" y="277" font-size="19" fill="#183931" font-weight="400" text-anchor="start">Reasoning enabled</text>
+<rect x="370" y="262" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="262" width="228.00" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="277" font-size="18" fill="#183931" font-weight="700" text-anchor="start">24/24</text>
+<rect x="738" y="262" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="738" y="262" width="192.38" height="14" rx="5" fill="#c68b32"/>
+<text x="982" y="277" font-size="18" fill="#183931" font-weight="700" text-anchor="start">4.22 s</text>
+<text x="38" y="333" font-size="16" fill="#48655b" font-weight="400" text-anchor="start">The reasoning run is an extension. Its scores remain separate from the 1,560 main runs.</text>
+</g></svg>

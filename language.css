@@ -1,0 +1,33 @@
+.language-switch{display:inline-flex;align-items:center;justify-content:center;padding:4px 11px;border:1px solid currentColor;border-radius:6px;font-size:14px;font-weight:600;text-decoration:none;line-height:1.6;white-space:nowrap;color:inherit}
+.language-switch:hover{background:#fff;color:#155b44}
+header.showcase,.shophead{flex-wrap:wrap;gap:12px}
+.showcase b{margin-right:auto}
+.shophead .language-switch{color:#235344;background:white}
+html:lang(en) body{font-family:"Segoe UI",system-ui,Arial,sans-serif}
+html:lang(en) .brand small{display:none}
+html:lang(en) .actions a{padding:10px 14px}
+html:lang(en) .hero h1{letter-spacing:-.043em;text-wrap:balance;font-size:clamp(33px,3.9vw,48px)}
+html:lang(en) .summary{grid-template-columns:8.4em minmax(0,1fr)}
+.archive-nav .language-switch{margin-left:0}.archive-nav .toplinks{margin-left:auto}.archive-nav .brand{margin-right:auto}
+html:lang(en) .hero figure img{display:block;margin:auto}
+html:lang(en) .chips button{font-size:14px;padding:8px 11px}
+html:lang(en) .tray .slot{max-width:31%}
+html:lang(en) .lane h3{overflow-wrap:anywhere}
+html:lang(en) .lane .tools{gap:10px}
+html:lang(en) .verdict{flex:none}
+html:lang(en) .data{grid-template-columns:94px minmax(0,1fr)}
+html:lang(en) .tips{flex-wrap:wrap}
+html:lang(en) summary{overflow-wrap:anywhere}
+html:lang(en) .case{min-width:200px;max-width:350px}
+html:lang(en) .actor{min-width:115px}
+html:lang(en) .intro>div:first-child{flex:1;min-width:min(100%,520px)}
+html:lang(en) .intro h1{letter-spacing:-.03em}
+html:lang(en) .listHead{scroll-margin-top:152px}
+html:lang(en) .outcomes>div>b{min-width:100px}
+html:lang(en) .boardTitle p{max-width:105ch}
+html:lang(en) #table table{min-width:635px}
+html:lang(en) .toplinks{gap:16px}
+html:lang(en) #results table{min-width:950px}
+@media(max-width:1100px){.archive-nav .toplinks{display:none}.archive-nav nav button{padding:7px 9px}.archive-nav .brand img{width:30px;height:30px}}
+@media(max-width:800px){.archive-nav .toplinks{display:none}.archive-nav{flex-wrap:wrap;padding:10px 0}.archive-nav nav{order:3;width:100%}.archive-nav .brand{flex:1}.archive-nav nav button{font-size:13px;flex:1;padding:5px 3px}.archive-nav .language-switch{font-size:13px;padding:4px 7px}html:lang(en) .tray .slot{max-width:44%;flex:1 0 33%}html:lang(en) .tray strong{width:100%}html:lang(en) .tray{position:static}html:lang(en) .heroActions>*{white-space:normal}html:lang(en) .chips button{font-size:13px;padding:6px 9px}html:lang(en) .showcase b{font-size:13px}.showcase .language-switch{order:-1}.showcase{justify-content:flex-start}.showcase a{font-size:13px}}
+@media(max-width:480px){.archive-nav nav{gap:2px}.archive-nav nav small{display:none}html:lang(en) .pairSelectors label{min-width:0}html:lang(en) .controls{gap:5px}html:lang(en) .controls button,html:lang(en) .controls select{font-size:12px;min-height:32px;padding:4px 7px}html:lang(en) .filters{gap:8px}html:lang(en) .quick button{white-space:normal}html:lang(en) .hero h1{font-size:33px}html:lang(en) .watchtop .heroActions{flex-wrap:wrap}html:lang(en) .picker{font-size:11px}html:lang(en) .boardTitle select{min-width:0}}

@@ -16,7 +16,7 @@ figure{padding:14px 14px 9px;background:#fff;border:1px solid var(--line);border
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 26px}.grid a{display:flex;flex-direction:column;gap:8px;background:#fff;padding:20px;border:1px solid var(--line);border-radius:8px}.grid a:hover{border-color:var(--pine);background:#f3fbf4}.grid b{font-size:18px}.grid p{font-size:14px;flex-grow:1}.jump{font-size:14px;color:var(--pine);font-weight:700;margin-top:7px}
 aside{background:var(--mint);padding:25px;border-radius:8px;display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:32px}aside p{font-size:15px;margin:12px 0}aside a{font-size:14px;text-decoration:underline}table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:7px 0 7px 6px;border-bottom:1px solid #b8cdbf}td:first-child,th:first-child{text-align:left;padding-left:0}th{font-size:13px;color:var(--water)}footer{border:0;padding:23px 0 0;color:var(--water);font-size:13px}
 @media(max-width:820px){main{padding:19px}.hero,.grid,aside{grid-template-columns:1fr;gap:18px}.hero{padding:34px 0}figure{max-width:520px;margin:auto}.actions a{font-size:15px;padding:10px 13px}aside{padding:18px}.grid{gap:10px}}
-</style></head>
+</style><link rel="stylesheet" href="language.css"></head>
 <body><main>
 <header><b><img src="experiments/unified_kitchen/web/assets/agent-blue-arrow_down.png" alt="">SANDBOX KITCHEN AGENTS</b><nav class="links"><a href="replays/index.html#list">全部回放</a><a href="figures/paradigms.png">四种方法</a><a href="figures/transfer.png">新食材迁移</a><a href="results/summary.csv" download>下载成绩表 ↓</a></nav></header>
 <section class="hero">
@@ -35,4 +35,4 @@ aside{background:var(--mint);padding:25px;border-radius:8px;display:grid;grid-te
 <table><thead><tr><th>技能执行器</th><th>首次冻结</th><th>后续 Thinking</th></tr></thead>
 <tbody><tr><td>规则</td><td>13/24</td><td>22/24</td></tr><tr><td>CNN</td><td>1/24</td><td>3/24</td></tr><tr><td>Valen-4B</td><td>4/24</td><td>8/24</td></tr><tr><td>Valen-9B</td><td>6/24</td><td>12/24</td></tr></tbody></table></aside>
 <footer><span>自研单人厨房沙盒 · 离线原生轨迹回放</span><nav class="links"><a href="docs/examples/planner-input.json">真实规划输入</a><a href="docs/examples/train-000.json">一条训练样本</a><a href="experiments/unified_kitchen/web/credits.html">素材出处</a></nav></footer>
-</main></body></html>
+</main><script src="language.js"></script></body></html>

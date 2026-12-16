@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 528" width="1120" height="528" role="img" aria-labelledby="t d">
+<title id="t">Planning time and task success</title><desc id="d">Mean model inference per order   /   Advanced tasks, original menu   /   Cached answers retain their original times.</desc>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="0" y="0" width="1120.00" height="528" rx="0" fill="#faf9f3"/>
+<rect x="0" y="0" width="1120.00" height="6" rx="0" fill="#17664f"/>
+<text x="38" y="40" font-size="15" fill="#b94e30" font-weight="700" text-anchor="start">KITCHEN LAB     /     02</text>
+<text x="38" y="82" font-size="32" fill="#183931" font-weight="700" text-anchor="start">Planning time and task success</text>
+<text x="38" y="115" font-size="18" fill="#48655b" font-weight="400" text-anchor="start">Mean model inference per order   /   Advanced tasks, original menu   /   Cached answers retain their original times.</text>
+<rect x="38" y="135" width="1044.00" height="1" rx="0" fill="#dce6df"/>
+<text x="38" y="174" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">System</text>
+<text x="348" y="174" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Seconds per order, logarithmic scale</text>
+<text x="965" y="174" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Passed</text>
+<rect x="350" y="194" width="1.00" height="257" rx="0" fill="#dce6df"/>
+<text x="350" y="472" font-size="15" fill="#48655b" font-weight="400" text-anchor="middle">1</text>
+<rect x="518" y="194" width="1.00" height="257" rx="0" fill="#dce6df"/>
+<text x="518" y="472" font-size="15" fill="#48655b" font-weight="400" text-anchor="middle">10</text>
+<rect x="686" y="194" width="1.00" height="257" rx="0" fill="#dce6df"/>
+<text x="686" y="472" font-size="15" fill="#48655b" font-weight="400" text-anchor="middle">100</text>
+<text x="38" y="220" font-size="19" fill="#183931" font-weight="400" text-anchor="start">Qwen 35B direct</text>
+<rect x="350" y="209" width="431.00" height="5" rx="0" fill="#416e8a"/>
+<rect x="773" y="203" width="16.00" height="16" rx="8" fill="#416e8a"/>
+<text x="798" y="220" font-size="18" fill="#416e8a" font-weight="700" text-anchor="start">369.53 s</text>
+<text x="965" y="220" font-size="19" fill="#183931" font-weight="700" text-anchor="start">0/24</text>
+<text x="38" y="272" font-size="19" fill="#183931" font-weight="400" text-anchor="start">Qwen 35B + script</text>
+<rect x="350" y="261" width="165.00" height="5" rx="0" fill="#17664f"/>
+<rect x="507" y="255" width="16.00" height="16" rx="8" fill="#17664f"/>
+<text x="532" y="272" font-size="18" fill="#17664f" font-weight="700" text-anchor="start">9.55 s</text>
+<text x="965" y="272" font-size="19" fill="#183931" font-weight="700" text-anchor="start">13/24</text>
+<text x="38" y="324" font-size="19" fill="#183931" font-weight="400" text-anchor="start">DeepSeek direct</text>
+<rect x="350" y="313" width="417.00" height="5" rx="0" fill="#416e8a"/>
+<rect x="759" y="307" width="16.00" height="16" rx="8" fill="#416e8a"/>
+<text x="784" y="324" font-size="18" fill="#416e8a" font-weight="700" text-anchor="start">305.50 s</text>
+<text x="965" y="324" font-size="19" fill="#183931" font-weight="700" text-anchor="start">2/24</text>
+<text x="38" y="376" font-size="19" fill="#183931" font-weight="400" text-anchor="start">DeepSeek + script</text>
+<rect x="350" y="365" width="59.00" height="5" rx="0" fill="#17664f"/>
+<rect x="401" y="359" width="16.00" height="16" rx="8" fill="#17664f"/>
+<text x="426" y="376" font-size="18" fill="#17664f" font-weight="700" text-anchor="start">2.24 s</text>
+<text x="965" y="376" font-size="19" fill="#183931" font-weight="700" text-anchor="start">12/24</text>
+<text x="38" y="428" font-size="19" fill="#183931" font-weight="400" text-anchor="start">35B Thinking + script</text>
+<rect x="350" y="417" width="263.00" height="5" rx="0" fill="#c68b32"/>
+<rect x="605" y="411" width="16.00" height="16" rx="8" fill="#c68b32"/>
+<text x="630" y="428" font-size="18" fill="#183931" font-weight="700" text-anchor="start">36.76 s</text>
+<text x="965" y="428" font-size="19" fill="#183931" font-weight="700" text-anchor="start">22/24</text>
+<text x="38" y="506" font-size="16" fill="#48655b" font-weight="400" text-anchor="start">Thinking is a follow-up on the same orders. Timing excludes execution, training and queueing.</text>
+</g></svg>

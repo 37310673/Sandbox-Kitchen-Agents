@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 690" width="1120" height="690" role="img" aria-labelledby="t d">
+<title id="t">What do controller swaps reveal about failures?</title><desc id="d">Advanced orders, original menu   /   Each bar counts failed orders by the evidence from scripted continuations.</desc>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="0" y="0" width="1120.00" height="690" rx="0" fill="#faf9f3"/>
+<rect x="0" y="0" width="1120.00" height="6" rx="0" fill="#17664f"/>
+<text x="38" y="40" font-size="15" fill="#b94e30" font-weight="700" text-anchor="start">KITCHEN LAB     /     05</text>
+<text x="38" y="82" font-size="32" fill="#183931" font-weight="700" text-anchor="start">What do controller swaps reveal about failures?</text>
+<text x="38" y="115" font-size="18" fill="#48655b" font-weight="400" text-anchor="start">Advanced orders, original menu   /   Each bar counts failed orders by the evidence from scripted continuations.</text>
+<rect x="38" y="135" width="1044.00" height="1" rx="0" fill="#dce6df"/>
+<rect x="40" y="163" width="16.00" height="16" rx="3" fill="#17664f"/>
+<text x="66" y="177" font-size="17" fill="#183931" font-weight="400" text-anchor="start">Viable plan only</text>
+<rect x="295" y="163" width="16.00" height="16" rx="3" fill="#b94e30"/>
+<text x="321" y="177" font-size="17" fill="#183931" font-weight="400" text-anchor="start">Wrong plan only</text>
+<rect x="550" y="163" width="16.00" height="16" rx="3" fill="#c68b32"/>
+<text x="576" y="177" font-size="17" fill="#183931" font-weight="400" text-anchor="start">Both types</text>
+<rect x="805" y="163" width="16.00" height="16" rx="3" fill="#9daea2"/>
+<text x="831" y="177" font-size="17" fill="#183931" font-weight="400" text-anchor="start">Unresolved</text>
+<text x="38" y="226" font-size="18" fill="#183931" font-weight="400" text-anchor="start">35B / CNN</text>
+<rect x="324" y="205" width="203.00" height="29" rx="1" fill="#17664f"/>
+<text x="425.5" y="226" font-size="17" fill="white" font-weight="700" text-anchor="middle">7</text>
+<rect x="527" y="205" width="261.00" height="29" rx="1" fill="#b94e30"/>
+<text x="657.5" y="226" font-size="17" fill="white" font-weight="700" text-anchor="middle">9</text>
+<rect x="788" y="205" width="203.00" height="29" rx="1" fill="#c68b32"/>
+<text x="889.5" y="226" font-size="17" fill="#183931" font-weight="700" text-anchor="middle">7</text>
+<text x="1003" y="226" font-size="17" fill="#48655b" font-weight="400" text-anchor="start">23</text>
+<text x="38" y="275" font-size="18" fill="#183931" font-weight="400" text-anchor="start">35B / Valen-4B</text>
+<rect x="324" y="254" width="145.00" height="29" rx="1" fill="#17664f"/>
+<text x="396.5" y="275" font-size="17" fill="white" font-weight="700" text-anchor="middle">5</text>
+<rect x="469" y="254" width="261.00" height="29" rx="1" fill="#b94e30"/>
+<text x="599.5" y="275" font-size="17" fill="white" font-weight="700" text-anchor="middle">9</text>
+<rect x="730" y="254" width="174.00" height="29" rx="1" fill="#c68b32"/>
+<text x="817.0" y="275" font-size="17" fill="#183931" font-weight="700" text-anchor="middle">6</text>
+<text x="916" y="275" font-size="17" fill="#48655b" font-weight="400" text-anchor="start">20</text>
+<text x="38" y="324" font-size="18" fill="#183931" font-weight="400" text-anchor="start">35B / Valen-9B</text>
+<rect x="324" y="303" width="145.00" height="29" rx="1" fill="#17664f"/>
+<text x="396.5" y="324" font-size="17" fill="white" font-weight="700" text-anchor="middle">5</text>
+<rect x="469" y="303" width="290.00" height="29" rx="1" fill="#b94e30"/>
+<text x="614.0" y="324" font-size="17" fill="white" font-weight="700" text-anchor="middle">10</text>
+<rect x="759" y="303" width="87.00" height="29" rx="1" fill="#c68b32"/>
+<text x="802.5" y="324" font-size="17" fill="#183931" font-weight="700" text-anchor="middle">3</text>
+<text x="858" y="324" font-size="17" fill="#48655b" font-weight="400" text-anchor="start">18</text>
+<text x="38" y="373" font-size="18" fill="#183931" font-weight="400" text-anchor="start">DeepSeek / CNN</text>
+<rect x="324" y="352" width="290.00" height="29" rx="1" fill="#17664f"/>
+<text x="469.0" y="373" font-size="17" fill="white" font-weight="700" text-anchor="middle">10</text>
+<rect x="614" y="352" width="290.00" height="29" rx="1" fill="#b94e30"/>
+<text x="759.0" y="373" font-size="17" fill="white" font-weight="700" text-anchor="middle">10</text>
+<rect x="904" y="352" width="87.00" height="29" rx="1" fill="#c68b32"/>
+<text x="947.5" y="373" font-size="17" fill="#183931" font-weight="700" text-anchor="middle">3</text>
+<text x="1003" y="373" font-size="17" fill="#48655b" font-weight="400" text-anchor="start">23</text>
+<text x="38" y="422" font-size="18" fill="#183931" font-weight="400" text-anchor="start">DeepSeek / Valen-4B</text>
+<rect x="324" y="401" width="174.00" height="29" rx="1" fill="#17664f"/>
+<text x="411.0" y="422" font-size="17" fill="white" font-weight="700" text-anchor="middle">6</text>
+<rect x="498" y="401" width="232.00" height="29" rx="1" fill="#b94e30"/>
+<text x="614.0" y="422" font-size="17" fill="white" font-weight="700" text-anchor="middle">8</text>
+<rect x="730" y="401" width="145.00" height="29" rx="1" fill="#c68b32"/>
+<text x="802.5" y="422" font-size="17" fill="#183931" font-weight="700" text-anchor="middle">5</text>
+<text x="887" y="422" font-size="17" fill="#48655b" font-weight="400" text-anchor="start">19</text>
+<text x="38" y="471" font-size="18" fill="#183931" font-weight="400" text-anchor="start">DeepSeek / Valen-9B</text>
+<rect x="324" y="450" width="145.00" height="29" rx="1" fill="#17664f"/>
+<text x="396.5" y="471" font-size="17" fill="white" font-weight="700" text-anchor="middle">5</text>
+<rect x="469" y="450" width="290.00" height="29" rx="1" fill="#b94e30"/>
+<text x="614.0" y="471" font-size="17" fill="white" font-weight="700" text-anchor="middle">10</text>
+<rect x="759" y="450" width="58.00" height="29" rx="1" fill="#c68b32"/>
+<text x="788.0" y="471" font-size="17" fill="#183931" font-weight="700" text-anchor="middle">2</text>
+<text x="829" y="471" font-size="17" fill="#48655b" font-weight="400" text-anchor="start">17</text>
+<text x="38" y="520" font-size="18" fill="#183931" font-weight="400" text-anchor="start">35B Thinking / CNN</text>
+<rect x="324" y="499" width="493.00" height="29" rx="1" fill="#17664f"/>
+<text x="570.5" y="520" font-size="17" fill="white" font-weight="700" text-anchor="middle">17</text>
+<rect x="817" y="499" width="116.00" height="29" rx="1" fill="#c68b32"/>
+<text x="875.0" y="520" font-size="17" fill="#183931" font-weight="700" text-anchor="middle">4</text>
+<text x="945" y="520" font-size="17" fill="#48655b" font-weight="400" text-anchor="start">21</text>
+<text x="38" y="569" font-size="18" fill="#183931" font-weight="400" text-anchor="start">35B Thinking / Valen-4B</text>
+<rect x="324" y="548" width="348.00" height="29" rx="1" fill="#17664f"/>
+<text x="498.0" y="569" font-size="17" fill="white" font-weight="700" text-anchor="middle">12</text>
+<rect x="672" y="548" width="116.00" height="29" rx="1" fill="#c68b32"/>
+<text x="730.0" y="569" font-size="17" fill="#183931" font-weight="700" text-anchor="middle">4</text>
+<text x="800" y="569" font-size="17" fill="#48655b" font-weight="400" text-anchor="start">16</text>
+<text x="38" y="618" font-size="18" fill="#183931" font-weight="400" text-anchor="start">35B Thinking / Valen-9B</text>
+<rect x="324" y="597" width="290.00" height="29" rx="1" fill="#17664f"/>
+<text x="469.0" y="618" font-size="17" fill="white" font-weight="700" text-anchor="middle">10</text>
+<rect x="614" y="597" width="29.00" height="29" rx="1" fill="#b94e30"/>
+<text x="628.5" y="618" font-size="17" fill="white" font-weight="700" text-anchor="middle">1</text>
+<rect x="643" y="597" width="29.00" height="29" rx="1" fill="#c68b32"/>
+<text x="657.5" y="618" font-size="17" fill="#183931" font-weight="700" text-anchor="middle">1</text>
+<text x="684" y="618" font-size="17" fill="#48655b" font-weight="400" text-anchor="start">12</text>
+<text x="38" y="660" font-size="16" fill="#48655b" font-weight="400" text-anchor="start">The script takes over at a recorded planning round. Multiple continuations can supply different evidence for one failure.</text>
+</g></svg>

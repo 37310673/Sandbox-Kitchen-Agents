@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 480" width="1120" height="480" role="img" aria-labelledby="t d">
+<title id="t">How many orders did the agent complete?</title><desc id="d">Initial freeze   /   Original menu order   /   A pass requires the full task specification.</desc>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="0" y="0" width="1120.00" height="480" rx="0" fill="#faf9f3"/>
+<rect x="0" y="0" width="1120.00" height="6" rx="0" fill="#17664f"/>
+<text x="38" y="40" font-size="15" fill="#b94e30" font-weight="700" text-anchor="start">KITCHEN LAB     /     01</text>
+<text x="38" y="82" font-size="32" fill="#183931" font-weight="700" text-anchor="start">How many orders did the agent complete?</text>
+<text x="38" y="115" font-size="18" fill="#48655b" font-weight="400" text-anchor="start">Initial freeze   /   Original menu order   /   A pass requires the full task specification.</text>
+<rect x="38" y="135" width="1044.00" height="1" rx="0" fill="#dce6df"/>
+<text x="38" y="175" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Decision system</text>
+<text x="370" y="175" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Basic orders</text>
+<text x="738" y="175" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Advanced orders</text>
+<text x="38" y="217" font-size="19" fill="#183931" font-weight="400" text-anchor="start">CNN C direct</text>
+<rect x="370" y="202" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="202" width="42.75" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="217" font-size="18" fill="#183931" font-weight="700" text-anchor="start">3/16</text>
+<rect x="738" y="202" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="738" y="202" width="9.50" height="14" rx="5" fill="#c68b32"/>
+<text x="982" y="217" font-size="18" fill="#183931" font-weight="700" text-anchor="start">1/24</text>
+<text x="38" y="270" font-size="19" fill="#183931" font-weight="400" text-anchor="start">Qwen 35B direct</text>
+<rect x="370" y="255" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="255" width="28.50" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="270" font-size="18" fill="#183931" font-weight="700" text-anchor="start">2/16</text>
+<rect x="738" y="255" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<text x="982" y="270" font-size="18" fill="#183931" font-weight="700" text-anchor="start">0/24</text>
+<text x="38" y="323" font-size="19" fill="#183931" font-weight="400" text-anchor="start">Qwen 35B + script</text>
+<rect x="370" y="308" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="308" width="199.50" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="323" font-size="18" fill="#183931" font-weight="700" text-anchor="start">14/16</text>
+<rect x="738" y="308" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="738" y="308" width="123.50" height="14" rx="5" fill="#c68b32"/>
+<text x="982" y="323" font-size="18" fill="#183931" font-weight="700" text-anchor="start">13/24</text>
+<text x="38" y="376" font-size="19" fill="#183931" font-weight="400" text-anchor="start">Qwen 35B + Valen-9B</text>
+<rect x="370" y="361" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="361" width="156.75" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="376" font-size="18" fill="#183931" font-weight="700" text-anchor="start">11/16</text>
+<rect x="738" y="361" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="738" y="361" width="57.00" height="14" rx="5" fill="#c68b32"/>
+<text x="982" y="376" font-size="18" fill="#183931" font-weight="700" text-anchor="start">6/24</text>
+<text x="38" y="430" font-size="16" fill="#48655b" font-weight="400" text-anchor="start">Each row uses the same tasks. A station choice can expand into several game ticks.</text>
+</g></svg>

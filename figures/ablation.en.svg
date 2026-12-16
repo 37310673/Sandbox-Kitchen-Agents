@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 480" width="1120" height="480" role="img" aria-labelledby="t d">
+<title id="t">What changed when the planner had time to think?</title><desc id="d">Qwen 35B + scripted controller   /   Advanced orders   /   One initial run and three follow-up settings.</desc>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="0" y="0" width="1120.00" height="480" rx="0" fill="#faf9f3"/>
+<rect x="0" y="0" width="1120.00" height="6" rx="0" fill="#17664f"/>
+<text x="38" y="40" font-size="15" fill="#b94e30" font-weight="700" text-anchor="start">KITCHEN LAB     /     04</text>
+<text x="38" y="82" font-size="32" fill="#183931" font-weight="700" text-anchor="start">What changed when the planner had time to think?</text>
+<text x="38" y="115" font-size="18" fill="#48655b" font-weight="400" text-anchor="start">Qwen 35B + scripted controller   /   Advanced orders   /   One initial run and three follow-up settings.</text>
+<rect x="38" y="135" width="1044.00" height="1" rx="0" fill="#dce6df"/>
+<text x="38" y="175" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Planning configuration</text>
+<text x="370" y="175" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Original menu</text>
+<text x="738" y="175" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Shuffled menu</text>
+<text x="38" y="217" font-size="19" fill="#183931" font-weight="400" text-anchor="start">Initial freeze</text>
+<rect x="370" y="202" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="202" width="123.50" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="217" font-size="18" fill="#183931" font-weight="700" text-anchor="start">13/24</text>
+<rect x="738" y="202" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="738" y="202" width="161.50" height="14" rx="5" fill="#c68b32"/>
+<text x="982" y="217" font-size="18" fill="#183931" font-weight="700" text-anchor="start">17/24</text>
+<text x="38" y="270" font-size="19" fill="#183931" font-weight="400" text-anchor="start">Grammar constraints</text>
+<rect x="370" y="255" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="255" width="123.50" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="270" font-size="18" fill="#183931" font-weight="700" text-anchor="start">13/24</text>
+<rect x="738" y="255" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="738" y="255" width="142.50" height="14" rx="5" fill="#c68b32"/>
+<text x="982" y="270" font-size="18" fill="#183931" font-weight="700" text-anchor="start">15/24</text>
+<text x="38" y="323" font-size="19" fill="#183931" font-weight="400" text-anchor="start">Preview and review</text>
+<rect x="370" y="308" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="308" width="123.50" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="323" font-size="18" fill="#183931" font-weight="700" text-anchor="start">13/24</text>
+<rect x="738" y="308" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="738" y="308" width="133.00" height="14" rx="5" fill="#c68b32"/>
+<text x="982" y="323" font-size="18" fill="#183931" font-weight="700" text-anchor="start">14/24</text>
+<text x="38" y="376" font-size="19" fill="#183931" font-weight="400" text-anchor="start">Thinking</text>
+<rect x="370" y="361" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="361" width="209.00" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="376" font-size="18" fill="#183931" font-weight="700" text-anchor="start">22/24</text>
+<rect x="738" y="361" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="738" y="361" width="209.00" height="14" rx="5" fill="#c68b32"/>
+<text x="982" y="376" font-size="18" fill="#183931" font-weight="700" text-anchor="start">22/24</text>
+<text x="38" y="430" font-size="16" fill="#48655b" font-weight="400" text-anchor="start">Thinking also changes the generation budget. These results do not isolate reasoning alone.</text>
+</g></svg>

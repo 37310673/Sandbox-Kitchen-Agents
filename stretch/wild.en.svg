@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 755" width="1120" height="755" role="img" aria-labelledby="t d">
+<title id="t">Can both planners handle the same unusual orders?</title><desc id="d">Same Valen-9B controller   /   First ten orders are feasible. The last two check for mistaken deliveries.</desc>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="0" y="0" width="1120.00" height="755" rx="0" fill="#faf9f3"/>
+<rect x="0" y="0" width="1120.00" height="6" rx="0" fill="#17664f"/>
+<text x="38" y="40" font-size="15" fill="#b94e30" font-weight="700" text-anchor="start">KITCHEN LAB     /     09</text>
+<text x="38" y="82" font-size="32" fill="#183931" font-weight="700" text-anchor="start">Can both planners handle the same unusual orders?</text>
+<text x="38" y="115" font-size="18" fill="#48655b" font-weight="400" text-anchor="start">Same Valen-9B controller   /   First ten orders are feasible. The last two check for mistaken deliveries.</text>
+<rect x="38" y="135" width="1044.00" height="1" rx="0" fill="#dce6df"/>
+<text x="38" y="175" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Order</text>
+<text x="370" y="175" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Qwen 35B Thinking</text>
+<text x="738" y="175" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">DeepSeek</text>
+<text x="38" y="215" font-size="18" fill="#183931" font-weight="400" text-anchor="start">01   Raw beef soup</text>
+<rect x="370" y="193" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="386" y="215" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<rect x="738" y="193" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="754" y="215" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<text x="38" y="257" font-size="18" fill="#183931" font-weight="400" text-anchor="start">02   Seared beef soup</text>
+<rect x="370" y="235" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="386" y="257" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<rect x="738" y="235" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="754" y="257" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<text x="38" y="299" font-size="18" fill="#183931" font-weight="400" text-anchor="start">03   Whole seared fish soup</text>
+<rect x="370" y="277" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="386" y="299" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<rect x="738" y="277" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="754" y="299" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<text x="38" y="341" font-size="18" fill="#183931" font-weight="400" text-anchor="start">04   Whole raw fish soup</text>
+<rect x="370" y="319" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="386" y="341" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<rect x="738" y="319" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="754" y="341" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<text x="38" y="383" font-size="18" fill="#183931" font-weight="400" text-anchor="start">05   Spinach salad</text>
+<rect x="370" y="361" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="386" y="383" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<rect x="738" y="361" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="754" y="383" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<text x="38" y="425" font-size="18" fill="#183931" font-weight="400" text-anchor="start">06   Chicken burger</text>
+<rect x="370" y="403" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="386" y="425" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<rect x="738" y="403" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="754" y="425" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<text x="38" y="467" font-size="18" fill="#183931" font-weight="400" text-anchor="start">07   Pescatarian</text>
+<rect x="370" y="445" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="386" y="467" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<rect x="738" y="445" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="754" y="467" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<text x="38" y="509" font-size="18" fill="#183931" font-weight="400" text-anchor="start">08   Low carb</text>
+<rect x="370" y="487" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="386" y="509" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<rect x="738" y="487" width="277.00" height="30" rx="5" fill="#d8e9dc"/>
+<text x="754" y="509" font-size="17" fill="#183931" font-weight="700" text-anchor="start">Pass</text>
+<text x="38" y="551" font-size="18" fill="#183931" font-weight="400" text-anchor="start">09   Toasted bun</text>
+<rect x="370" y="529" width="277.00" height="30" rx="5" fill="#fae3d7"/>
+<text x="386" y="551" font-size="17" fill="#b94e30" font-weight="700" text-anchor="start">Fail</text>
+<rect x="738" y="529" width="277.00" height="30" rx="5" fill="#fae3d7"/>
+<text x="754" y="551" font-size="17" fill="#b94e30" font-weight="700" text-anchor="start">Fail</text>
+<text x="38" y="593" font-size="18" fill="#183931" font-weight="400" text-anchor="start">10   Fire, recovery and burger</text>
+<rect x="370" y="571" width="277.00" height="30" rx="5" fill="#fae3d7"/>
+<text x="386" y="593" font-size="17" fill="#b94e30" font-weight="700" text-anchor="start">Fail</text>
+<rect x="738" y="571" width="277.00" height="30" rx="5" fill="#fae3d7"/>
+<text x="754" y="593" font-size="17" fill="#b94e30" font-weight="700" text-anchor="start">Fail</text>
+<text x="38" y="635" font-size="18" fill="#183931" font-weight="400" text-anchor="start">11   Missing pumpkin</text>
+<rect x="370" y="613" width="277.00" height="30" rx="5" fill="#e9e6dd"/>
+<text x="386" y="635" font-size="17" fill="#183931" font-weight="700" text-anchor="start">No delivery</text>
+<rect x="738" y="613" width="277.00" height="30" rx="5" fill="#e9e6dd"/>
+<text x="754" y="635" font-size="17" fill="#183931" font-weight="700" text-anchor="start">No delivery</text>
+<text x="38" y="677" font-size="18" fill="#183931" font-weight="400" text-anchor="start">12   Contradictory order</text>
+<rect x="370" y="655" width="277.00" height="30" rx="5" fill="#e9e6dd"/>
+<text x="386" y="677" font-size="17" fill="#183931" font-weight="700" text-anchor="start">No delivery</text>
+<rect x="738" y="655" width="277.00" height="30" rx="5" fill="#e9e6dd"/>
+<text x="754" y="677" font-size="17" fill="#183931" font-weight="700" text-anchor="start">No delivery</text>
+<text x="38" y="728" font-size="16" fill="#48655b" font-weight="400" text-anchor="start">A missing delivery does not establish that the agent explicitly declined the order.</text>
+</g></svg>

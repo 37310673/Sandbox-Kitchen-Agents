@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 745" width="1120" height="745" role="img" aria-labelledby="t d">
+<title id="t">Will the agent finish a dish with new ingredients?</title><desc id="d">Original menu   /   Only orders that require picking up spinach, chicken or fish.</desc>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<rect x="0" y="0" width="1120.00" height="745" rx="0" fill="#faf9f3"/>
+<rect x="0" y="0" width="1120.00" height="6" rx="0" fill="#17664f"/>
+<text x="38" y="40" font-size="15" fill="#b94e30" font-weight="700" text-anchor="start">KITCHEN LAB     /     03</text>
+<text x="38" y="82" font-size="32" fill="#183931" font-weight="700" text-anchor="start">Will the agent finish a dish with new ingredients?</text>
+<text x="38" y="115" font-size="18" fill="#48655b" font-weight="400" text-anchor="start">Original menu   /   Only orders that require picking up spinach, chicken or fish.</text>
+<rect x="38" y="135" width="1044.00" height="1" rx="0" fill="#dce6df"/>
+<text x="38" y="175" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Planner / controller</text>
+<text x="370" y="175" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Basic orders</text>
+<text x="738" y="175" font-size="17" fill="#17664f" font-weight="700" text-anchor="start">Advanced orders</text>
+<text x="38" y="217" font-size="19" fill="#183931" font-weight="400" text-anchor="start">35B / CNN</text>
+<rect x="370" y="202" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<text x="614" y="217" font-size="18" fill="#183931" font-weight="700" text-anchor="start">0/6</text>
+<rect x="738" y="202" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<text x="982" y="217" font-size="18" fill="#183931" font-weight="700" text-anchor="start">0/21</text>
+<text x="38" y="270" font-size="19" fill="#183931" font-weight="400" text-anchor="start">35B / Valen-4B</text>
+<rect x="370" y="255" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="255" width="76.00" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="270" font-size="18" fill="#183931" font-weight="700" text-anchor="start">2/6</text>
+<rect x="738" y="255" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="738" y="255" width="32.57" height="14" rx="5" fill="#c68b32"/>
+<text x="982" y="270" font-size="18" fill="#183931" font-weight="700" text-anchor="start">3/21</text>
+<text x="38" y="323" font-size="19" fill="#183931" font-weight="400" text-anchor="start">35B / Valen-9B</text>
+<rect x="370" y="308" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="308" width="190.00" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="323" font-size="18" fill="#183931" font-weight="700" text-anchor="start">5/6</text>
+<rect x="738" y="308" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="738" y="308" width="65.14" height="14" rx="5" fill="#c68b32"/>
+<text x="982" y="323" font-size="18" fill="#183931" font-weight="700" text-anchor="start">6/21</text>
+<text x="38" y="376" font-size="19" fill="#183931" font-weight="400" text-anchor="start">DeepSeek / CNN</text>
+<rect x="370" y="361" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<text x="614" y="376" font-size="18" fill="#183931" font-weight="700" text-anchor="start">0/6</text>
+<rect x="738" y="361" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<text x="982" y="376" font-size="18" fill="#183931" font-weight="700" text-anchor="start">0/21</text>
+<text x="38" y="429" font-size="19" fill="#183931" font-weight="400" text-anchor="start">DeepSeek / Valen-4B</text>
+<rect x="370" y="414" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="414" width="76.00" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="429" font-size="18" fill="#183931" font-weight="700" text-anchor="start">2/6</text>
+<rect x="738" y="414" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="738" y="414" width="43.43" height="14" rx="5" fill="#c68b32"/>
+<text x="982" y="429" font-size="18" fill="#183931" font-weight="700" text-anchor="start">4/21</text>
+<text x="38" y="482" font-size="19" fill="#183931" font-weight="400" text-anchor="start">DeepSeek / Valen-9B</text>
+<rect x="370" y="467" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="467" width="190.00" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="482" font-size="18" fill="#183931" font-weight="700" text-anchor="start">5/6</text>
+<rect x="738" y="467" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="738" y="467" width="65.14" height="14" rx="5" fill="#c68b32"/>
+<text x="982" y="482" font-size="18" fill="#183931" font-weight="700" text-anchor="start">6/21</text>
+<text x="38" y="535" font-size="19" fill="#183931" font-weight="400" text-anchor="start">35B Thinking / CNN</text>
+<rect x="370" y="520" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<text x="614" y="535" font-size="18" fill="#183931" font-weight="700" text-anchor="start">0/6</text>
+<rect x="738" y="520" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<text x="982" y="535" font-size="18" fill="#183931" font-weight="700" text-anchor="start">0/21</text>
+<text x="38" y="588" font-size="19" fill="#183931" font-weight="400" text-anchor="start">35B Thinking / Valen-4B</text>
+<rect x="370" y="573" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="573" width="76.00" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="588" font-size="18" fill="#183931" font-weight="700" text-anchor="start">2/6</text>
+<rect x="738" y="573" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="738" y="573" width="76.00" height="14" rx="5" fill="#c68b32"/>
+<text x="982" y="588" font-size="18" fill="#183931" font-weight="700" text-anchor="start">7/21</text>
+<text x="38" y="641" font-size="19" fill="#183931" font-weight="400" text-anchor="start">35B Thinking / Valen-9B</text>
+<rect x="370" y="626" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="370" y="626" width="190.00" height="14" rx="5" fill="#17664f"/>
+<text x="614" y="641" font-size="18" fill="#183931" font-weight="700" text-anchor="start">5/6</text>
+<rect x="738" y="626" width="228.00" height="14" rx="5" fill="#dce6df"/>
+<rect x="738" y="626" width="108.57" height="14" rx="5" fill="#c68b32"/>
+<text x="982" y="641" font-size="18" fill="#183931" font-weight="700" text-anchor="start">10/21</text>
+<text x="38" y="695" font-size="16" fill="#48655b" font-weight="400" text-anchor="start">Values count complete orders. Pickup alone is insufficient. Thinking uses the same tasks in a follow-up.</text>
+</g></svg>
