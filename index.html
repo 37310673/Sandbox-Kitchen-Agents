@@ -11,18 +11,18 @@ main{max-width:1150px;margin:0 auto;padding:24px 38px 42px}a{color:inherit;text-
 header,footer,.links,.actions,.eyebrow,.jump{display:flex;align-items:center;gap:16px;flex-wrap:wrap}header,footer{justify-content:space-between;padding-bottom:18px;border-bottom:1px solid var(--line)}
 header a,footer a{font-size:14px}header b{font-size:15px;letter-spacing:.055em;display:flex;align-items:center;gap:10px}header img{width:37px;height:37px;object-fit:contain}
 .hero{display:grid;grid-template-columns:1.2fr 1fr;align-items:center;gap:5%;padding:54px 0 46px}h1,h2,p,figure{margin:0}h1{font-size:clamp(36px,4.3vw,54px);line-height:1.23;letter-spacing:-.055em;margin:12px 0 22px}h2{font-size:24px;line-height:1.42;letter-spacing:-.02em}p,figcaption{color:var(--water)}
-.eyebrow,.num{font-family:Consolas,monospace;letter-spacing:.11em;color:var(--rust);font-weight:700;font-size:13px}.actions{margin-top:26px}.actions a{padding:11px 18px;border:1px solid var(--pine);font-weight:700;border-radius:6px;color:var(--pine)}.actions a:first-child,.actions a:hover{color:white;background:var(--pine)}
+.eyebrow,.num{font-family:Consolas,monospace;letter-spacing:.11em;color:var(--rust);font-weight:700;font-size:13px}.actions{margin-top:26px;gap:10px}.actions a{padding:11px 18px;border:1px solid var(--pine);font-weight:700;border-radius:6px;color:var(--pine)}.actions a:first-child,.actions a:hover{color:white;background:var(--pine)}
 figure{padding:14px 14px 9px;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 25px #2050350d}figure img{display:block;width:100%;border-radius:5px}figcaption{margin-top:8px;font-size:13px}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0 26px}.grid a{display:flex;flex-direction:column;gap:8px;background:#fff;padding:20px;border:1px solid var(--line);border-radius:8px}.grid a:hover{border-color:var(--pine);background:#f3fbf4}.grid b{font-size:18px}.grid p{font-size:14px;flex-grow:1}.jump{font-size:14px;color:var(--pine);font-weight:700;margin-top:7px}
 aside{background:var(--mint);padding:25px;border-radius:8px;display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:32px}aside p{font-size:15px;margin:12px 0}aside a{font-size:14px;text-decoration:underline}table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums}td,th{text-align:right;padding:7px 0 7px 6px;border-bottom:1px solid #b8cdbf}td:first-child,th:first-child{text-align:left;padding-left:0}th{font-size:13px;color:var(--water)}footer{border:0;padding:23px 0 0;color:var(--water);font-size:13px}
 @media(max-width:820px){main{padding:19px}.hero,.grid,aside{grid-template-columns:1fr;gap:18px}.hero{padding:34px 0}figure{max-width:520px;margin:auto}.actions a{font-size:15px;padding:10px 13px}aside{padding:18px}.grid{gap:10px}}
 </style></head>
 <body><main>
-<header><b><img src="experiments/unified_kitchen/web/assets/agent-blue-arrow_down.png" alt="">SANDBOX KITCHEN AGENTS</b><nav class="links"><a href="figures/paradigms.png">四种方法</a><a href="figures/transfer.png">新食材迁移</a><a href="results/summary.csv" download>下载成绩表 ↓</a></nav></header>
+<header><b><img src="experiments/unified_kitchen/web/assets/agent-blue-arrow_down.png" alt="">SANDBOX KITCHEN AGENTS</b><nav class="links"><a href="replays/index.html#list">全部回放</a><a href="figures/paradigms.png">四种方法</a><a href="figures/transfer.png">新食材迁移</a><a href="results/summary.csv" download>下载成绩表 ↓</a></nav></header>
 <section class="hero">
 <div><span class="eyebrow">FROM LANGUAGE MODELS TO GAME AGENTS</span><h1>一碗鱼汤，<br>谁忘了先把鱼煎熟？</h1>
 <p>同一张订单，同一套 Valen-9B 执行器。两边都端出了汤，只有一边做对了。对照两份计划，再检查鱼入锅时的状态。</p>
-<nav class="actions"><a href="demo/index.html?play=1#valen">▶ 播放同题对比</a><a href="experiments/unified_kitchen/web/sandbox.html">手动玩厨房 ↗</a></nav></div>
+<nav class="actions"><a href="demo/index.html?play=1#valen">▶ 精选回放</a><a href="replays/index.html">实验对比与回放库</a><a href="experiments/unified_kitchen/web/sandbox.html">手动玩厨房 ↗</a></nav></div>
 <figure><a href="demo/index.html?play=1#valen"><img src="media/fish-load.jpg" alt="两份鱼汤在入锅时的加工状态对比"></a><figcaption>进阶题 hard-09　·　Qwen 35B 冻结规划与后续 Thinking 对照</figcaption></figure>
 </section>
 <h2>三组回放看懂实验</h2>

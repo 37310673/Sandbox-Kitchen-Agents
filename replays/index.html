@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<base href="../experiments/unified_kitchen/web/">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data: file:; script-src 'self' file: 'unsafe-inline'; style-src 'self' file: 'unsafe-inline'; base-uri 'self' file:; connect-src 'none'">
+<title>厨房实验室 · 实验对比与回放</title>
+<link rel="icon" href="assets/agent-blue-arrow_down.png"><link rel="stylesheet" href="../../../replays/style.css"></head>
+<body>
+<header><div class="top">
+<a class="brand" href="../../../index.html"><img src="assets/agent-blue-arrow_down.png" width="37" height="37" alt=""><b>厨房实验室</b><small>KITCHEN LAB</small></a>
+<nav id="tabs"><button data-go="bench" class="on">实验对比</button><button data-go="list">全部回放 <small id="total"></small></button><button data-go="watch">同屏播放</button></nav>
+<div class="toplinks"><a href="../../../demo/index.html">精选 8 组 ↗</a><a href="../../../index.html">返回首页</a></div>
+</div></header>
+<main>
+<p id="status" role="status">正在读取本地档案…</p>
+<section id="bench" hidden>
+<div class="intro"><div><p class="eyebrow">01　/　BENCHMARK</p><h1>从一句订单，到一道合格的菜</h1><p>主表共 40 道订单、1,560 局。点题号看同屏对照，点表格行看单个方案的全部记录。</p></div><div class="heroActions"><button class="primary" id="hero">▶　对比煎鱼的关键一步</button><button id="exportScores">下载当前表格 ↓</button></div></div>
+<div id="boards" class="chips"></div>
+<div class="paper">
+<div class="boardTitle"><div><h2 id="boardTitle"></h2><p id="boardNote"></p></div>
+<select id="ledgerGroup" aria-label="实验分组" hidden></select><div id="orderTabs" class="segment"><button data-order="native">原序</button><button data-order="shuffled">乱序</button></div></div>
+<div id="paired" hidden></div>
+<div id="table"></div>
+</div>
+<div class="shelf"><h2>用同一张订单定位差异</h2><div class="cards" id="picks"></div></div>
+</section>
+<section id="list" hidden>
+<div class="intro"><div><p class="eyebrow">02　/　ARCHIVE</p><h1>回放库</h1><p id="libraryLead"></p></div><div class="heroActions"><a class="button" href="../../../replays/inventory.csv" download>完整索引 CSV ↓</a><button id="clear">清空筛选</button></div></div>
+<div class="paper filter">
+<div class="filters">
+<label>考场 / 实验<select id="group"></select></label>
+<label>模型 / 方案<select id="actor"></select></label>
+<label>阶段 / 划分<select id="split"></select></label>
+<label>候选顺序<select id="order"></select></label>
+<label>结果<select id="outcome"><option value="">全部</option><option value="1">通过</option><option value="0">未通过</option><option value="-">单独记录</option></select></label>
+<label>查订单、编号或模型<input id="query" type="search" placeholder="hard-09 / 鱼 / spinach"></label>
+</div>
+<div class="quick" id="quick"></div>
+<p class="explain" id="groupHelp"></p></div>
+<div id="tray" class="tray"></div>
+<div class="listHead"><h2 id="filterCount"></h2><div class="pager"><button id="prev">←</button><span id="pages"></span><button id="next">→</button></div></div>
+<div class="paper" id="results"></div>
+</section>
+<section id="watch" hidden>
+<div class="watchtop"><div><p class="eyebrow">03　/　REPLAY</p><h1 id="watchTitle">同屏播放</h1><p id="compareInfo"></p></div><div class="heroActions"><button id="toList">回放库</button><button id="moreSame">查看同题方案</button><button id="swap">交换左右</button><button id="single">只看左侧</button></div></div>
+<div class="controls paper">
+<button id="play" class="primary">▶ 播放</button><button id="reset">重播</button><button id="back" title="上一拍">−1</button><button id="forward" title="下一拍">+1</button>
+<input id="clock" aria-label="同步进度" type="range" min="0" value="0" max="100">
+<output id="progress"></output><select id="speed" aria-label="播放速度"><option value="2">每秒 2 步</option><option value="8" selected>每秒 8 步</option><option value="18">每秒 18 步</option><option value="40">每秒 40 步</option></select>
+<label class="check"><input type="checkbox" id="tail">保留补时</label>
+</div>
+<div id="lanes"></div>
+<div class="tips"><span>空格 播放或暂停　 ·　 ← → 逐步检查　 ·　 上下方向键跳转左侧决策</span><a href="../../../replays/README.md">回放说明 ↗</a></div>
+</section>
+<footer><span>FROM LANGUAGE MODELS TO GAME AGENTS</span><span id="tally">离线档案</span></footer>
+</main>
+<template id="lane">
+<article class="paper lane">
+<div class="laneTop"><div class="laneId"><b class="side"></b><span class="suite"></span><span class="phase"></span></div><span class="badge"></span></div>
+<h2 class="model"></h2>
+<label class="picker">切换同题方案<select class="alternatives"></select></label>
+<p class="orderText"></p>
+<div class="surface"><canvas></canvas><div class="journal" hidden></div></div>
+<div class="stripe"><strong class="stepTime"></strong><button class="prevDecision">← 上个决策</button><button class="nextDecision">下个决策 →</button></div>
+<dl class="data"></dl>
+<details><summary>终局判定与交付记录</summary><pre></pre></details>
+<div class="laneEnd"><button class="change">从全部记录更换</button><button class="save">导出 JSON ↓</button></div>
+</article>
+</template>
+<script src="sandbox_scene.js"></script><script src="archive_classic.js"></script>
+<script>window.leftScenes=[window.SandboxScene,window.KitchenScene]</script>
+<script src="sandbox_scene.js"></script><script src="archive_classic.js"></script>
+<script src="../../../replays/catalog.js"></script><script src="../../../replays/app.js"></script>
+</body></html>

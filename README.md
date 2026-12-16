@@ -6,6 +6,14 @@
 
 [下载全部文件 ZIP](https://github.com/37310673/Sandbox-Kitchen-Agents/archive/refs/heads/main.zip) · [数据和模型速查](docs/DATA_AND_MODELS.md) · [完整成绩与消融](docs/RESULTS.md) · [逐局明细](results/episodes.csv)
 
+## 全部实验与回放
+
+下载并完整解压后，双击 **`replays/index.html`** 打开离线浏览器。可按订单、模型、候选顺序和成败筛选，任选两个方案同步播放。进阶和基础考场提供逐题对照，点击只在一边通过的题号即可定位差异。
+
+**主表共 40 道订单、78 组设置、1,560 局**，首次冻结与后续干预分开报告。回放库覆盖 55 组实验，收录 9,418 条记录，含 8,353 条游戏画面、1,061 条早期事件和 4 道文字题。档案还包括训练、诊断分支与复用副本。
+
+[回放指南与覆盖清单](replays/README.md) · [逐条索引 CSV](replays/inventory.csv) · [浏览器源文件](replays/index.html) · [原生复核脚本](tools/verify_archive.py)
+
 ## 组会从这里开始
 
 下载后**先解压，再双击根目录的 `index.html`**。离线演示无需 Python、显卡或 API。GitHub 文件预览只显示 HTML 源码。
@@ -49,6 +57,8 @@ python tools/verify.py --quick
 python tools/verify.py
 ```
 
+使用 `python tools/verify_archive.py --native` 可以进一步检查新增回放库的索引和分片，并将主实验的全部浏览器画面与原生重放逐帧核对。
+
 快速检查重放每组首局。完整检查重建 1,560 局游戏的每一帧，核对判分、78 组统计和 150 局教师示范，校验训练图片及划分。40 张不同订单被各系统重复使用，不能把 1,560 局当作独立题目。
 
 ```sh
@@ -59,6 +69,7 @@ python tools/verify.py --case qwen35-thinking/hard/native/hard-03 --out fish.jso
 
 | 要找的东西 | 入口 |
 | --- | --- |
+| 实验对比与完整回放库 | [操作说明](replays/README.md) · [索引 CSV](replays/inventory.csv) · [浏览器](replays/index.html) |
 | 组会首页和八组双屏回放 | [首页源文件](index.html) · [回放源文件](demo/index.html) · [精选 GIF](media/) |
 | 可手动操作的小游戏与计分逻辑 | [Web](experiments/unified_kitchen/web/sandbox.html) · [引擎](experiments/unified_kitchen/sandbox_engine.py) · [判分](experiments/unified_kitchen/sandbox_recipes.py) |
 | 真正送入模型的一条训练例子和一道考题 | [示例](docs/examples/) · [接口说明](docs/DATA_AND_MODELS.md) |
